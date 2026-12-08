@@ -1,0 +1,15 @@
+(?i)endpoint
+(?i)token
+(?i)commit
+(?i)pull request
+(?i)build
+(?i)deploy
+(?i)framework
+(?i)backend
+(?i)frontend
+(?i)webhook
+(?i)plugin
+(?i)script
+(?i)branch
+(?i)merge
+(?i)log

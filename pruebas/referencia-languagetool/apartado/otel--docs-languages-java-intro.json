@@ -1,0 +1,376 @@
+{
+ "fichero": "otel--docs-languages-java-intro.md",
+ "palabras_prosa": 838,
+ "version": "6.9-SNAPSHOT",
+ "avisos": [
+  {
+   "linea": 9,
+   "columna": 1,
+   "regla": "MORFOLOGIK_RULE_ES",
+   "categoria": "TYPOS",
+   "tipo": "misspelling",
+   "mensaje": "Se ha encontrado un posible error ortográfico.",
+   "texto": "OpenTelemetry"
+  },
+  {
+   "linea": 10,
+   "columna": 1,
+   "regla": "MORFOLOGIK_RULE_ES",
+   "categoria": "TYPOS",
+   "tipo": "misspelling",
+   "mensaje": "Se ha encontrado un posible error ortográfico.",
+   "texto": "OpenTelemetry"
+  },
+  {
+   "linea": 24,
+   "columna": 14,
+   "regla": "MORFOLOGIK_RULE_ES",
+   "categoria": "TYPOS",
+   "tipo": "misspelling",
+   "mensaje": "Se ha encontrado un posible error ortográfico.",
+   "texto": "frameworks"
+  },
+  {
+   "linea": 32,
+   "columna": 15,
+   "regla": "MORFOLOGIK_RULE_ES",
+   "categoria": "TYPOS",
+   "tipo": "misspelling",
+   "mensaje": "Se ha encontrado un posible error ortográfico.",
+   "texto": "OpenTelemetry"
+  },
+  {
+   "linea": 38,
+   "columna": 1,
+   "regla": "MORFOLOGIK_RULE_ES",
+   "categoria": "TYPOS",
+   "tipo": "misspelling",
+   "mensaje": "Se ha encontrado un posible error ortográfico.",
+   "texto": "shims"
+  },
+  {
+   "linea": 41,
+   "columna": 15,
+   "regla": "MORFOLOGIK_RULE_ES",
+   "categoria": "TYPOS",
+   "tipo": "misspelling",
+   "mensaje": "Se ha encontrado un posible error ortográfico.",
+   "texto": "OpenTelemetry"
+  },
+  {
+   "linea": 45,
+   "columna": 21,
+   "regla": "MORFOLOGIK_RULE_ES",
+   "categoria": "TYPOS",
+   "tipo": "misspelling",
+   "mensaje": "Se ha encontrado un posible error ortográfico.",
+   "texto": "OpenTelemetry"
+  },
+  {
+   "linea": 48,
+   "columna": 26,
+   "regla": "MORFOLOGIK_RULE_ES",
+   "categoria": "TYPOS",
+   "tipo": "misspelling",
+   "mensaje": "Se ha encontrado un posible error ortográfico.",
+   "texto": "OpenTelemetry"
+  },
+  {
+   "linea": 49,
+   "columna": 18,
+   "regla": "MORFOLOGIK_RULE_ES",
+   "categoria": "TYPOS",
+   "tipo": "misspelling",
+   "mensaje": "Se ha encontrado un posible error ortográfico.",
+   "texto": "OpenTelemetry"
+  },
+  {
+   "linea": 51,
+   "columna": 36,
+   "regla": "MORFOLOGIK_RULE_ES",
+   "categoria": "TYPOS",
+   "tipo": "misspelling",
+   "mensaje": "Se ha encontrado un posible error ortográfico.",
+   "texto": "OpenTelemetry"
+  },
+  {
+   "linea": 52,
+   "columna": 59,
+   "regla": "MORFOLOGIK_RULE_ES",
+   "categoria": "TYPOS",
+   "tipo": "misspelling",
+   "mensaje": "Se ha encontrado un posible error ortográfico.",
+   "texto": "OpenTelemetry"
+  },
+  {
+   "linea": 56,
+   "columna": 6,
+   "regla": "MORFOLOGIK_RULE_ES",
+   "categoria": "TYPOS",
+   "tipo": "misspelling",
+   "mensaje": "Se ha encontrado un posible error ortográfico.",
+   "texto": "OpenTelemetry"
+  },
+  {
+   "linea": 61,
+   "columna": 6,
+   "regla": "MORFOLOGIK_RULE_ES",
+   "categoria": "TYPOS",
+   "tipo": "misspelling",
+   "mensaje": "Se ha encontrado un posible error ortográfico.",
+   "texto": "OpenTelemetry"
+  },
+  {
+   "linea": 75,
+   "columna": 51,
+   "regla": "MORFOLOGIK_RULE_ES",
+   "categoria": "TYPOS",
+   "tipo": "misspelling",
+   "mensaje": "Se ha encontrado un posible error ortográfico.",
+   "texto": "Javadoc"
+  },
+  {
+   "linea": 81,
+   "columna": 21,
+   "regla": "MORFOLOGIK_RULE_ES",
+   "categoria": "TYPOS",
+   "tipo": "misspelling",
+   "mensaje": "Se ha encontrado un posible error ortográfico.",
+   "texto": "OpenTelemetry"
+  },
+  {
+   "linea": 118,
+   "columna": 19,
+   "regla": "SIGLAS",
+   "categoria": "MISSPELLING",
+   "tipo": "misspelling",
+   "mensaje": "El plural de las siglas no se marca gráficamente.",
+   "texto": "BOMs"
+  },
+  {
+   "linea": 118,
+   "columna": 43,
+   "regla": "MORFOLOGIK_RULE_ES",
+   "categoria": "TYPOS",
+   "tipo": "misspelling",
+   "mensaje": "Se ha encontrado un posible error ortográfico.",
+   "texto": "boms"
+  },
+  {
+   "linea": 122,
+   "columna": 3,
+   "regla": "MORFOLOGIK_RULE_ES",
+   "categoria": "TYPOS",
+   "tipo": "misspelling",
+   "mensaje": "Se ha encontrado un posible error ortográfico.",
+   "texto": "BOM"
+  },
+  {
+   "linea": 123,
+   "columna": 41,
+   "regla": "MORFOLOGIK_RULE_ES",
+   "categoria": "TYPOS",
+   "tipo": "misspelling",
+   "mensaje": "Se ha encontrado un posible error ortográfico.",
+   "texto": "OpenTelemetry"
+  },
+  {
+   "linea": 123,
+   "columna": 75,
+   "regla": "SIGLAS",
+   "categoria": "MISSPELLING",
+   "tipo": "misspelling",
+   "mensaje": "El plural de las siglas no se marca gráficamente.",
+   "texto": "BOMs"
+  },
+  {
+   "linea": 125,
+   "columna": 61,
+   "regla": "MORFOLOGIK_RULE_ES",
+   "categoria": "TYPOS",
+   "tipo": "misspelling",
+   "mensaje": "Se ha encontrado un posible error ortográfico.",
+   "texto": "BOM"
+  },
+  {
+   "linea": 126,
+   "columna": 1,
+   "regla": "ESPACIO_DESPUES_DE_PUNTO",
+   "categoria": "TYPOGRAPHY",
+   "tipo": "typographical",
+   "mensaje": "Falta un espacio tras el punto, no antes.",
+   "texto": "\n> [!NOTE"
+  },
+  {
+   "linea": 127,
+   "columna": 9,
+   "regla": "ES_UNPAIRED_BRACKETS",
+   "categoria": "PUNCTUATION",
+   "tipo": "typographical",
+   "mensaje": "Símbolo desparejado: Parece que falta un ‘[’.",
+   "texto": "]"
+  },
+  {
+   "linea": 129,
+   "columna": 16,
+   "regla": "SIGLAS",
+   "categoria": "MISSPELLING",
+   "tipo": "misspelling",
+   "mensaje": "El plural de las siglas no se marca gráficamente.",
+   "texto": "BOMs"
+  },
+  {
+   "linea": 130,
+   "columna": 13,
+   "regla": "SIGLAS",
+   "categoria": "MISSPELLING",
+   "tipo": "misspelling",
+   "mensaje": "El plural de las siglas no se marca gráficamente.",
+   "texto": "BOMs"
+  },
+  {
+   "linea": 134,
+   "columna": 44,
+   "regla": "MORFOLOGIK_RULE_ES",
+   "categoria": "TYPOS",
+   "tipo": "misspelling",
+   "mensaje": "Se ha encontrado un posible error ortográfico.",
+   "texto": "BOM"
+  },
+  {
+   "linea": 143,
+   "columna": 73,
+   "regla": "MORFOLOGIK_RULE_ES",
+   "categoria": "TYPOS",
+   "tipo": "misspelling",
+   "mensaje": "Se ha encontrado un posible error ortográfico.",
+   "texto": "BOM"
+  },
+  {
+   "linea": 185,
+   "columna": 2,
+   "regla": "MORFOLOGIK_RULE_ES",
+   "categoria": "TYPOS",
+   "tipo": "misspelling",
+   "mensaje": "Se ha encontrado un posible error ortográfico.",
+   "texto": "opentelemetry"
+  },
+  {
+   "linea": 185,
+   "columna": 16,
+   "regla": "MORFOLOGIK_RULE_ES",
+   "categoria": "TYPOS",
+   "tipo": "misspelling",
+   "mensaje": "Se ha encontrado un posible error ortográfico.",
+   "texto": "bom"
+  },
+  {
+   "linea": 185,
+   "columna": 19,
+   "regla": "ES_UNPAIRED_BRACKETS",
+   "categoria": "PUNCTUATION",
+   "tipo": "typographical",
+   "mensaje": "Símbolo desparejado: Parece que falta un ‘[’.",
+   "texto": "]"
+  },
+  {
+   "linea": 187,
+   "columna": 2,
+   "regla": "MORFOLOGIK_RULE_ES",
+   "categoria": "TYPOS",
+   "tipo": "misspelling",
+   "mensaje": "Se ha encontrado un posible error ortográfico.",
+   "texto": "opentelemetry"
+  },
+  {
+   "linea": 187,
+   "columna": 16,
+   "regla": "MORFOLOGIK_RULE_ES",
+   "categoria": "TYPOS",
+   "tipo": "misspelling",
+   "mensaje": "Se ha encontrado un posible error ortográfico.",
+   "texto": "bom"
+  },
+  {
+   "linea": 187,
+   "columna": 20,
+   "regla": "MORFOLOGIK_RULE_ES",
+   "categoria": "TYPOS",
+   "tipo": "misspelling",
+   "mensaje": "Se ha encontrado un posible error ortográfico.",
+   "texto": "alpha"
+  },
+  {
+   "linea": 187,
+   "columna": 25,
+   "regla": "ES_UNPAIRED_BRACKETS",
+   "categoria": "PUNCTUATION",
+   "tipo": "typographical",
+   "mensaje": "Símbolo desparejado: Parece que falta un ‘[’.",
+   "texto": "]"
+  },
+  {
+   "linea": 189,
+   "columna": 2,
+   "regla": "MORFOLOGIK_RULE_ES",
+   "categoria": "TYPOS",
+   "tipo": "misspelling",
+   "mensaje": "Se ha encontrado un posible error ortográfico.",
+   "texto": "opentelemetry"
+  },
+  {
+   "linea": 189,
+   "columna": 16,
+   "regla": "MORFOLOGIK_RULE_ES",
+   "categoria": "TYPOS",
+   "tipo": "misspelling",
+   "mensaje": "Se ha encontrado un posible error ortográfico.",
+   "texto": "instrumentation"
+  },
+  {
+   "linea": 189,
+   "columna": 32,
+   "regla": "MORFOLOGIK_RULE_ES",
+   "categoria": "TYPOS",
+   "tipo": "misspelling",
+   "mensaje": "Se ha encontrado un posible error ortográfico.",
+   "texto": "bom"
+  },
+  {
+   "linea": 189,
+   "columna": 35,
+   "regla": "ES_UNPAIRED_BRACKETS",
+   "categoria": "PUNCTUATION",
+   "tipo": "typographical",
+   "mensaje": "Símbolo desparejado: Parece que falta un ‘[’.",
+   "texto": "]"
+  },
+  {
+   "linea": 191,
+   "columna": 2,
+   "regla": "MORFOLOGIK_RULE_ES",
+   "categoria": "TYPOS",
+   "tipo": "misspelling",
+   "mensaje": "Se ha encontrado un posible error ortográfico.",
+   "texto": "opentelemetry"
+  },
+  {
+   "linea": 191,
+   "columna": 38,
+   "regla": "MORFOLOGIK_RULE_ES",
+   "categoria": "TYPOS",
+   "tipo": "misspelling",
+   "mensaje": "Se ha encontrado un posible error ortográfico.",
+   "texto": "bom"
+  },
+  {
+   "linea": 191,
+   "columna": 41,
+   "regla": "ES_UNPAIRED_BRACKETS",
+   "categoria": "PUNCTUATION",
+   "tipo": "typographical",
+   "mensaje": "Símbolo desparejado: Parece que falta un ‘[’.",
+   "texto": "]"
+  }
+ ]
+}

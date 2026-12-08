@@ -1,0 +1,31 @@
+# Para proyectos que tratan al lector de tú. Formas que solo pueden ser de usted,
+# en cualquier posición de la frase.
+extends: existence
+message: "Tratamiento de tú: '%s' es una forma de usted."
+level: suggestion
+ignorecase: true
+tokens:
+  - asegúrese
+  - diríjase
+  - póngase
+  - fíjese
+  - haga clic
+  - tenga en cuenta
+  - téngalo
+  - hágalo
+  - si lo desea
+  - ustedes?
+
+tests:
+  - name: marca
+    lang: es
+    input: |
+      Antes de seguir, asegúrese de que el servidor responde y haga clic en Guardar.
+    contains:
+      - "Tratamiento de tú: 'asegúrese' es una forma de usted."
+      - "Tratamiento de tú: 'haga clic' es una forma de usted."
+  - name: limpio
+    lang: es
+    input: |
+      Antes de seguir, asegúrate de que el servidor responde y haz clic en Guardar.
+    want: ""

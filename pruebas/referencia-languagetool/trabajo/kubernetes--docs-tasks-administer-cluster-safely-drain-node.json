@@ -1,0 +1,457 @@
+{
+ "fichero": "kubernetes--docs-tasks-administer-cluster-safely-drain-node.md",
+ "palabras_prosa": 763,
+ "version": "6.9-SNAPSHOT",
+ "avisos": [
+  {
+   "linea": 8,
+   "columna": 51,
+   "regla": "COMMA_PARENTHESIS_WHITESPACE",
+   "categoria": "TYPOGRAPHY",
+   "tipo": "whitespace",
+   "mensaje": "Se deja un espacio después de coma y nunca antes del signo ortográfico.",
+   "texto": " {{< glossary_tooltip text=\"nodo\" term_id=\"node\" >}},"
+  },
+  {
+   "linea": 9,
+   "columna": 62,
+   "regla": "MORFOLOGIK_RULE_ES",
+   "categoria": "TYPOS",
+   "tipo": "misspelling",
+   "mensaje": "Se ha encontrado un posible error ortográfico.",
+   "texto": "pods"
+  },
+  {
+   "linea": 16,
+   "columna": 69,
+   "regla": "MORFOLOGIK_RULE_ES",
+   "categoria": "TYPOS",
+   "tipo": "misspelling",
+   "mensaje": "Se ha encontrado un posible error ortográfico.",
+   "texto": "pods"
+  },
+  {
+   "linea": 25,
+   "columna": 47,
+   "regla": "MORFOLOGIK_RULE_ES",
+   "categoria": "TYPOS",
+   "tipo": "misspelling",
+   "mensaje": "Se ha encontrado un posible error ortográfico.",
+   "texto": "pods"
+  },
+  {
+   "linea": 27,
+   "columna": 101,
+   "regla": "AGREEMENT_DET_NOUN",
+   "categoria": "AGREEMENT_NOUNS",
+   "tipo": "inconsistency",
+   "mensaje": "Error de concordancia.",
+   "texto": "los nodo"
+  },
+  {
+   "linea": 28,
+   "columna": 66,
+   "regla": "MORFOLOGIK_RULE_ES",
+   "categoria": "TYPOS",
+   "tipo": "misspelling",
+   "mensaje": "Se ha encontrado un posible error ortográfico.",
+   "texto": "pods"
+  },
+  {
+   "linea": 31,
+   "columna": 70,
+   "regla": "MORFOLOGIK_RULE_ES",
+   "categoria": "TYPOS",
+   "tipo": "misspelling",
+   "mensaje": "Se ha encontrado un posible error ortográfico.",
+   "texto": "pods"
+  },
+  {
+   "linea": 32,
+   "columna": 38,
+   "regla": "MORFOLOGIK_RULE_ES",
+   "categoria": "TYPOS",
+   "tipo": "misspelling",
+   "mensaje": "Se ha encontrado un posible error ortográfico.",
+   "texto": "pods"
+  },
+  {
+   "linea": 33,
+   "columna": 52,
+   "regla": "MORFOLOGIK_RULE_ES",
+   "categoria": "TYPOS",
+   "tipo": "misspelling",
+   "mensaje": "Se ha encontrado un posible error ortográfico.",
+   "texto": "pods"
+  },
+  {
+   "linea": 38,
+   "columna": 70,
+   "regla": "MORFOLOGIK_RULE_ES",
+   "categoria": "TYPOS",
+   "tipo": "misspelling",
+   "mensaje": "Se ha encontrado un posible error ortográfico.",
+   "texto": "pods"
+  },
+  {
+   "linea": 41,
+   "columna": 29,
+   "regla": "MORFOLOGIK_RULE_ES",
+   "categoria": "TYPOS",
+   "tipo": "misspelling",
+   "mensaje": "Se ha encontrado un posible error ortográfico.",
+   "texto": "pods"
+  },
+  {
+   "linea": 41,
+   "columna": 171,
+   "regla": "MORFOLOGIK_RULE_ES",
+   "categoria": "TYPOS",
+   "tipo": "misspelling",
+   "mensaje": "Se ha encontrado un posible error ortográfico.",
+   "texto": "pods"
+  },
+  {
+   "linea": 44,
+   "columna": 44,
+   "regla": "MORFOLOGIK_RULE_ES",
+   "categoria": "TYPOS",
+   "tipo": "misspelling",
+   "mensaje": "Se ha encontrado un posible error ortográfico.",
+   "texto": "pods"
+  },
+  {
+   "linea": 45,
+   "columna": 2,
+   "regla": "MORFOLOGIK_RULE_ES",
+   "categoria": "TYPOS",
+   "tipo": "misspelling",
+   "mensaje": "Se ha encontrado un posible error ortográfico.",
+   "texto": "kubectl"
+  },
+  {
+   "linea": 45,
+   "columna": 10,
+   "regla": "MORFOLOGIK_RULE_ES",
+   "categoria": "TYPOS",
+   "tipo": "misspelling",
+   "mensaje": "Se ha encontrado un posible error ortográfico.",
+   "texto": "drain"
+  },
+  {
+   "linea": 50,
+   "columna": 5,
+   "regla": "MORFOLOGIK_RULE_ES",
+   "categoria": "TYPOS",
+   "tipo": "misspelling",
+   "mensaje": "Se ha encontrado un posible error ortográfico.",
+   "texto": "pods"
+  },
+  {
+   "linea": 52,
+   "columna": 32,
+   "regla": "MORFOLOGIK_RULE_ES",
+   "categoria": "TYPOS",
+   "tipo": "misspelling",
+   "mensaje": "Se ha encontrado un posible error ortográfico.",
+   "texto": "pods"
+  },
+  {
+   "linea": 57,
+   "columna": 14,
+   "regla": "MORFOLOGIK_RULE_ES",
+   "categoria": "TYPOS",
+   "tipo": "misspelling",
+   "mensaje": "Se ha encontrado un posible error ortográfico.",
+   "texto": "pod"
+  },
+  {
+   "linea": 57,
+   "columna": 34,
+   "regla": "MORFOLOGIK_RULE_ES",
+   "categoria": "TYPOS",
+   "tipo": "misspelling",
+   "mensaje": "Se ha encontrado un posible error ortográfico.",
+   "texto": "taint"
+  },
+  {
+   "linea": 57,
+   "columna": 96,
+   "regla": "MORFOLOGIK_RULE_ES",
+   "categoria": "TYPOS",
+   "tipo": "misspelling",
+   "mensaje": "Se ha encontrado un posible error ortográfico.",
+   "texto": "pods"
+  },
+  {
+   "linea": 58,
+   "columna": 65,
+   "regla": "MORFOLOGIK_RULE_ES",
+   "categoria": "TYPOS",
+   "tipo": "misspelling",
+   "mensaje": "Se ha encontrado un posible error ortográfico.",
+   "texto": "taint"
+  },
+  {
+   "linea": 58,
+   "columna": 97,
+   "regla": "MORFOLOGIK_RULE_ES",
+   "categoria": "TYPOS",
+   "tipo": "misspelling",
+   "mensaje": "Se ha encontrado un posible error ortográfico.",
+   "texto": "DaemonSets"
+  },
+  {
+   "linea": 61,
+   "columna": 11,
+   "regla": "EL_TILDE",
+   "categoria": "DIACRITICS",
+   "tipo": "misspelling",
+   "mensaje": "El pronombre personal «él» lleva tilde.",
+   "texto": "el"
+  },
+  {
+   "linea": 61,
+   "columna": 13,
+   "regla": "COMMA_PARENTHESIS_WHITESPACE",
+   "categoria": "TYPOGRAPHY",
+   "tipo": "whitespace",
+   "mensaje": "No se deja un espacio antes de un paréntesis derecho.",
+   "texto": " {{< glossary_tooltip text=\"programador\" term_id=\"kube-scheduler\" >}})"
+  },
+  {
+   "linea": 61,
+   "columna": 91,
+   "regla": "MORFOLOGIK_RULE_ES",
+   "categoria": "TYPOS",
+   "tipo": "misspelling",
+   "mensaje": "Se ha encontrado un posible error ortográfico.",
+   "texto": "pod"
+  },
+  {
+   "linea": 78,
+   "columna": 8,
+   "regla": "MORFOLOGIK_RULE_ES",
+   "categoria": "TYPOS",
+   "tipo": "misspelling",
+   "mensaje": "Se ha encontrado un posible error ortográfico.",
+   "texto": "pods"
+  },
+  {
+   "linea": 78,
+   "columna": 32,
+   "regla": "MORFOLOGIK_RULE_ES",
+   "categoria": "TYPOS",
+   "tipo": "misspelling",
+   "mensaje": "Se ha encontrado un posible error ortográfico.",
+   "texto": "DaemonSet"
+  },
+  {
+   "linea": 80,
+   "columna": 5,
+   "regla": "MORFOLOGIK_RULE_ES",
+   "categoria": "TYPOS",
+   "tipo": "misspelling",
+   "mensaje": "Se ha encontrado un posible error ortográfico.",
+   "texto": "pods"
+  },
+  {
+   "linea": 80,
+   "columna": 14,
+   "regla": "MORFOLOGIK_RULE_ES",
+   "categoria": "TYPOS",
+   "tipo": "misspelling",
+   "mensaje": "Se ha encontrado un posible error ortográfico.",
+   "texto": "DaemonSet"
+  },
+  {
+   "linea": 81,
+   "columna": 19,
+   "regla": "MORFOLOGIK_RULE_ES",
+   "categoria": "TYPOS",
+   "tipo": "misspelling",
+   "mensaje": "Se ha encontrado un posible error ortográfico.",
+   "texto": "DaemonSets"
+  },
+  {
+   "linea": 81,
+   "columna": 78,
+   "regla": "MORFOLOGIK_RULE_ES",
+   "categoria": "TYPOS",
+   "tipo": "misspelling",
+   "mensaje": "Se ha encontrado un posible error ortográfico.",
+   "texto": "pods"
+  },
+  {
+   "linea": 82,
+   "columna": 8,
+   "regla": "MORFOLOGIK_RULE_ES",
+   "categoria": "TYPOS",
+   "tipo": "misspelling",
+   "mensaje": "Se ha encontrado un posible error ortográfico.",
+   "texto": "pods"
+  },
+  {
+   "linea": 82,
+   "columna": 45,
+   "regla": "MORFOLOGIK_RULE_ES",
+   "categoria": "TYPOS",
+   "tipo": "misspelling",
+   "mensaje": "Se ha encontrado un posible error ortográfico.",
+   "texto": "DaemonSets"
+  },
+  {
+   "linea": 82,
+   "columna": 69,
+   "regla": "MORFOLOGIK_RULE_ES",
+   "categoria": "TYPOS",
+   "tipo": "misspelling",
+   "mensaje": "Se ha encontrado un posible error ortográfico.",
+   "texto": "pods"
+  },
+  {
+   "linea": 82,
+   "columna": 90,
+   "regla": "MORFOLOGIK_RULE_ES",
+   "categoria": "TYPOS",
+   "tipo": "misspelling",
+   "mensaje": "Se ha encontrado un posible error ortográfico.",
+   "texto": "taints"
+  },
+  {
+   "linea": 83,
+   "columna": 69,
+   "regla": "MORFOLOGIK_RULE_ES",
+   "categoria": "TYPOS",
+   "tipo": "misspelling",
+   "mensaje": "Se ha encontrado un posible error ortográfico.",
+   "texto": "pods"
+  },
+  {
+   "linea": 94,
+   "columna": 1,
+   "regla": "UPPERCASE_SENTENCE_START",
+   "categoria": "CASING",
+   "tipo": "typographical",
+   "mensaje": "Esta frase no empieza con mayúscula.",
+   "texto": "para"
+  },
+  {
+   "linea": 94,
+   "columna": 74,
+   "regla": "MORFOLOGIK_RULE_ES",
+   "categoria": "TYPOS",
+   "tipo": "misspelling",
+   "mensaje": "Se ha encontrado un posible error ortográfico.",
+   "texto": "pods"
+  },
+  {
+   "linea": 102,
+   "columna": 55,
+   "regla": "MORFOLOGIK_RULE_ES",
+   "categoria": "TYPOS",
+   "tipo": "misspelling",
+   "mensaje": "Se ha encontrado un posible error ortográfico.",
+   "texto": "pods"
+  },
+  {
+   "linea": 104,
+   "columna": 27,
+   "regla": "MORFOLOGIK_RULE_ES",
+   "categoria": "TYPOS",
+   "tipo": "misspelling",
+   "mensaje": "Se ha encontrado un posible error ortográfico.",
+   "texto": "StatefulSet"
+  },
+  {
+   "linea": 105,
+   "columna": 66,
+   "regla": "MORFOLOGIK_RULE_ES",
+   "categoria": "TYPOS",
+   "tipo": "misspelling",
+   "mensaje": "Se ha encontrado un posible error ortográfico.",
+   "texto": "pod"
+  },
+  {
+   "linea": 105,
+   "columna": 74,
+   "regla": "MORFOLOGIK_RULE_ES",
+   "categoria": "TYPOS",
+   "tipo": "misspelling",
+   "mensaje": "Se ha encontrado un posible error ortográfico.",
+   "texto": "StatefulSet"
+  },
+  {
+   "linea": 108,
+   "columna": 32,
+   "regla": "MORFOLOGIK_RULE_ES",
+   "categoria": "TYPOS",
+   "tipo": "misspelling",
+   "mensaje": "Se ha encontrado un posible error ortográfico.",
+   "texto": "pods"
+  },
+  {
+   "linea": 108,
+   "columna": 60,
+   "regla": "MORFOLOGIK_RULE_ES",
+   "categoria": "TYPOS",
+   "tipo": "misspelling",
+   "mensaje": "Se ha encontrado un posible error ortográfico.",
+   "texto": "pod"
+  },
+  {
+   "linea": 115,
+   "columna": 23,
+   "regla": "MORFOLOGIK_RULE_ES",
+   "categoria": "TYPOS",
+   "tipo": "misspelling",
+   "mensaje": "Se ha encontrado un posible error ortográfico.",
+   "texto": "kubectl"
+  },
+  {
+   "linea": 115,
+   "columna": 31,
+   "regla": "MORFOLOGIK_RULE_ES",
+   "categoria": "TYPOS",
+   "tipo": "misspelling",
+   "mensaje": "Se ha encontrado un posible error ortográfico.",
+   "texto": "drain"
+  },
+  {
+   "linea": 116,
+   "columna": 1,
+   "regla": "UPPERCASE_SENTENCE_START",
+   "categoria": "CASING",
+   "tipo": "typographical",
+   "mensaje": "Esta frase no empieza con mayúscula.",
+   "texto": "para"
+  },
+  {
+   "linea": 117,
+   "columna": 1,
+   "regla": "MORFOLOGIK_RULE_ES",
+   "categoria": "TYPOS",
+   "tipo": "misspelling",
+   "mensaje": "Se ha encontrado un posible error ortográfico.",
+   "texto": "pods"
+  },
+  {
+   "linea": 117,
+   "columna": 5,
+   "regla": "ES_UNPAIRED_BRACKETS",
+   "categoria": "PUNCTUATION",
+   "tipo": "typographical",
+   "mensaje": "Símbolo desparejado: Parece que falta un ‘(’.",
+   "texto": ")"
+  },
+  {
+   "linea": 123,
+   "columna": 97,
+   "regla": "MORFOLOGIK_RULE_ES",
+   "categoria": "TYPOS",
+   "tipo": "misspelling",
+   "mensaje": "Se ha encontrado un posible error ortográfico.",
+   "texto": "pods"
+  }
+ ]
+}

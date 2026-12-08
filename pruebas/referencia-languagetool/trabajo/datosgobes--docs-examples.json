@@ -1,0 +1,529 @@
+{
+ "fichero": "datosgobes--docs-examples.md",
+ "palabras_prosa": 1285,
+ "version": "6.9-SNAPSHOT",
+ "avisos": [
+  {
+   "linea": 1,
+   "columna": 3,
+   "regla": "CAPITALIZATION_AFTER_QUESTION_MARK",
+   "categoria": "TYPOGRAPHY",
+   "tipo": "typographical",
+   "mensaje": "Posible error de puntuación o mayúsculas.",
+   "texto": "! tip"
+  },
+  {
+   "linea": 7,
+   "columna": 5,
+   "regla": "MORFOLOGIK_RULE_ES",
+   "categoria": "TYPOS",
+   "tipo": "misspelling",
+   "mensaje": "Se ha encontrado un posible error ortográfico.",
+   "texto": "Success"
+  },
+  {
+   "linea": 13,
+   "columna": 3,
+   "regla": "CAPITALIZATION_AFTER_QUESTION_MARK",
+   "categoria": "TYPOGRAPHY",
+   "tipo": "typographical",
+   "mensaje": "Posible error de puntuación o mayúsculas.",
+   "texto": "! example"
+  },
+  {
+   "linea": 32,
+   "columna": 6,
+   "regla": "MORFOLOGIK_RULE_ES",
+   "categoria": "TYPOS",
+   "tipo": "misspelling",
+   "mensaje": "Se ha encontrado un posible error ortográfico.",
+   "texto": "RDF"
+  },
+  {
+   "linea": 37,
+   "columna": 6,
+   "regla": "MORFOLOGIK_RULE_ES",
+   "categoria": "TYPOS",
+   "tipo": "misspelling",
+   "mensaje": "Se ha encontrado un posible error ortográfico.",
+   "texto": "TTL"
+  },
+  {
+   "linea": 48,
+   "columna": 6,
+   "regla": "MORFOLOGIK_RULE_ES",
+   "categoria": "TYPOS",
+   "tipo": "misspelling",
+   "mensaje": "Se ha encontrado un posible error ortográfico.",
+   "texto": "RDF"
+  },
+  {
+   "linea": 51,
+   "columna": 6,
+   "regla": "MORFOLOGIK_RULE_ES",
+   "categoria": "TYPOS",
+   "tipo": "misspelling",
+   "mensaje": "Se ha encontrado un posible error ortográfico.",
+   "texto": "TTL"
+  },
+  {
+   "linea": 54,
+   "columna": 44,
+   "regla": "DIACRITICS_02",
+   "categoria": "DIACRITICS",
+   "tipo": "misspelling",
+   "mensaje": "Si es adjetivo o nombre, se escribe con tilde.",
+   "texto": "catalogo"
+  },
+  {
+   "linea": 54,
+   "columna": 55,
+   "regla": "MORFOLOGIK_RULE_ES",
+   "categoria": "TYPOS",
+   "tipo": "misspelling",
+   "mensaje": "Se ha encontrado un posible error ortográfico.",
+   "texto": "nti_dcatapes"
+  },
+  {
+   "linea": 60,
+   "columna": 3,
+   "regla": "CAPITALIZATION_AFTER_QUESTION_MARK",
+   "categoria": "TYPOGRAPHY",
+   "tipo": "typographical",
+   "mensaje": "Posible error de puntuación o mayúsculas.",
+   "texto": "! tip"
+  },
+  {
+   "linea": 60,
+   "columna": 27,
+   "regla": "MORFOLOGIK_RULE_ES",
+   "categoria": "TYPOS",
+   "tipo": "misspelling",
+   "mensaje": "Se ha encontrado un posible error ortográfico.",
+   "texto": "NTI"
+  },
+  {
+   "linea": 65,
+   "columna": 6,
+   "regla": "MORFOLOGIK_RULE_ES",
+   "categoria": "TYPOS",
+   "tipo": "misspelling",
+   "mensaje": "Se ha encontrado un posible error ortográfico.",
+   "texto": "RDF"
+  },
+  {
+   "linea": 70,
+   "columna": 6,
+   "regla": "MORFOLOGIK_RULE_ES",
+   "categoria": "TYPOS",
+   "tipo": "misspelling",
+   "mensaje": "Se ha encontrado un posible error ortográfico.",
+   "texto": "TTL"
+  },
+  {
+   "linea": 75,
+   "columna": 42,
+   "regla": "MORFOLOGIK_RULE_ES",
+   "categoria": "TYPOS",
+   "tipo": "misspelling",
+   "mensaje": "Se ha encontrado un posible error ortográfico.",
+   "texto": "HVD"
+  },
+  {
+   "linea": 75,
+   "columna": 48,
+   "regla": "DIACRITICS_02",
+   "categoria": "DIACRITICS",
+   "tipo": "misspelling",
+   "mensaje": "Si es adjetivo o nombre, se escribe con tilde.",
+   "texto": "catalogo"
+  },
+  {
+   "linea": 75,
+   "columna": 59,
+   "regla": "MORFOLOGIK_RULE_ES",
+   "categoria": "TYPOS",
+   "tipo": "misspelling",
+   "mensaje": "Se ha encontrado un posible error ortográfico.",
+   "texto": "nti_dcatapes_hvd"
+  },
+  {
+   "linea": 77,
+   "columna": 174,
+   "regla": "SIGLAS",
+   "categoria": "MISSPELLING",
+   "tipo": "misspelling",
+   "mensaje": "El plural de las siglas no se marca gráficamente.",
+   "texto": "APIs"
+  },
+  {
+   "linea": 79,
+   "columna": 109,
+   "regla": "SIGLAS",
+   "categoria": "MISSPELLING",
+   "tipo": "misspelling",
+   "mensaje": "El plural de las siglas no se marca gráficamente.",
+   "texto": "APIs"
+  },
+  {
+   "linea": 80,
+   "columna": 1,
+   "regla": "INCORRECT_SPACES",
+   "categoria": "TYPOGRAPHY",
+   "tipo": "typographical",
+   "mensaje": "Sobra un espacio.",
+   "texto": "\n!"
+  },
+  {
+   "linea": 81,
+   "columna": 3,
+   "regla": "CAPITALIZATION_AFTER_QUESTION_MARK",
+   "categoria": "TYPOGRAPHY",
+   "tipo": "typographical",
+   "mensaje": "Posible error de puntuación o mayúsculas.",
+   "texto": "! tip"
+  },
+  {
+   "linea": 81,
+   "columna": 27,
+   "regla": "MORFOLOGIK_RULE_ES",
+   "categoria": "TYPOS",
+   "tipo": "misspelling",
+   "mensaje": "Se ha encontrado un posible error ortográfico.",
+   "texto": "NTI"
+  },
+  {
+   "linea": 86,
+   "columna": 6,
+   "regla": "MORFOLOGIK_RULE_ES",
+   "categoria": "TYPOS",
+   "tipo": "misspelling",
+   "mensaje": "Se ha encontrado un posible error ortográfico.",
+   "texto": "RDF"
+  },
+  {
+   "linea": 91,
+   "columna": 6,
+   "regla": "MORFOLOGIK_RULE_ES",
+   "categoria": "TYPOS",
+   "tipo": "misspelling",
+   "mensaje": "Se ha encontrado un posible error ortográfico.",
+   "texto": "TTL"
+  },
+  {
+   "linea": 101,
+   "columna": 6,
+   "regla": "MORFOLOGIK_RULE_ES",
+   "categoria": "TYPOS",
+   "tipo": "misspelling",
+   "mensaje": "Se ha encontrado un posible error ortográfico.",
+   "texto": "RDF"
+  },
+  {
+   "linea": 106,
+   "columna": 6,
+   "regla": "MORFOLOGIK_RULE_ES",
+   "categoria": "TYPOS",
+   "tipo": "misspelling",
+   "mensaje": "Se ha encontrado un posible error ortográfico.",
+   "texto": "TTL"
+  },
+  {
+   "linea": 115,
+   "columna": 6,
+   "regla": "MORFOLOGIK_RULE_ES",
+   "categoria": "TYPOS",
+   "tipo": "misspelling",
+   "mensaje": "Se ha encontrado un posible error ortográfico.",
+   "texto": "RDF"
+  },
+  {
+   "linea": 120,
+   "columna": 6,
+   "regla": "MORFOLOGIK_RULE_ES",
+   "categoria": "TYPOS",
+   "tipo": "misspelling",
+   "mensaje": "Se ha encontrado un posible error ortográfico.",
+   "texto": "TTL"
+  },
+  {
+   "linea": 129,
+   "columna": 6,
+   "regla": "MORFOLOGIK_RULE_ES",
+   "categoria": "TYPOS",
+   "tipo": "misspelling",
+   "mensaje": "Se ha encontrado un posible error ortográfico.",
+   "texto": "RDF"
+  },
+  {
+   "linea": 134,
+   "columna": 6,
+   "regla": "MORFOLOGIK_RULE_ES",
+   "categoria": "TYPOS",
+   "tipo": "misspelling",
+   "mensaje": "Se ha encontrado un posible error ortográfico.",
+   "texto": "TTL"
+  },
+  {
+   "linea": 143,
+   "columna": 2,
+   "regla": "WHITESPACE_RULE",
+   "categoria": "TYPOGRAPHY",
+   "tipo": "whitespace",
+   "mensaje": "Posible error tipográfico: múltiples espacios en blanco",
+   "texto": "   "
+  },
+  {
+   "linea": 148,
+   "columna": 6,
+   "regla": "MORFOLOGIK_RULE_ES",
+   "categoria": "TYPOS",
+   "tipo": "misspelling",
+   "mensaje": "Se ha encontrado un posible error ortográfico.",
+   "texto": "RDF"
+  },
+  {
+   "linea": 153,
+   "columna": 6,
+   "regla": "MORFOLOGIK_RULE_ES",
+   "categoria": "TYPOS",
+   "tipo": "misspelling",
+   "mensaje": "Se ha encontrado un posible error ortográfico.",
+   "texto": "TTL"
+  },
+  {
+   "linea": 162,
+   "columna": 365,
+   "regla": "MORFOLOGIK_RULE_ES",
+   "categoria": "TYPOS",
+   "tipo": "misspelling",
+   "mensaje": "Se ha encontrado un posible error ortográfico.",
+   "texto": "OGC"
+  },
+  {
+   "linea": 164,
+   "columna": 6,
+   "regla": "MORFOLOGIK_RULE_ES",
+   "categoria": "TYPOS",
+   "tipo": "misspelling",
+   "mensaje": "Se ha encontrado un posible error ortográfico.",
+   "texto": "RDF"
+  },
+  {
+   "linea": 169,
+   "columna": 6,
+   "regla": "MORFOLOGIK_RULE_ES",
+   "categoria": "TYPOS",
+   "tipo": "misspelling",
+   "mensaje": "Se ha encontrado un posible error ortográfico.",
+   "texto": "TTL"
+  },
+  {
+   "linea": 174,
+   "columna": 25,
+   "regla": "MORFOLOGIK_RULE_ES",
+   "categoria": "TYPOS",
+   "tipo": "misspelling",
+   "mensaje": "Se ha encontrado un posible error ortográfico.",
+   "texto": "DataService"
+  },
+  {
+   "linea": 176,
+   "columna": 95,
+   "regla": "SIGLAS",
+   "categoria": "MISSPELLING",
+   "tipo": "misspelling",
+   "mensaje": "El plural de las siglas no se marca gráficamente.",
+   "texto": "APIs"
+  },
+  {
+   "linea": 178,
+   "columna": 75,
+   "regla": "SIGLAS",
+   "categoria": "MISSPELLING",
+   "tipo": "misspelling",
+   "mensaje": "El plural de las siglas no se marca gráficamente.",
+   "texto": "APIs"
+  },
+  {
+   "linea": 178,
+   "columna": 187,
+   "regla": "MORFOLOGIK_RULE_ES",
+   "categoria": "TYPOS",
+   "tipo": "misspelling",
+   "mensaje": "Se ha encontrado un posible error ortográfico.",
+   "texto": "reutilizadores"
+  },
+  {
+   "linea": 184,
+   "columna": 2,
+   "regla": "WHITESPACE_RULE",
+   "categoria": "TYPOGRAPHY",
+   "tipo": "whitespace",
+   "mensaje": "Posible error tipográfico: múltiples espacios en blanco",
+   "texto": "   "
+  },
+  {
+   "linea": 184,
+   "columna": 50,
+   "regla": "MORFOLOGIK_RULE_ES",
+   "categoria": "TYPOS",
+   "tipo": "misspelling",
+   "mensaje": "Se ha encontrado un posible error ortográfico.",
+   "texto": "OpenAPI"
+  },
+  {
+   "linea": 185,
+   "columna": 8,
+   "regla": "MORFOLOGIK_RULE_ES",
+   "categoria": "TYPOS",
+   "tipo": "misspelling",
+   "mensaje": "Se ha encontrado un posible error ortográfico.",
+   "texto": "SLA"
+  },
+  {
+   "linea": 191,
+   "columna": 6,
+   "regla": "MORFOLOGIK_RULE_ES",
+   "categoria": "TYPOS",
+   "tipo": "misspelling",
+   "mensaje": "Se ha encontrado un posible error ortográfico.",
+   "texto": "RDF"
+  },
+  {
+   "linea": 196,
+   "columna": 6,
+   "regla": "MORFOLOGIK_RULE_ES",
+   "categoria": "TYPOS",
+   "tipo": "misspelling",
+   "mensaje": "Se ha encontrado un posible error ortográfico.",
+   "texto": "TTL"
+  },
+  {
+   "linea": 206,
+   "columna": 2,
+   "regla": "WHITESPACE_RULE",
+   "categoria": "TYPOGRAPHY",
+   "tipo": "whitespace",
+   "mensaje": "Posible error tipográfico: múltiples espacios en blanco",
+   "texto": "   "
+  },
+  {
+   "linea": 207,
+   "columna": 2,
+   "regla": "WHITESPACE_RULE",
+   "categoria": "TYPOGRAPHY",
+   "tipo": "whitespace",
+   "mensaje": "Posible error tipográfico: múltiples espacios en blanco",
+   "texto": "   "
+  },
+  {
+   "linea": 213,
+   "columna": 2,
+   "regla": "WHITESPACE_RULE",
+   "categoria": "TYPOGRAPHY",
+   "tipo": "whitespace",
+   "mensaje": "Posible error tipográfico: múltiples espacios en blanco",
+   "texto": "   "
+  },
+  {
+   "linea": 220,
+   "columna": 6,
+   "regla": "MORFOLOGIK_RULE_ES",
+   "categoria": "TYPOS",
+   "tipo": "misspelling",
+   "mensaje": "Se ha encontrado un posible error ortográfico.",
+   "texto": "RDF"
+  },
+  {
+   "linea": 225,
+   "columna": 6,
+   "regla": "MORFOLOGIK_RULE_ES",
+   "categoria": "TYPOS",
+   "tipo": "misspelling",
+   "mensaje": "Se ha encontrado un posible error ortográfico.",
+   "texto": "TTL"
+  },
+  {
+   "linea": 232,
+   "columna": 93,
+   "regla": "MORFOLOGIK_RULE_ES",
+   "categoria": "TYPOS",
+   "tipo": "misspelling",
+   "mensaje": "Se ha encontrado un posible error ortográfico.",
+   "texto": "bulk"
+  },
+  {
+   "linea": 232,
+   "columna": 98,
+   "regla": "MORFOLOGIK_RULE_ES",
+   "categoria": "TYPOS",
+   "tipo": "misspelling",
+   "mensaje": "Se ha encontrado un posible error ortográfico.",
+   "texto": "download"
+  },
+  {
+   "linea": 232,
+   "columna": 306,
+   "regla": "MORFOLOGIK_RULE_ES",
+   "categoria": "TYPOS",
+   "tipo": "misspelling",
+   "mensaje": "Se ha encontrado un posible error ortográfico.",
+   "texto": "shapefile"
+  },
+  {
+   "linea": 232,
+   "columna": 327,
+   "regla": "MORFOLOGIK_RULE_ES",
+   "categoria": "TYPOS",
+   "tipo": "misspelling",
+   "mensaje": "Se ha encontrado un posible error ortográfico.",
+   "texto": "ESRI"
+  },
+  {
+   "linea": 234,
+   "columna": 139,
+   "regla": "MORFOLOGIK_RULE_ES",
+   "categoria": "TYPOS",
+   "tipo": "misspelling",
+   "mensaje": "Se ha encontrado un posible error ortográfico.",
+   "texto": "metadato"
+  },
+  {
+   "linea": 234,
+   "columna": 148,
+   "regla": "MORFOLOGIK_RULE_ES",
+   "categoria": "TYPOS",
+   "tipo": "misspelling",
+   "mensaje": "Se ha encontrado un posible error ortográfico.",
+   "texto": "dct"
+  },
+  {
+   "linea": 234,
+   "columna": 152,
+   "regla": "MORFOLOGIK_RULE_ES",
+   "categoria": "TYPOS",
+   "tipo": "misspelling",
+   "mensaje": "Se ha encontrado un posible error ortográfico.",
+   "texto": "conformsTo"
+  },
+  {
+   "linea": 238,
+   "columna": 6,
+   "regla": "MORFOLOGIK_RULE_ES",
+   "categoria": "TYPOS",
+   "tipo": "misspelling",
+   "mensaje": "Se ha encontrado un posible error ortográfico.",
+   "texto": "RDF"
+  },
+  {
+   "linea": 243,
+   "columna": 6,
+   "regla": "MORFOLOGIK_RULE_ES",
+   "categoria": "TYPOS",
+   "tipo": "misspelling",
+   "mensaje": "Se ha encontrado un posible error ortográfico.",
+   "texto": "TTL"
+  }
+ ]
+}

@@ -1,0 +1,448 @@
+{
+ "fichero": "mdn--core-styling-basics-pseudo-classes-and-elements-index.md",
+ "palabras_prosa": 1132,
+ "version": "6.9-SNAPSHOT",
+ "avisos": [
+  {
+   "linea": 9,
+   "columna": 79,
+   "regla": "MORFOLOGIK_RULE_ES",
+   "categoria": "TYPOS",
+   "tipo": "misspelling",
+   "mensaje": "Se ha encontrado un posible error ortográfico.",
+   "texto": "pseudoclases"
+  },
+  {
+   "linea": 9,
+   "columna": 98,
+   "regla": "MORFOLOGIK_RULE_ES",
+   "categoria": "TYPOS",
+   "tipo": "misspelling",
+   "mensaje": "Se ha encontrado un posible error ortográfico.",
+   "texto": "pseudoelementos"
+  },
+  {
+   "linea": 12,
+   "columna": 1,
+   "regla": "WHITESPACE_RULE",
+   "categoria": "TYPOGRAPHY",
+   "tipo": "whitespace",
+   "mensaje": "Posible error tipográfico: múltiples espacios en blanco",
+   "texto": "  "
+  },
+  {
+   "linea": 40,
+   "columna": 16,
+   "regla": "MORFOLOGIK_RULE_ES",
+   "categoria": "TYPOS",
+   "tipo": "misspelling",
+   "mensaje": "Se ha encontrado un posible error ortográfico.",
+   "texto": "pseudoclase"
+  },
+  {
+   "linea": 42,
+   "columna": 5,
+   "regla": "MORFOLOGIK_RULE_ES",
+   "categoria": "TYPOS",
+   "tipo": "misspelling",
+   "mensaje": "Se ha encontrado un posible error ortográfico.",
+   "texto": "pseudoclase"
+  },
+  {
+   "linea": 44,
+   "columna": 5,
+   "regla": "MORFOLOGIK_RULE_ES",
+   "categoria": "TYPOS",
+   "tipo": "misspelling",
+   "mensaje": "Se ha encontrado un posible error ortográfico.",
+   "texto": "pseudoclases"
+  },
+  {
+   "linea": 50,
+   "columna": 25,
+   "regla": "MORFOLOGIK_RULE_ES",
+   "categoria": "TYPOS",
+   "tipo": "misspelling",
+   "mensaje": "Se ha encontrado un posible error ortográfico.",
+   "texto": "pseudoclases"
+  },
+  {
+   "linea": 56,
+   "columna": 249,
+   "regla": "MORFOLOGIK_RULE_ES",
+   "categoria": "TYPOS",
+   "tipo": "misspelling",
+   "mensaje": "Se ha encontrado un posible error ortográfico.",
+   "texto": "pseudoclase"
+  },
+  {
+   "linea": 56,
+   "columna": 260,
+   "regla": "COMMA_PARENTHESIS_WHITESPACE",
+   "categoria": "TYPOGRAPHY",
+   "tipo": "whitespace",
+   "mensaje": "Se deja un espacio después de coma y nunca antes del signo ortográfico.",
+   "texto": " {{cssxref(\":first-child\")}},"
+  },
+  {
+   "linea": 60,
+   "columna": 11,
+   "regla": "MORFOLOGIK_RULE_ES",
+   "categoria": "TYPOS",
+   "tipo": "misspelling",
+   "mensaje": "Se ha encontrado un posible error ortográfico.",
+   "texto": "pseudoclases"
+  },
+  {
+   "linea": 62,
+   "columna": 4,
+   "regla": "SPANISH_WORD_REPEAT_RULE",
+   "categoria": "MISC",
+   "tipo": "duplication",
+   "mensaje": "Posible error: repetición de una palabra",
+   "texto": "`:last-child`](/es/docs/Web/CSS/Reference/Selectors/:last-child)\n- [`:only-child`"
+  },
+  {
+   "linea": 66,
+   "columna": 4,
+   "regla": "ESPACIO_DESPUES_DE_PUNTO",
+   "categoria": "TYPOGRAPHY",
+   "tipo": "typographical",
+   "mensaje": "Falta un espacio tras el punto.",
+   "texto": "!NOTE"
+  },
+  {
+   "linea": 66,
+   "columna": 9,
+   "regla": "ES_UNPAIRED_BRACKETS",
+   "categoria": "PUNCTUATION",
+   "tipo": "typographical",
+   "mensaje": "Símbolo desparejado: Parece que falta un ‘[’.",
+   "texto": "]"
+  },
+  {
+   "linea": 67,
+   "columna": 22,
+   "regla": "MORFOLOGIK_RULE_ES",
+   "categoria": "TYPOS",
+   "tipo": "misspelling",
+   "mensaje": "Se ha encontrado un posible error ortográfico.",
+   "texto": "pseudoclases"
+  },
+  {
+   "linea": 67,
+   "columna": 37,
+   "regla": "MORFOLOGIK_RULE_ES",
+   "categoria": "TYPOS",
+   "tipo": "misspelling",
+   "mensaje": "Se ha encontrado un posible error ortográfico.",
+   "texto": "pseudoelementos"
+  },
+  {
+   "linea": 67,
+   "columna": 169,
+   "regla": "MORFOLOGIK_RULE_ES",
+   "categoria": "TYPOS",
+   "tipo": "misspelling",
+   "mensaje": "Se ha encontrado un posible error ortográfico.",
+   "texto": "aplicaríaa"
+  },
+  {
+   "linea": 69,
+   "columna": 5,
+   "regla": "MORFOLOGIK_RULE_ES",
+   "categoria": "TYPOS",
+   "tipo": "misspelling",
+   "mensaje": "Se ha encontrado un posible error ortográfico.",
+   "texto": "Pseudoclases"
+  },
+  {
+   "linea": 71,
+   "columna": 9,
+   "regla": "MORFOLOGIK_RULE_ES",
+   "categoria": "TYPOS",
+   "tipo": "misspelling",
+   "mensaje": "Se ha encontrado un posible error ortográfico.",
+   "texto": "pseudoclases"
+  },
+  {
+   "linea": 71,
+   "columna": 109,
+   "regla": "MORFOLOGIK_RULE_ES",
+   "categoria": "TYPOS",
+   "tipo": "misspelling",
+   "mensaje": "Se ha encontrado un posible error ortográfico.",
+   "texto": "pseudoclases"
+  },
+  {
+   "linea": 71,
+   "columna": 183,
+   "regla": "MORFOLOGIK_RULE_ES",
+   "categoria": "TYPOS",
+   "tipo": "misspelling",
+   "mensaje": "Se ha encontrado un posible error ortográfico.",
+   "texto": "pseudoclases"
+  },
+  {
+   "linea": 78,
+   "columna": 15,
+   "regla": "MORFOLOGIK_RULE_ES",
+   "categoria": "TYPOS",
+   "tipo": "misspelling",
+   "mensaje": "Se ha encontrado un posible error ortográfico.",
+   "texto": "pseudoelemento"
+  },
+  {
+   "linea": 80,
+   "columna": 5,
+   "regla": "MORFOLOGIK_RULE_ES",
+   "categoria": "TYPOS",
+   "tipo": "misspelling",
+   "mensaje": "Se ha encontrado un posible error ortográfico.",
+   "texto": "pseudoelementos"
+  },
+  {
+   "linea": 80,
+   "columna": 221,
+   "regla": "MORFOLOGIK_RULE_ES",
+   "categoria": "TYPOS",
+   "tipo": "misspelling",
+   "mensaje": "Se ha encontrado un posible error ortográfico.",
+   "texto": "pseudoelementos"
+  },
+  {
+   "linea": 86,
+   "columna": 4,
+   "regla": "ESPACIO_DESPUES_DE_PUNTO",
+   "categoria": "TYPOGRAPHY",
+   "tipo": "typographical",
+   "mensaje": "Falta un espacio tras el punto.",
+   "texto": "!NOTE"
+  },
+  {
+   "linea": 86,
+   "columna": 9,
+   "regla": "ES_UNPAIRED_BRACKETS",
+   "categoria": "PUNCTUATION",
+   "tipo": "typographical",
+   "mensaje": "Símbolo desparejado: Parece que falta un ‘[’.",
+   "texto": "]"
+  },
+  {
+   "linea": 87,
+   "columna": 27,
+   "regla": "MORFOLOGIK_RULE_ES",
+   "categoria": "TYPOS",
+   "tipo": "misspelling",
+   "mensaje": "Se ha encontrado un posible error ortográfico.",
+   "texto": "pseudoelementos"
+  },
+  {
+   "linea": 87,
+   "columna": 232,
+   "regla": "MORFOLOGIK_RULE_ES",
+   "categoria": "TYPOS",
+   "tipo": "misspelling",
+   "mensaje": "Se ha encontrado un posible error ortográfico.",
+   "texto": "pseudoelementos"
+  },
+  {
+   "linea": 91,
+   "columna": 4,
+   "regla": "MORFOLOGIK_RULE_ES",
+   "categoria": "TYPOS",
+   "tipo": "misspelling",
+   "mensaje": "Se ha encontrado un posible error ortográfico.",
+   "texto": "pseudoelemento"
+  },
+  {
+   "linea": 99,
+   "columna": 13,
+   "regla": "MORFOLOGIK_RULE_ES",
+   "categoria": "TYPOS",
+   "tipo": "misspelling",
+   "mensaje": "Se ha encontrado un posible error ortográfico.",
+   "texto": "pseudoclases"
+  },
+  {
+   "linea": 99,
+   "columna": 28,
+   "regla": "MORFOLOGIK_RULE_ES",
+   "categoria": "TYPOS",
+   "tipo": "misspelling",
+   "mensaje": "Se ha encontrado un posible error ortográfico.",
+   "texto": "pseudoelementos"
+  },
+  {
+   "linea": 110,
+   "columna": 22,
+   "regla": "INCORRECT_SPACES",
+   "categoria": "TYPOGRAPHY",
+   "tipo": "typographical",
+   "mensaje": "Sobra un espacio.",
+   "texto": "con :"
+  },
+  {
+   "linea": 110,
+   "columna": 28,
+   "regla": "MORFOLOGIK_RULE_ES",
+   "categoria": "TYPOS",
+   "tipo": "misspelling",
+   "mensaje": "Se ha encontrado un posible error ortográfico.",
+   "texto": "before"
+  },
+  {
+   "linea": 110,
+   "columna": 35,
+   "regla": "INCORRECT_SPACES",
+   "categoria": "TYPOGRAPHY",
+   "tipo": "typographical",
+   "mensaje": "Sobra un espacio.",
+   "texto": "y :"
+  },
+  {
+   "linea": 110,
+   "columna": 39,
+   "regla": "MORFOLOGIK_RULE_ES",
+   "categoria": "TYPOS",
+   "tipo": "misspelling",
+   "mensaje": "Se ha encontrado un posible error ortográfico.",
+   "texto": "after"
+  },
+  {
+   "linea": 112,
+   "columna": 15,
+   "regla": "MORFOLOGIK_RULE_ES",
+   "categoria": "TYPOS",
+   "tipo": "misspelling",
+   "mensaje": "Se ha encontrado un posible error ortográfico.",
+   "texto": "pseudoelementos"
+  },
+  {
+   "linea": 114,
+   "columna": 135,
+   "regla": "WHITESPACE_RULE",
+   "categoria": "TYPOGRAPHY",
+   "tipo": "whitespace",
+   "mensaje": "Posible error tipográfico: múltiples espacios en blanco",
+   "texto": " {{cssxref(\"content\")}} "
+  },
+  {
+   "linea": 114,
+   "columna": 219,
+   "regla": "MORFOLOGIK_RULE_ES",
+   "categoria": "TYPOS",
+   "tipo": "misspelling",
+   "mensaje": "Se ha encontrado un posible error ortográfico.",
+   "texto": "pseudoelemento"
+  },
+  {
+   "linea": 120,
+   "columna": 30,
+   "regla": "MORFOLOGIK_RULE_ES",
+   "categoria": "TYPOS",
+   "tipo": "misspelling",
+   "mensaje": "Se ha encontrado un posible error ortográfico.",
+   "texto": "pseudoelementos"
+  },
+  {
+   "linea": 124,
+   "columna": 7,
+   "regla": "MORFOLOGIK_RULE_ES",
+   "categoria": "TYPOS",
+   "tipo": "misspelling",
+   "mensaje": "Se ha encontrado un posible error ortográfico.",
+   "texto": "pseudoelementos"
+  },
+  {
+   "linea": 126,
+   "columna": 68,
+   "regla": "MORFOLOGIK_RULE_ES",
+   "categoria": "TYPOS",
+   "tipo": "misspelling",
+   "mensaje": "Se ha encontrado un posible error ortográfico.",
+   "texto": "pseudoelemento"
+  },
+  {
+   "linea": 130,
+   "columna": 15,
+   "regla": "MORFOLOGIK_RULE_ES",
+   "categoria": "TYPOS",
+   "tipo": "misspelling",
+   "mensaje": "Se ha encontrado un posible error ortográfico.",
+   "texto": "pseudoelementos"
+  },
+  {
+   "linea": 130,
+   "columna": 406,
+   "regla": "MORFOLOGIK_RULE_ES",
+   "categoria": "TYPOS",
+   "tipo": "misspelling",
+   "mensaje": "Se ha encontrado un posible error ortográfico.",
+   "texto": "pseudoelementos"
+  },
+  {
+   "linea": 130,
+   "columna": 421,
+   "regla": "WHITESPACE_RULE",
+   "categoria": "TYPOGRAPHY",
+   "tipo": "whitespace",
+   "mensaje": "Posible error tipográfico: múltiples espacios en blanco",
+   "texto": " {{cssxref(\"::before\")}} "
+  },
+  {
+   "linea": 130,
+   "columna": 447,
+   "regla": "COMMA_PARENTHESIS_WHITESPACE",
+   "categoria": "TYPOGRAPHY",
+   "tipo": "whitespace",
+   "mensaje": "No se deja un espacio antes del punto.",
+   "texto": " {{cssxref(\"::after\")}}."
+  },
+  {
+   "linea": 130,
+   "columna": 538,
+   "regla": "WHITESPACE_RULE",
+   "categoria": "TYPOGRAPHY",
+   "tipo": "whitespace",
+   "mensaje": "Posible error tipográfico: múltiples espacios en blanco",
+   "texto": " {{cssxref(\"content\")}} "
+  },
+  {
+   "linea": 134,
+   "columna": 23,
+   "regla": "MORFOLOGIK_RULE_ES",
+   "categoria": "TYPOS",
+   "tipo": "misspelling",
+   "mensaje": "Se ha encontrado un posible error ortográfico.",
+   "texto": "pseudoclases"
+  },
+  {
+   "linea": 134,
+   "columna": 38,
+   "regla": "MORFOLOGIK_RULE_ES",
+   "categoria": "TYPOS",
+   "tipo": "misspelling",
+   "mensaje": "Se ha encontrado un posible error ortográfico.",
+   "texto": "pseudoelementos"
+  },
+  {
+   "linea": 136,
+   "columna": 9,
+   "regla": "MORFOLOGIK_RULE_ES",
+   "categoria": "TYPOS",
+   "tipo": "misspelling",
+   "mensaje": "Se ha encontrado un posible error ortográfico.",
+   "texto": "pseudoclases"
+  },
+  {
+   "linea": 191,
+   "columna": 5,
+   "regla": "MORFOLOGIK_RULE_ES",
+   "categoria": "TYPOS",
+   "tipo": "misspelling",
+   "mensaje": "Se ha encontrado un posible error ortográfico.",
+   "texto": "Pseudoelementos"
+  }
+ ]
+}

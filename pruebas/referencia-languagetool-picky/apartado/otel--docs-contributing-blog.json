@@ -1,0 +1,349 @@
+{
+ "fichero": "otel--docs-contributing-blog.md",
+ "palabras_prosa": 972,
+ "version": "6.9-SNAPSHOT",
+ "avisos": [
+  {
+   "linea": 9,
+   "columna": 13,
+   "regla": "MORFOLOGIK_RULE_ES",
+   "categoria": "TYPOS",
+   "tipo": "misspelling",
+   "mensaje": "Se ha encontrado un posible error ortográfico.",
+   "texto": "OpenTelemetry"
+  },
+  {
+   "linea": 10,
+   "columna": 65,
+   "regla": "MORFOLOGIK_RULE_ES",
+   "categoria": "TYPOS",
+   "tipo": "misspelling",
+   "mensaje": "Se ha encontrado un posible error ortográfico.",
+   "texto": "OpenTelemetry"
+  },
+  {
+   "linea": 17,
+   "columna": 69,
+   "regla": "COMILLAS_TIPOGRAFICAS",
+   "categoria": "ACCURATE_TYPOGRAPHY",
+   "tipo": "typographical",
+   "mensaje": "En una tipografía cuidada, use comillas tipográficas.",
+   "texto": "\"sí\""
+  },
+  {
+   "linea": 18,
+   "columna": 10,
+   "regla": "MORFOLOGIK_RULE_ES",
+   "categoria": "TYPOS",
+   "tipo": "misspelling",
+   "mensaje": "Se ha encontrado un posible error ortográfico.",
+   "texto": "issue"
+  },
+  {
+   "linea": 18,
+   "columna": 32,
+   "regla": "MORFOLOGIK_RULE_ES",
+   "categoria": "TYPOS",
+   "tipo": "misspelling",
+   "mensaje": "Se ha encontrado un posible error ortográfico.",
+   "texto": "PR"
+  },
+  {
+   "linea": 22,
+   "columna": 1,
+   "regla": "MORFOLOGIK_RULE_ES",
+   "categoria": "TYPOS",
+   "tipo": "misspelling",
+   "mensaje": "Se ha encontrado un posible error ortográfico.",
+   "texto": "OpenTelemetry"
+  },
+  {
+   "linea": 28,
+   "columna": 23,
+   "regla": "MORFOLOGIK_RULE_ES",
+   "categoria": "TYPOS",
+   "tipo": "misspelling",
+   "mensaje": "Se ha encontrado un posible error ortográfico.",
+   "texto": "OpenTelemetry"
+  },
+  {
+   "linea": 35,
+   "columna": 1,
+   "regla": "MORFOLOGIK_RULE_ES",
+   "categoria": "TYPOS",
+   "tipo": "misspelling",
+   "mensaje": "Se ha encontrado un posible error ortográfico.",
+   "texto": "OpenTelemetry"
+  },
+  {
+   "linea": 42,
+   "columna": 65,
+   "regla": "MORFOLOGIK_RULE_ES",
+   "categoria": "TYPOS",
+   "tipo": "misspelling",
+   "mensaje": "Se ha encontrado un posible error ortográfico.",
+   "texto": "commit"
+  },
+  {
+   "linea": 50,
+   "columna": 1,
+   "regla": "MORFOLOGIK_RULE_ES",
+   "categoria": "TYPOS",
+   "tipo": "misspelling",
+   "mensaje": "Se ha encontrado un posible error ortográfico.",
+   "texto": "OpenTelemetry"
+  },
+  {
+   "linea": 52,
+   "columna": 29,
+   "regla": "MORFOLOGIK_RULE_ES",
+   "categoria": "TYPOS",
+   "tipo": "misspelling",
+   "mensaje": "Se ha encontrado un posible error ortográfico.",
+   "texto": "OpenTelemetry"
+  },
+  {
+   "linea": 53,
+   "columna": 35,
+   "regla": "MORFOLOGIK_RULE_ES",
+   "categoria": "TYPOS",
+   "tipo": "misspelling",
+   "mensaje": "Se ha encontrado un posible error ortográfico.",
+   "texto": "OpenTelemetry"
+  },
+  {
+   "linea": 56,
+   "columna": 20,
+   "regla": "MORFOLOGIK_RULE_ES",
+   "categoria": "TYPOS",
+   "tipo": "misspelling",
+   "mensaje": "Se ha encontrado un posible error ortográfico.",
+   "texto": "OpenTelemetry"
+  },
+  {
+   "linea": 64,
+   "columna": 10,
+   "regla": "MORFOLOGIK_RULE_ES",
+   "categoria": "TYPOS",
+   "tipo": "misspelling",
+   "mensaje": "Se ha encontrado un posible error ortográfico.",
+   "texto": "issue"
+  },
+  {
+   "linea": 70,
+   "columna": 1,
+   "regla": "WHITESPACE_RULE",
+   "categoria": "TYPOGRAPHY",
+   "tipo": "whitespace",
+   "mensaje": "Posible error tipográfico: múltiples espacios en blanco",
+   "texto": "  "
+  },
+  {
+   "linea": 71,
+   "columna": 32,
+   "regla": "MORFOLOGIK_RULE_ES",
+   "categoria": "TYPOS",
+   "tipo": "misspelling",
+   "mensaje": "Se ha encontrado un posible error ortográfico.",
+   "texto": "CNCF"
+  },
+  {
+   "linea": 71,
+   "columna": 55,
+   "regla": "MORFOLOGIK_RULE_ES",
+   "categoria": "TYPOS",
+   "tipo": "misspelling",
+   "mensaje": "Se ha encontrado un posible error ortográfico.",
+   "texto": "Jaeger"
+  },
+  {
+   "linea": 72,
+   "columna": 16,
+   "regla": "MORFOLOGIK_RULE_ES",
+   "categoria": "TYPOS",
+   "tipo": "misspelling",
+   "mensaje": "Se ha encontrado un posible error ortográfico.",
+   "texto": "Prometheus"
+  },
+  {
+   "linea": 76,
+   "columna": 15,
+   "regla": "MORFOLOGIK_RULE_ES",
+   "categoria": "TYPOS",
+   "tipo": "misspelling",
+   "mensaje": "Se ha encontrado un posible error ortográfico.",
+   "texto": "PR"
+  },
+  {
+   "linea": 81,
+   "columna": 50,
+   "regla": "MORFOLOGIK_RULE_ES",
+   "categoria": "TYPOS",
+   "tipo": "misspelling",
+   "mensaje": "Se ha encontrado un posible error ortográfico.",
+   "texto": "issue"
+  },
+  {
+   "linea": 86,
+   "columna": 7,
+   "regla": "MORFOLOGIK_RULE_ES",
+   "categoria": "TYPOS",
+   "tipo": "misspelling",
+   "mensaje": "Se ha encontrado un posible error ortográfico.",
+   "texto": "issue"
+  },
+  {
+   "linea": 87,
+   "columna": 1,
+   "regla": "PROCEDER_A",
+   "categoria": "STYLE",
+   "tipo": "style",
+   "mensaje": "Puede conseguir una redacción más fluida prescindiendo del verbo comodín ‘proceder’.",
+   "texto": "proceder a enviar"
+  },
+  {
+   "linea": 92,
+   "columna": 37,
+   "regla": "MORFOLOGIK_RULE_ES",
+   "categoria": "TYPOS",
+   "tipo": "misspelling",
+   "mensaje": "Se ha encontrado un posible error ortográfico.",
+   "texto": "OpenTelemetry"
+  },
+  {
+   "linea": 94,
+   "columna": 1,
+   "regla": "ES_REPEATEDWORDS_PROPONER",
+   "categoria": "REPETITIONS_STYLE",
+   "tipo": "style",
+   "mensaje": "Esta palabra ya ha aparecido en una de las frases inmediatamente anteriores. Puede usar un sinónimo para hacer más interesante el texto, excepto si la repetición es intencionada.",
+   "texto": "proponer"
+  },
+  {
+   "linea": 94,
+   "columna": 46,
+   "regla": "COMILLAS_TIPOGRAFICAS",
+   "categoria": "ACCURATE_TYPOGRAPHY",
+   "tipo": "typographical",
+   "mensaje": "En una tipografía cuidada, use comillas tipográficas.",
+   "texto": "\""
+  },
+  {
+   "linea": 94,
+   "columna": 71,
+   "regla": "COMILLAS_TIPOGRAFICAS",
+   "categoria": "ACCURATE_TYPOGRAPHY",
+   "tipo": "typographical",
+   "mensaje": "En una tipografía cuidada, use comillas tipográficas.",
+   "texto": "\""
+  },
+  {
+   "linea": 94,
+   "columna": 74,
+   "regla": "MORFOLOGIK_RULE_ES",
+   "categoria": "TYPOS",
+   "tipo": "misspelling",
+   "mensaje": "Se ha encontrado un posible error ortográfico.",
+   "texto": "CfC"
+  },
+  {
+   "linea": 103,
+   "columna": 55,
+   "regla": "MORFOLOGIK_RULE_ES",
+   "categoria": "TYPOS",
+   "tipo": "misspelling",
+   "mensaje": "Se ha encontrado un posible error ortográfico.",
+   "texto": "fork"
+  },
+  {
+   "linea": 108,
+   "columna": 5,
+   "regla": "MORFOLOGIK_RULE_ES",
+   "categoria": "TYPOS",
+   "tipo": "misspelling",
+   "mensaje": "Se ha encontrado un posible error ortográfico.",
+   "texto": "Fork"
+  },
+  {
+   "linea": 110,
+   "columna": 26,
+   "regla": "MORFOLOGIK_RULE_ES",
+   "categoria": "TYPOS",
+   "tipo": "misspelling",
+   "mensaje": "Se ha encontrado un posible error ortográfico.",
+   "texto": "fork"
+  },
+  {
+   "linea": 119,
+   "columna": 1,
+   "regla": "WHITESPACE_RULE",
+   "categoria": "TYPOGRAPHY",
+   "tipo": "whitespace",
+   "mensaje": "Posible error tipográfico: múltiples espacios en blanco",
+   "texto": "   "
+  },
+  {
+   "linea": 129,
+   "columna": 5,
+   "regla": "MORFOLOGIK_RULE_ES",
+   "categoria": "TYPOS",
+   "tipo": "misspelling",
+   "mensaje": "Se ha encontrado un posible error ortográfico.",
+   "texto": "archetypes"
+  },
+  {
+   "linea": 137,
+   "columna": 17,
+   "regla": "REP_CREAR",
+   "categoria": "REPETITIONS_STYLE",
+   "tipo": "style",
+   "mensaje": "Esta expresión ya ha aparecido antes. Puede sustituirla por otra para hacer más variado el texto.",
+   "texto": "crear"
+  },
+  {
+   "linea": 137,
+   "columna": 26,
+   "regla": "MORFOLOGIK_RULE_ES",
+   "categoria": "TYPOS",
+   "tipo": "misspelling",
+   "mensaje": "Se ha encontrado un posible error ortográfico.",
+   "texto": "fork"
+  },
+  {
+   "linea": 138,
+   "columna": 1,
+   "regla": "UPPERCASE_SENTENCE_START",
+   "categoria": "CASING",
+   "tipo": "typographical",
+   "mensaje": "Esta frase no empieza con mayúscula.",
+   "texto": "crear"
+  },
+  {
+   "linea": 161,
+   "columna": 12,
+   "regla": "MORFOLOGIK_RULE_ES",
+   "categoria": "TYPOS",
+   "tipo": "misspelling",
+   "mensaje": "Se ha encontrado un posible error ortográfico.",
+   "texto": "OpenTelemetry"
+  },
+  {
+   "linea": 173,
+   "columna": 53,
+   "regla": "MORFOLOGIK_RULE_ES",
+   "categoria": "TYPOS",
+   "tipo": "misspelling",
+   "mensaje": "Se ha encontrado un posible error ortográfico.",
+   "texto": "OpenTelemetry"
+  },
+  {
+   "linea": 177,
+   "columna": 24,
+   "regla": "MORFOLOGIK_RULE_ES",
+   "categoria": "TYPOS",
+   "tipo": "misspelling",
+   "mensaje": "Se ha encontrado un posible error ortográfico.",
+   "texto": "OpenTelemetry"
+  }
+ ]
+}

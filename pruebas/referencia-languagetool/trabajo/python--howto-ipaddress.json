@@ -1,0 +1,151 @@
+{
+ "fichero": "python--howto-ipaddress.md",
+ "palabras_prosa": 1209,
+ "version": "6.9-SNAPSHOT",
+ "avisos": [
+  {
+   "linea": 1,
+   "columna": 17,
+   "regla": "DIACRITICS_02",
+   "categoria": "DIACRITICS",
+   "tipo": "misspelling",
+   "mensaje": "Si es adjetivo o nombre, se escribe con tilde.",
+   "texto": "modulo"
+  },
+  {
+   "linea": 1,
+   "columna": 25,
+   "regla": "MORFOLOGIK_RULE_ES",
+   "categoria": "TYPOS",
+   "tipo": "misspelling",
+   "mensaje": "Se ha encontrado un posible error ortográfico.",
+   "texto": "ipaddress"
+  },
+  {
+   "linea": 5,
+   "columna": 7,
+   "regla": "MORFOLOGIK_RULE_ES",
+   "categoria": "TYPOS",
+   "tipo": "misspelling",
+   "mensaje": "Se ha encontrado un posible error ortográfico.",
+   "texto": "Moody"
+  },
+  {
+   "linea": 13,
+   "columna": 42,
+   "regla": "MORFOLOGIK_RULE_ES",
+   "categoria": "TYPOS",
+   "tipo": "misspelling",
+   "mensaje": "Se ha encontrado un posible error ortográfico.",
+   "texto": "Address"
+  },
+  {
+   "linea": 13,
+   "columna": 50,
+   "regla": "MORFOLOGIK_RULE_ES",
+   "categoria": "TYPOS",
+   "tipo": "misspelling",
+   "mensaje": "Se ha encontrado un posible error ortográfico.",
+   "texto": "Network"
+  },
+  {
+   "linea": 15,
+   "columna": 79,
+   "regla": "PRIMER_PRIMERA",
+   "categoria": "AGREEMENT_NOUNS",
+   "tipo": "inconsistency",
+   "mensaje": "Error de concordancia",
+   "texto": "primer"
+  },
+  {
+   "linea": 25,
+   "columna": 194,
+   "regla": "DIACRITICS_VERB_N_ADJ",
+   "categoria": "DIACRITICS",
+   "tipo": "misspelling",
+   "mensaje": "Si es adjetivo o nombre, se escribe con tilde.",
+   "texto": "fabrica"
+  },
+  {
+   "linea": 37,
+   "columna": 192,
+   "regla": "YA_QUE",
+   "categoria": "PUNCTUATION",
+   "tipo": "uncategorized",
+   "mensaje": "Como locución causal, se escribe con coma.",
+   "texto": " ya que"
+  },
+  {
+   "linea": 37,
+   "columna": 213,
+   "regla": "MORFOLOGIK_RULE_ES",
+   "categoria": "TYPOS",
+   "tipo": "misspelling",
+   "mensaje": "Se ha encontrado un posible error ortográfico.",
+   "texto": "ip"
+  },
+  {
+   "linea": 37,
+   "columna": 216,
+   "regla": "MORFOLOGIK_RULE_ES",
+   "categoria": "TYPOS",
+   "tipo": "misspelling",
+   "mensaje": "Se ha encontrado un posible error ortográfico.",
+   "texto": "on"
+  },
+  {
+   "linea": 51,
+   "columna": 49,
+   "regla": "MORFOLOGIK_RULE_ES",
+   "categoria": "TYPOS",
+   "tipo": "misspelling",
+   "mensaje": "Se ha encontrado un posible error ortográfico.",
+   "texto": "Address"
+  },
+  {
+   "linea": 51,
+   "columna": 57,
+   "regla": "MORFOLOGIK_RULE_ES",
+   "categoria": "TYPOS",
+   "tipo": "misspelling",
+   "mensaje": "Se ha encontrado un posible error ortográfico.",
+   "texto": "Network"
+  },
+  {
+   "linea": 53,
+   "columna": 46,
+   "regla": "MORFOLOGIK_RULE_ES",
+   "categoria": "TYPOS",
+   "tipo": "misspelling",
+   "mensaje": "Se ha encontrado un posible error ortográfico.",
+   "texto": "IPv"
+  },
+  {
+   "linea": 53,
+   "columna": 54,
+   "regla": "MORFOLOGIK_RULE_ES",
+   "categoria": "TYPOS",
+   "tipo": "misspelling",
+   "mensaje": "Se ha encontrado un posible error ortográfico.",
+   "texto": "AddressNetwork"
+  },
+  {
+   "linea": 63,
+   "columna": 115,
+   "regla": "AGREEMENT_DET_NOUN",
+   "categoria": "AGREEMENT_NOUNS",
+   "tipo": "inconsistency",
+   "mensaje": "Error de concordancia.",
+   "texto": "cualquier bits"
+  },
+  {
+   "linea": 85,
+   "columna": 53,
+   "regla": "COMMA_PARENTHESIS_WHITESPACE",
+   "categoria": "TYPOGRAPHY",
+   "tipo": "whitespace",
+   "mensaje": "No se deja un espacio antes de un paréntesis derecho.",
+   "texto": " )"
+  }
+ ]
+}

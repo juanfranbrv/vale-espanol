@@ -1,0 +1,340 @@
+{
+ "fichero": "datosgobes--docs-validation.md",
+ "palabras_prosa": 603,
+ "version": "6.9-SNAPSHOT",
+ "avisos": [
+  {
+   "linea": 1,
+   "columna": 151,
+   "regla": "MORFOLOGIK_RULE_ES",
+   "categoria": "TYPOS",
+   "tipo": "misspelling",
+   "mensaje": "Se ha encontrado un posible error ortográfico.",
+   "texto": "SHACL"
+  },
+  {
+   "linea": 1,
+   "columna": 317,
+   "regla": "MORFOLOGIK_RULE_ES",
+   "categoria": "TYPOS",
+   "tipo": "misspelling",
+   "mensaje": "Se ha encontrado un posible error ortográfico.",
+   "texto": "SHACL"
+  },
+  {
+   "linea": 3,
+   "columna": 104,
+   "regla": "MORFOLOGIK_RULE_ES",
+   "categoria": "TYPOS",
+   "tipo": "misspelling",
+   "mensaje": "Se ha encontrado un posible error ortográfico.",
+   "texto": "SHACL"
+  },
+  {
+   "linea": 7,
+   "columna": 12,
+   "regla": "MORFOLOGIK_RULE_ES",
+   "categoria": "TYPOS",
+   "tipo": "misspelling",
+   "mensaje": "Se ha encontrado un posible error ortográfico.",
+   "texto": "SHACL"
+  },
+  {
+   "linea": 7,
+   "columna": 219,
+   "regla": "MORFOLOGIK_RULE_ES",
+   "categoria": "TYPOS",
+   "tipo": "misspelling",
+   "mensaje": "Se ha encontrado un posible error ortográfico.",
+   "texto": "SHACL"
+  },
+  {
+   "linea": 7,
+   "columna": 294,
+   "regla": "COMMA_MARCADOR_DISCURSIVO",
+   "categoria": "PUNCTUATION",
+   "tipo": "uncategorized",
+   "mensaje": "Esta locución se escribe normalmente entre comas. Use un punto y coma para empezar una nueva frase que contrasta con la anterior.",
+   "texto": "embargo"
+  },
+  {
+   "linea": 7,
+   "columna": 313,
+   "regla": "MORFOLOGIK_RULE_ES",
+   "categoria": "TYPOS",
+   "tipo": "misspelling",
+   "mensaje": "Se ha encontrado un posible error ortográfico.",
+   "texto": "SHACL"
+  },
+  {
+   "linea": 9,
+   "columna": 330,
+   "regla": "ES_UNPAIRED_BRACKETS",
+   "categoria": "PUNCTUATION",
+   "tipo": "typographical",
+   "mensaje": "Símbolo desparejado: Parece que falta un ‘[’.",
+   "texto": "]"
+  },
+  {
+   "linea": 9,
+   "columna": 335,
+   "regla": "MORFOLOGIK_RULE_ES",
+   "categoria": "TYPOS",
+   "tipo": "misspelling",
+   "mensaje": "Se ha encontrado un posible error ortográfico.",
+   "texto": "SHACL"
+  },
+  {
+   "linea": 9,
+   "columna": 341,
+   "regla": "MORFOLOGIK_RULE_ES",
+   "categoria": "TYPOS",
+   "tipo": "misspelling",
+   "mensaje": "Se ha encontrado un posible error ortográfico.",
+   "texto": "playground"
+  },
+  {
+   "linea": 9,
+   "columna": 394,
+   "regla": "ES_UNPAIRED_BRACKETS",
+   "categoria": "PUNCTUATION",
+   "tipo": "typographical",
+   "mensaje": "Símbolo desparejado: Parece que falta un ‘[’.",
+   "texto": "]"
+  },
+  {
+   "linea": 9,
+   "columna": 494,
+   "regla": "MORFOLOGIK_RULE_ES",
+   "categoria": "TYPOS",
+   "tipo": "misspelling",
+   "mensaje": "Se ha encontrado un posible error ortográfico.",
+   "texto": "SHACL"
+  },
+  {
+   "linea": 9,
+   "columna": 513,
+   "regla": "COMA_Y_PUNTO",
+   "categoria": "PUNCTUATION",
+   "tipo": "uncategorized",
+   "mensaje": "Dos signos de puntuación seguidos. ¿Quería usar el punto o la coma?",
+   "texto": ".,"
+  },
+  {
+   "linea": 9,
+   "columna": 575,
+   "regla": "MORFOLOGIK_RULE_ES",
+   "categoria": "TYPOS",
+   "tipo": "misspelling",
+   "mensaje": "Se ha encontrado un posible error ortográfico.",
+   "texto": "SHACL"
+  },
+  {
+   "linea": 11,
+   "columna": 3,
+   "regla": "CAPITALIZATION_AFTER_QUESTION_MARK",
+   "categoria": "TYPOGRAPHY",
+   "tipo": "typographical",
+   "mensaje": "Posible error de puntuación o mayúsculas.",
+   "texto": "! info"
+  },
+  {
+   "linea": 18,
+   "columna": 10,
+   "regla": "MORFOLOGIK_RULE_ES",
+   "categoria": "TYPOS",
+   "tipo": "misspelling",
+   "mensaje": "Se ha encontrado un posible error ortográfico.",
+   "texto": "SHACL"
+  },
+  {
+   "linea": 43,
+   "columna": 1,
+   "regla": "INCORRECT_SPACES",
+   "categoria": "TYPOGRAPHY",
+   "tipo": "typographical",
+   "mensaje": "Sobra un espacio.",
+   "texto": "\n!"
+  },
+  {
+   "linea": 44,
+   "columna": 3,
+   "regla": "CAPITALIZATION_AFTER_QUESTION_MARK",
+   "categoria": "TYPOGRAPHY",
+   "tipo": "typographical",
+   "mensaje": "Posible error de puntuación o mayúsculas.",
+   "texto": "! tip"
+  },
+  {
+   "linea": 56,
+   "columna": 9,
+   "regla": "MORFOLOGIK_RULE_ES",
+   "categoria": "TYPOS",
+   "tipo": "misspelling",
+   "mensaje": "Se ha encontrado un posible error ortográfico.",
+   "texto": "SHACL"
+  },
+  {
+   "linea": 69,
+   "columna": 9,
+   "regla": "MORFOLOGIK_RULE_ES",
+   "categoria": "TYPOS",
+   "tipo": "misspelling",
+   "mensaje": "Se ha encontrado un posible error ortográfico.",
+   "texto": "SHACL"
+  },
+  {
+   "linea": 79,
+   "columna": 4,
+   "regla": "MORFOLOGIK_RULE_ES",
+   "categoria": "TYPOS",
+   "tipo": "misspelling",
+   "mensaje": "Se ha encontrado un posible error ortográfico.",
+   "texto": "HVD"
+  },
+  {
+   "linea": 81,
+   "columna": 6,
+   "regla": "SPANISH_WORD_REPEAT_RULE",
+   "categoria": "MISC",
+   "tipo": "duplication",
+   "mensaje": "Posible error: repetición de una palabra",
+   "texto": "`shacl_dataservice_hvd_shape.ttl`](https://datosgobes.github.io/DCAT-AP-ES/releases/1.0.0/shacl/hvd/shacl_dataservice_hvd_shape.ttl)\n  - [`shacl_dataset_hvd_shape.ttl`"
+  },
+  {
+   "linea": 88,
+   "columna": 9,
+   "regla": "MORFOLOGIK_RULE_ES",
+   "categoria": "TYPOS",
+   "tipo": "misspelling",
+   "mensaje": "Se ha encontrado un posible error ortográfico.",
+   "texto": "SHACL"
+  },
+  {
+   "linea": 99,
+   "columna": 6,
+   "regla": "SPANISH_WORD_REPEAT_RULE",
+   "categoria": "MISC",
+   "tipo": "duplication",
+   "mensaje": "Posible error: repetición de una palabra",
+   "texto": "`shacl_imports.ttl`](https://datosgobes.github.io/DCAT-AP-ES/releases/1.0.0/shacl/shacl_imports.ttl)\n  - [`shacl_mdr_imports.ttl`"
+  },
+  {
+   "linea": 102,
+   "columna": 3,
+   "regla": "CAPITALIZATION_AFTER_QUESTION_MARK",
+   "categoria": "TYPOGRAPHY",
+   "tipo": "typographical",
+   "mensaje": "Posible error de puntuación o mayúsculas.",
+   "texto": "! info"
+  },
+  {
+   "linea": 116,
+   "columna": 9,
+   "regla": "MORFOLOGIK_RULE_ES",
+   "categoria": "TYPOS",
+   "tipo": "misspelling",
+   "mensaje": "Se ha encontrado un posible error ortográfico.",
+   "texto": "SHACL"
+  },
+  {
+   "linea": 126,
+   "columna": 4,
+   "regla": "MORFOLOGIK_RULE_ES",
+   "categoria": "TYPOS",
+   "tipo": "misspelling",
+   "mensaje": "Se ha encontrado un posible error ortográfico.",
+   "texto": "HVD"
+  },
+  {
+   "linea": 128,
+   "columna": 6,
+   "regla": "SPANISH_WORD_REPEAT_RULE",
+   "categoria": "MISC",
+   "tipo": "duplication",
+   "mensaje": "Posible error: repetición de una palabra",
+   "texto": "`shacl_dataservice_hvd_shape.ttl`](https://datosgobes.github.io/DCAT-AP-ES/releases/1.0.0/shacl/hvd/shacl_dataservice_hvd_shape.ttl)\n  - [`shacl_dataset_hvd_shape.ttl`"
+  },
+  {
+   "linea": 133,
+   "columna": 6,
+   "regla": "SPANISH_WORD_REPEAT_RULE",
+   "categoria": "MISC",
+   "tipo": "duplication",
+   "mensaje": "Posible error: repetición de una palabra",
+   "texto": "`shacl_imports.ttl`](https://datosgobes.github.io/DCAT-AP-ES/releases/1.0.0/shacl/shacl_imports.ttl)\n  - [`shacl_mdr_imports.ttl`"
+  },
+  {
+   "linea": 136,
+   "columna": 4,
+   "regla": "ES_UNPAIRED_BRACKETS",
+   "categoria": "PUNCTUATION",
+   "tipo": "typographical",
+   "mensaje": "Símbolo desparejado: Parece que falta un ‘[’.",
+   "texto": "]"
+  },
+  {
+   "linea": 136,
+   "columna": 7,
+   "regla": "MORFOLOGIK_RULE_ES",
+   "categoria": "TYPOS",
+   "tipo": "misspelling",
+   "mensaje": "Se ha encontrado un posible error ortográfico.",
+   "texto": "SHACL"
+  },
+  {
+   "linea": 136,
+   "columna": 13,
+   "regla": "MORFOLOGIK_RULE_ES",
+   "categoria": "TYPOS",
+   "tipo": "misspelling",
+   "mensaje": "Se ha encontrado un posible error ortográfico.",
+   "texto": "validator"
+  },
+  {
+   "linea": 137,
+   "columna": 4,
+   "regla": "ES_UNPAIRED_BRACKETS",
+   "categoria": "PUNCTUATION",
+   "tipo": "typographical",
+   "mensaje": "Símbolo desparejado: Parece que falta un ‘[’.",
+   "texto": "]"
+  },
+  {
+   "linea": 137,
+   "columna": 7,
+   "regla": "MORFOLOGIK_RULE_ES",
+   "categoria": "TYPOS",
+   "tipo": "misspelling",
+   "mensaje": "Se ha encontrado un posible error ortográfico.",
+   "texto": "Zazuko"
+  },
+  {
+   "linea": 137,
+   "columna": 14,
+   "regla": "MORFOLOGIK_RULE_ES",
+   "categoria": "TYPOS",
+   "tipo": "misspelling",
+   "mensaje": "Se ha encontrado un posible error ortográfico.",
+   "texto": "SHACL"
+  },
+  {
+   "linea": 137,
+   "columna": 20,
+   "regla": "MORFOLOGIK_RULE_ES",
+   "categoria": "TYPOS",
+   "tipo": "misspelling",
+   "mensaje": "Se ha encontrado un posible error ortográfico.",
+   "texto": "Playground"
+  },
+  {
+   "linea": 137,
+   "columna": 114,
+   "regla": "MORFOLOGIK_RULE_ES",
+   "categoria": "TYPOS",
+   "tipo": "misspelling",
+   "mensaje": "Se ha encontrado un posible error ortográfico.",
+   "texto": "Zazuko"
+  }
+ ]
+}

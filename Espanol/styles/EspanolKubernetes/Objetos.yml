@@ -1,0 +1,23 @@
+# Los nombres de objetos de Kubernetes no se traducen y llevan mayúscula inicial.
+# Solo «pod»: «secret» y «deployment» en minúscula también son palabras comunes.
+extends: substitution
+message: "Glosario de Kubernetes: el objeto se escribe '%s', no '%s'."
+link: https://kubernetes.io/es/docs/contribute/localization_es/
+level: suggestion
+ignorecase: false
+swap:
+  'pod': Pod
+  'pods': Pods
+
+tests:
+  - name: marca
+    lang: es
+    input: |
+      Cada pod tiene su propia dirección IP.
+    contains:
+      - "Glosario de Kubernetes: el objeto se escribe 'Pod', no 'pod'."
+  - name: limpio
+    lang: es
+    input: |
+      Cada Pod tiene su propia dirección IP.
+    want: ""

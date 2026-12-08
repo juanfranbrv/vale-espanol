@@ -1,0 +1,205 @@
+{
+ "fichero": "otel--docs-zero-code-dotnet-instrumentations.md",
+ "palabras_prosa": 307,
+ "version": "6.9-SNAPSHOT",
+ "avisos": [
+  {
+   "linea": 13,
+   "columna": 34,
+   "regla": "MORFOLOGIK_RULE_ES",
+   "categoria": "TYPOS",
+   "tipo": "misspelling",
+   "mensaje": "Se ha encontrado un posible error ortográfico.",
+   "texto": "OpenTelemetry"
+  },
+  {
+   "linea": 19,
+   "columna": 42,
+   "regla": "MORFOLOGIK_RULE_ES",
+   "categoria": "TYPOS",
+   "tipo": "misspelling",
+   "mensaje": "Se ha encontrado un posible error ortográfico.",
+   "texto": "logs"
+  },
+  {
+   "linea": 73,
+   "columna": 5,
+   "regla": "ES_UNPAIRED_BRACKETS",
+   "categoria": "PUNCTUATION",
+   "tipo": "typographical",
+   "mensaje": "Símbolo desparejado: Parece que falta un ‘[’.",
+   "texto": "]"
+  },
+  {
+   "linea": 75,
+   "columna": 5,
+   "regla": "ES_UNPAIRED_BRACKETS",
+   "categoria": "PUNCTUATION",
+   "tipo": "typographical",
+   "mensaje": "Símbolo desparejado: Parece que falta un ‘[’.",
+   "texto": "]"
+  },
+  {
+   "linea": 77,
+   "columna": 5,
+   "regla": "ES_UNPAIRED_BRACKETS",
+   "categoria": "PUNCTUATION",
+   "tipo": "typographical",
+   "mensaje": "Símbolo desparejado: Parece que falta un ‘[’.",
+   "texto": "]"
+  },
+  {
+   "linea": 79,
+   "columna": 5,
+   "regla": "ES_UNPAIRED_BRACKETS",
+   "categoria": "PUNCTUATION",
+   "tipo": "typographical",
+   "mensaje": "Símbolo desparejado: Parece que falta un ‘[’.",
+   "texto": "]"
+  },
+  {
+   "linea": 82,
+   "columna": 5,
+   "regla": "ES_UNPAIRED_BRACKETS",
+   "categoria": "PUNCTUATION",
+   "tipo": "typographical",
+   "mensaje": "Símbolo desparejado: Parece que falta un ‘[’.",
+   "texto": "]"
+  },
+  {
+   "linea": 84,
+   "columna": 5,
+   "regla": "ES_UNPAIRED_BRACKETS",
+   "categoria": "PUNCTUATION",
+   "tipo": "typographical",
+   "mensaje": "Símbolo desparejado: Parece que falta un ‘[’.",
+   "texto": "]"
+  },
+  {
+   "linea": 84,
+   "columna": 54,
+   "regla": "MORFOLOGIK_RULE_ES",
+   "categoria": "TYPOS",
+   "tipo": "misspelling",
+   "mensaje": "Se ha encontrado un posible error ortográfico.",
+   "texto": "bytecode"
+  },
+  {
+   "linea": 85,
+   "columna": 12,
+   "regla": "DOUBLE_PUNCTUATION",
+   "categoria": "PUNCTUATION",
+   "tipo": "typographical",
+   "mensaje": "Dos puntos consecutivos",
+   "texto": "._."
+  },
+  {
+   "linea": 88,
+   "columna": 5,
+   "regla": "ES_UNPAIRED_BRACKETS",
+   "categoria": "PUNCTUATION",
+   "tipo": "typographical",
+   "mensaje": "Símbolo desparejado: Parece que falta un ‘[’.",
+   "texto": "]"
+  },
+  {
+   "linea": 91,
+   "columna": 5,
+   "regla": "ES_UNPAIRED_BRACKETS",
+   "categoria": "PUNCTUATION",
+   "tipo": "typographical",
+   "mensaje": "Símbolo desparejado: Parece que falta un ‘[’.",
+   "texto": "]"
+  },
+  {
+   "linea": 91,
+   "columna": 35,
+   "regla": "MORFOLOGIK_RULE_ES",
+   "categoria": "TYPOS",
+   "tipo": "misspelling",
+   "mensaje": "Se ha encontrado un posible error ortográfico.",
+   "texto": "v3"
+  },
+  {
+   "linea": 91,
+   "columna": 67,
+   "regla": "MORFOLOGIK_RULE_ES",
+   "categoria": "TYPOS",
+   "tipo": "misspelling",
+   "mensaje": "Se ha encontrado un posible error ortográfico.",
+   "texto": "Framework"
+  },
+  {
+   "linea": 113,
+   "columna": 5,
+   "regla": "ES_UNPAIRED_BRACKETS",
+   "categoria": "PUNCTUATION",
+   "tipo": "typographical",
+   "mensaje": "Símbolo desparejado: Parece que falta un ‘[’.",
+   "texto": "]"
+  },
+  {
+   "linea": 116,
+   "columna": 5,
+   "regla": "ES_UNPAIRED_BRACKETS",
+   "categoria": "PUNCTUATION",
+   "tipo": "typographical",
+   "mensaje": "Símbolo desparejado: Parece que falta un ‘[’.",
+   "texto": "]"
+  },
+  {
+   "linea": 119,
+   "columna": 5,
+   "regla": "ES_UNPAIRED_BRACKETS",
+   "categoria": "PUNCTUATION",
+   "tipo": "typographical",
+   "mensaje": "Símbolo desparejado: Parece que falta un ‘[’.",
+   "texto": "]"
+  },
+  {
+   "linea": 119,
+   "columna": 35,
+   "regla": "MORFOLOGIK_RULE_ES",
+   "categoria": "TYPOS",
+   "tipo": "misspelling",
+   "mensaje": "Se ha encontrado un posible error ortográfico.",
+   "texto": "v3"
+  },
+  {
+   "linea": 119,
+   "columna": 67,
+   "regla": "MORFOLOGIK_RULE_ES",
+   "categoria": "TYPOS",
+   "tipo": "misspelling",
+   "mensaje": "Se ha encontrado un posible error ortográfico.",
+   "texto": "Framework"
+  },
+  {
+   "linea": 124,
+   "columna": 23,
+   "regla": "MORFOLOGIK_RULE_ES",
+   "categoria": "TYPOS",
+   "tipo": "misspelling",
+   "mensaje": "Se ha encontrado un posible error ortográfico.",
+   "texto": "logs"
+  },
+  {
+   "linea": 133,
+   "columna": 5,
+   "regla": "ES_UNPAIRED_BRACKETS",
+   "categoria": "PUNCTUATION",
+   "tipo": "typographical",
+   "mensaje": "Símbolo desparejado: Parece que falta un ‘[’.",
+   "texto": "]"
+  },
+  {
+   "linea": 134,
+   "columna": 31,
+   "regla": "MORFOLOGIK_RULE_ES",
+   "categoria": "TYPOS",
+   "tipo": "misspelling",
+   "mensaje": "Se ha encontrado un posible error ortográfico.",
+   "texto": "Profiler"
+  }
+ ]
+}

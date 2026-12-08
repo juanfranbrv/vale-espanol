@@ -1,0 +1,40 @@
+# Para proyectos que tratan al lector de usted o en impersonal (la documentación
+# de Python en español, KDE). Formas que solo pueden ser de tú.
+extends: existence
+message: "Tratamiento de usted: '%s' es una forma de tú."
+level: suggestion
+ignorecase: true
+tokens:
+  - asegúrate
+  - fíjate
+  - haz clic
+  - ten en cuenta
+  - puedes
+  - debes
+  - deberías
+  - podrías
+  - tienes que
+  - necesitas
+  - quieres
+  - si lo deseas
+  - tus?
+
+tests:
+  - name: marca
+    lang: es
+    input: |
+      Puedes cambiar el nombre en tu configuración. Después, haz clic en Guardar.
+    contains:
+      - "'Puedes'"
+      - "'tu'"
+      - "'haz clic'"
+  - name: limpio
+    lang: es
+    input: |
+      Puede cambiar el nombre en su configuración. Después, haga clic en Guardar.
+    want: ""
+  - name: no marca la tercera persona
+    lang: es
+    input: |
+      El servidor puede tardar. Se puede cambiar el nombre en la configuración.
+    want: ""

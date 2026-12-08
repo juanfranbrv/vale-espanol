@@ -1,0 +1,241 @@
+{
+ "fichero": "facturapi--docs-quickstart.md",
+ "palabras_prosa": 325,
+ "version": "6.9-SNAPSHOT",
+ "avisos": [
+  {
+   "linea": 5,
+   "columna": 1,
+   "regla": "UPPERCASE_SENTENCE_START",
+   "categoria": "CASING",
+   "tipo": "typographical",
+   "mensaje": "Esta frase no empieza con mayúscula.",
+   "texto": "import"
+  },
+  {
+   "linea": 5,
+   "columna": 26,
+   "regla": "MORFOLOGIK_RULE_ES",
+   "categoria": "TYPOS",
+   "tipo": "misspelling",
+   "mensaje": "Se ha encontrado un posible error ortográfico.",
+   "texto": "Tabs"
+  },
+  {
+   "linea": 6,
+   "columna": 1,
+   "regla": "MORFOLOGIK_RULE_ES",
+   "categoria": "TYPOS",
+   "tipo": "misspelling",
+   "mensaje": "Se ha encontrado un posible error ortográfico.",
+   "texto": "import"
+  },
+  {
+   "linea": 6,
+   "columna": 8,
+   "regla": "MORFOLOGIK_RULE_ES",
+   "categoria": "TYPOS",
+   "tipo": "misspelling",
+   "mensaje": "Se ha encontrado un posible error ortográfico.",
+   "texto": "TabItem"
+  },
+  {
+   "linea": 6,
+   "columna": 16,
+   "regla": "MORFOLOGIK_RULE_ES",
+   "categoria": "TYPOS",
+   "tipo": "misspelling",
+   "mensaje": "Se ha encontrado un posible error ortográfico.",
+   "texto": "from"
+  },
+  {
+   "linea": 6,
+   "columna": 29,
+   "regla": "MORFOLOGIK_RULE_ES",
+   "categoria": "TYPOS",
+   "tipo": "misspelling",
+   "mensaje": "Se ha encontrado un posible error ortográfico.",
+   "texto": "TabItem"
+  },
+  {
+   "linea": 29,
+   "columna": 8,
+   "regla": "MORFOLOGIK_RULE_ES",
+   "categoria": "TYPOS",
+   "tipo": "misspelling",
+   "mensaje": "Se ha encontrado un posible error ortográfico.",
+   "texto": "Maven"
+  },
+  {
+   "linea": 62,
+   "columna": 12,
+   "regla": "MORFOLOGIK_RULE_ES",
+   "categoria": "TYPOS",
+   "tipo": "misspelling",
+   "mensaje": "Se ha encontrado un posible error ortográfico.",
+   "texto": "Keys"
+  },
+  {
+   "linea": 64,
+   "columna": 4,
+   "regla": "MORFOLOGIK_RULE_ES",
+   "categoria": "TYPOS",
+   "tipo": "misspelling",
+   "mensaje": "Se ha encontrado un posible error ortográfico.",
+   "texto": "warning[Cambios"
+  },
+  {
+   "linea": 64,
+   "columna": 27,
+   "regla": "MORFOLOGIK_RULE_ES",
+   "categoria": "TYPOS",
+   "tipo": "misspelling",
+   "mensaje": "Se ha encontrado un posible error ortográfico.",
+   "texto": "keys"
+  },
+  {
+   "linea": 64,
+   "columna": 31,
+   "regla": "ES_UNPAIRED_BRACKETS",
+   "categoria": "PUNCTUATION",
+   "tipo": "typographical",
+   "mensaje": "Símbolo desparejado: Parece que falta un ‘[’.",
+   "texto": "]"
+  },
+  {
+   "linea": 68,
+   "columna": 1,
+   "regla": "COMMA_ADVERB",
+   "categoria": "PUNCTUATION",
+   "tipo": "uncategorized",
+   "mensaje": "Si el adverbio «próximamente» se refiere a toda la frase, y no solo al verbo, es recomendable usar una coma.",
+   "texto": "Próximamente"
+  },
+  {
+   "linea": 68,
+   "columna": 46,
+   "regla": "MORFOLOGIK_RULE_ES",
+   "categoria": "TYPOS",
+   "tipo": "misspelling",
+   "mensaje": "Se ha encontrado un posible error ortográfico.",
+   "texto": "keys"
+  },
+  {
+   "linea": 68,
+   "columna": 54,
+   "regla": "MORFOLOGIK_RULE_ES",
+   "categoria": "TYPOS",
+   "tipo": "misspelling",
+   "mensaje": "Se ha encontrado un posible error ortográfico.",
+   "texto": "Facturapi"
+  },
+  {
+   "linea": 72,
+   "columna": 11,
+   "regla": "MORFOLOGIK_RULE_ES",
+   "categoria": "TYPOS",
+   "tipo": "misspelling",
+   "mensaje": "Se ha encontrado un posible error ortográfico.",
+   "texto": "keys"
+  },
+  {
+   "linea": 73,
+   "columna": 12,
+   "regla": "MORFOLOGIK_RULE_ES",
+   "categoria": "TYPOS",
+   "tipo": "misspelling",
+   "mensaje": "Se ha encontrado un posible error ortográfico.",
+   "texto": "keys"
+  },
+  {
+   "linea": 75,
+   "columna": 42,
+   "regla": "MORFOLOGIK_RULE_ES",
+   "categoria": "TYPOS",
+   "tipo": "misspelling",
+   "mensaje": "Se ha encontrado un posible error ortográfico.",
+   "texto": "keys"
+  },
+  {
+   "linea": 77,
+   "columna": 9,
+   "regla": "MORFOLOGIK_RULE_ES",
+   "categoria": "TYPOS",
+   "tipo": "misspelling",
+   "mensaje": "Se ha encontrado un posible error ortográfico.",
+   "texto": "keys"
+  },
+  {
+   "linea": 81,
+   "columna": 72,
+   "regla": "MORFOLOGIK_RULE_ES",
+   "categoria": "TYPOS",
+   "tipo": "misspelling",
+   "mensaje": "Se ha encontrado un posible error ortográfico.",
+   "texto": "keys"
+  },
+  {
+   "linea": 262,
+   "columna": 1,
+   "regla": "WHITESPACE_RULE",
+   "categoria": "TYPOGRAPHY",
+   "tipo": "whitespace",
+   "mensaje": "Posible error tipográfico: múltiples espacios en blanco",
+   "texto": "  "
+  },
+  {
+   "linea": 262,
+   "columna": 3,
+   "regla": "MORFOLOGIK_RULE_ES",
+   "categoria": "TYPOS",
+   "tipo": "misspelling",
+   "mensaje": "Se ha encontrado un posible error ortográfico.",
+   "texto": "Facturapi"
+  },
+  {
+   "linea": 264,
+   "columna": 84,
+   "regla": "INCORRECT_SPACES",
+   "categoria": "TYPOGRAPHY",
+   "tipo": "typographical",
+   "mensaje": "Sobra un espacio.",
+   "texto": ".\n:"
+  },
+  {
+   "linea": 269,
+   "columna": 28,
+   "regla": "MORFOLOGIK_RULE_ES",
+   "categoria": "TYPOS",
+   "tipo": "misspelling",
+   "mensaje": "Se ha encontrado un posible error ortográfico.",
+   "texto": "Invoice"
+  },
+  {
+   "linea": 434,
+   "columna": 39,
+   "regla": "MORFOLOGIK_RULE_ES",
+   "categoria": "TYPOS",
+   "tipo": "misspelling",
+   "mensaje": "Se ha encontrado un posible error ortográfico.",
+   "texto": "Facturapi"
+  },
+  {
+   "linea": 438,
+   "columna": 5,
+   "regla": "MORFOLOGIK_RULE_ES",
+   "categoria": "TYPOS",
+   "tipo": "misspelling",
+   "mensaje": "Se ha encontrado un posible error ortográfico.",
+   "texto": "endpoints"
+  },
+  {
+   "linea": 438,
+   "columna": 30,
+   "regla": "MORFOLOGIK_RULE_ES",
+   "categoria": "TYPOS",
+   "tipo": "misspelling",
+   "mensaje": "Se ha encontrado un posible error ortográfico.",
+   "texto": "Facturapi"
+  }
+ ]
+}

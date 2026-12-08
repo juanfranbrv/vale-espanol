@@ -1,0 +1,35 @@
+# Verbo convertido en sustantivo que necesita otro verbo para funcionar:
+# «realizar una comprobación» en vez de «comprobar». Cada forma va con la suya.
+# Regla de ejemplo de la estructura mínima: la lista crece en la tarea 5 del PLAN.
+extends: substitution
+message: "Usa el verbo: '%s' en vez de '%s'."
+level: suggestion
+ignorecase: true
+matchcase: true
+action:
+  name: replace
+swap:
+  'realizar una comprobación': comprobar
+  'realiza una comprobación': comprueba
+  'realizan una comprobación': comprueban
+  'llevar a cabo': hacer
+  'lleva a cabo': hace
+  'llevan a cabo': hacen
+  'hacer uso de': usar
+  'hace uso de': usa
+  'hacen uso de': usan
+  'dar comienzo a': empezar
+  'da comienzo a': empieza
+
+tests:
+  - name: marca
+    lang: es
+    input: |
+      Antes de subir, realiza una comprobación del fichero.
+    contains:
+      - "Usa el verbo: 'comprueba' en vez de 'realiza una comprobación'."
+  - name: limpio
+    lang: es
+    input: |
+      Antes de subir, comprueba el fichero.
+    want: ""

@@ -1,0 +1,178 @@
+{
+ "fichero": "facturapi--docs-guides-invoices-pago.md",
+ "palabras_prosa": 419,
+ "version": "6.9-SNAPSHOT",
+ "avisos": [
+  {
+   "linea": 6,
+   "columna": 1,
+   "regla": "UPPERCASE_SENTENCE_START",
+   "categoria": "CASING",
+   "tipo": "typographical",
+   "mensaje": "Esta frase no empieza con mayúscula.",
+   "texto": "import"
+  },
+  {
+   "linea": 6,
+   "columna": 18,
+   "regla": "COMILLAS_TIPOGRAFICAS",
+   "categoria": "ACCURATE_TYPOGRAPHY",
+   "tipo": "typographical",
+   "mensaje": "En una tipografía cuidada, use comillas tipográficas.",
+   "texto": "'"
+  },
+  {
+   "linea": 6,
+   "columna": 26,
+   "regla": "MORFOLOGIK_RULE_ES",
+   "categoria": "TYPOS",
+   "tipo": "misspelling",
+   "mensaje": "Se ha encontrado un posible error ortográfico.",
+   "texto": "Tabs"
+  },
+  {
+   "linea": 6,
+   "columna": 30,
+   "regla": "COMILLAS_TIPOGRAFICAS",
+   "categoria": "ACCURATE_TYPOGRAPHY",
+   "tipo": "typographical",
+   "mensaje": "En una tipografía cuidada, use el apóstrofo tipográfico.",
+   "texto": "'"
+  },
+  {
+   "linea": 7,
+   "columna": 1,
+   "regla": "MORFOLOGIK_RULE_ES",
+   "categoria": "TYPOS",
+   "tipo": "misspelling",
+   "mensaje": "Se ha encontrado un posible error ortográfico.",
+   "texto": "import"
+  },
+  {
+   "linea": 7,
+   "columna": 8,
+   "regla": "MORFOLOGIK_RULE_ES",
+   "categoria": "TYPOS",
+   "tipo": "misspelling",
+   "mensaje": "Se ha encontrado un posible error ortográfico.",
+   "texto": "TabItem"
+  },
+  {
+   "linea": 7,
+   "columna": 16,
+   "regla": "MORFOLOGIK_RULE_ES",
+   "categoria": "TYPOS",
+   "tipo": "misspelling",
+   "mensaje": "Se ha encontrado un posible error ortográfico.",
+   "texto": "from"
+  },
+  {
+   "linea": 7,
+   "columna": 21,
+   "regla": "COMILLAS_TIPOGRAFICAS",
+   "categoria": "ACCURATE_TYPOGRAPHY",
+   "tipo": "typographical",
+   "mensaje": "En una tipografía cuidada, use comillas tipográficas.",
+   "texto": "'"
+  },
+  {
+   "linea": 7,
+   "columna": 29,
+   "regla": "MORFOLOGIK_RULE_ES",
+   "categoria": "TYPOS",
+   "tipo": "misspelling",
+   "mensaje": "Se ha encontrado un posible error ortográfico.",
+   "texto": "TabItem"
+  },
+  {
+   "linea": 7,
+   "columna": 36,
+   "regla": "COMILLAS_TIPOGRAFICAS",
+   "categoria": "ACCURATE_TYPOGRAPHY",
+   "tipo": "typographical",
+   "mensaje": "En una tipografía cuidada, use el apóstrofo tipográfico.",
+   "texto": "'"
+  },
+  {
+   "linea": 12,
+   "columna": 2,
+   "regla": "MORFOLOGIK_RULE_ES",
+   "categoria": "TYPOS",
+   "tipo": "misspelling",
+   "mensaje": "Se ha encontrado un posible error ortográfico.",
+   "texto": "REP"
+  },
+  {
+   "linea": 25,
+   "columna": 46,
+   "regla": "AGREEMENT_PARTICIPLE_NOUN",
+   "categoria": "AGREEMENT_NOUNS",
+   "tipo": "inconsistency",
+   "mensaje": "Posible error de concordancia. Revise la puntuación.",
+   "texto": "utilizados consulta"
+  },
+  {
+   "linea": 26,
+   "columna": 24,
+   "regla": "REP_CREAR",
+   "categoria": "REPETITIONS_STYLE",
+   "tipo": "style",
+   "mensaje": "Esta expresión ya ha aparecido antes. Puede sustituirla por otra para hacer más variado el texto.",
+   "texto": "Crear"
+  },
+  {
+   "linea": 31,
+   "columna": 31,
+   "regla": "SOLO",
+   "categoria": "CAMBIOS_NORMA",
+   "tipo": "uncategorized",
+   "mensaje": "La tilde es innecesaria según la norma actual. Con el sentido de «solamente» (adv.), cuando hay riesgo de ambigüedad con el adj. «solo», puede escribirse «sólo» (DRAE).",
+   "texto": "sólo"
+  },
+  {
+   "linea": 463,
+   "columna": 27,
+   "regla": "NUMERO_DE_SG_PL",
+   "categoria": "AGREEMENT_NOUNS",
+   "tipo": "inconsistency",
+   "mensaje": "En este contexto, probablemente es más adecuado el nombre en plural.",
+   "texto": "parcialidad"
+  },
+  {
+   "linea": 465,
+   "columna": 1,
+   "regla": "UPPERCASE_SENTENCE_START",
+   "categoria": "CASING",
+   "tipo": "typographical",
+   "mensaje": "Esta frase no empieza con mayúscula.",
+   "texto": "pagos"
+  },
+  {
+   "linea": 467,
+   "columna": 4,
+   "regla": "MORFOLOGIK_RULE_ES",
+   "categoria": "TYPOS",
+   "tipo": "misspelling",
+   "mensaje": "Se ha encontrado un posible error ortográfico.",
+   "texto": "endpoint"
+  },
+  {
+   "linea": 543,
+   "columna": 51,
+   "regla": "MORFOLOGIK_RULE_ES",
+   "categoria": "TYPOS",
+   "tipo": "misspelling",
+   "mensaje": "Se ha encontrado un posible error ortográfico.",
+   "texto": "endpoint"
+  },
+  {
+   "linea": 545,
+   "columna": 42,
+   "regla": "MORFOLOGIK_RULE_ES",
+   "categoria": "TYPOS",
+   "tipo": "misspelling",
+   "mensaje": "Se ha encontrado un posible error ortográfico.",
+   "texto": "endpoint"
+  }
+ ]
+}

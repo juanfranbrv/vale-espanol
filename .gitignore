@@ -1,0 +1,15 @@
+# Paquetes que descarga `vale sync`
+Espanol/styles/Std/
+.vale-cache/
+__pycache__/
+
+# Herramientas instaladas en local (Vale)
+tools/
+
+# Modelos de idioma que descarga `vale sync`
+Espanol/styles/config/models/
+
+# Trabajo interno: no se publica
+PLAN.md
+.claude/
+borradores/

@@ -1,0 +1,628 @@
+{
+ "fichero": "react--react-useCallback.md",
+ "palabras_prosa": 2420,
+ "version": "6.9-SNAPSHOT",
+ "avisos": [
+  {
+   "linea": 7,
+   "columna": 21,
+   "regla": "MORFOLOGIK_RULE_ES",
+   "categoria": "TYPOS",
+   "tipo": "misspelling",
+   "mensaje": "Se ha encontrado un posible error ortográfico.",
+   "texto": "Hook"
+  },
+  {
+   "linea": 7,
+   "columna": 108,
+   "regla": "AGREEMENT_POSTPONED_ADJ",
+   "categoria": "AGREEMENT_NOUNS",
+   "tipo": "inconsistency",
+   "mensaje": "Revise la concordancia de «subsecuentes» con los nombres precedentes o revise la puntuación.",
+   "texto": "subsecuentes"
+  },
+  {
+   "linea": 23,
+   "columna": 84,
+   "regla": "MORFOLOGIK_RULE_ES",
+   "categoria": "TYPOS",
+   "tipo": "misspelling",
+   "mensaje": "Se ha encontrado un posible error ortográfico.",
+   "texto": "rerenderizados"
+  },
+  {
+   "linea": 43,
+   "columna": 117,
+   "regla": "MORFOLOGIK_RULE_ES",
+   "categoria": "TYPOS",
+   "tipo": "misspelling",
+   "mensaje": "Se ha encontrado un posible error ortográfico.",
+   "texto": "props"
+  },
+  {
+   "linea": 43,
+   "columna": 232,
+   "regla": "MORFOLOGIK_RULE_ES",
+   "categoria": "TYPOS",
+   "tipo": "misspelling",
+   "mensaje": "Se ha encontrado un posible error ortográfico.",
+   "texto": "linter"
+  },
+  {
+   "linea": 53,
+   "columna": 23,
+   "regla": "MORFOLOGIK_RULE_ES",
+   "categoria": "TYPOS",
+   "tipo": "misspelling",
+   "mensaje": "Se ha encontrado un posible error ortográfico.",
+   "texto": "Hook"
+  },
+  {
+   "linea": 53,
+   "columna": 120,
+   "regla": "MORFOLOGIK_RULE_ES",
+   "categoria": "TYPOS",
+   "tipo": "misspelling",
+   "mensaje": "Se ha encontrado un posible error ortográfico.",
+   "texto": "Hooks"
+  },
+  {
+   "linea": 54,
+   "columna": 436,
+   "regla": "GUION_LARGO",
+   "categoria": "ACCURATE_TYPOGRAPHY",
+   "tipo": "typographical",
+   "mensaje": "En una tipografía cuidada, utilice el carácter adecuado de guion largo (raya).",
+   "texto": "--"
+  },
+  {
+   "linea": 60,
+   "columna": 12,
+   "regla": "MORFOLOGIK_RULE_ES",
+   "categoria": "TYPOS",
+   "tipo": "misspelling",
+   "mensaje": "Se ha encontrado un posible error ortográfico.",
+   "texto": "rerenderizados"
+  },
+  {
+   "linea": 64,
+   "columna": 34,
+   "regla": "MORFOLOGIK_RULE_ES",
+   "categoria": "TYPOS",
+   "tipo": "misspelling",
+   "mensaje": "Se ha encontrado un posible error ortográfico.",
+   "texto": "rerenderizados"
+  },
+  {
+   "linea": 64,
+   "columna": 96,
+   "regla": "MORFOLOGIK_RULE_ES",
+   "categoria": "TYPOS",
+   "tipo": "misspelling",
+   "mensaje": "Se ha encontrado un posible error ortográfico.",
+   "texto": "Hook"
+  },
+  {
+   "linea": 81,
+   "columna": 69,
+   "regla": "MORFOLOGIK_RULE_ES",
+   "categoria": "TYPOS",
+   "tipo": "misspelling",
+   "mensaje": "Se ha encontrado un posible error ortográfico.",
+   "texto": "rerenderizados"
+  },
+  {
+   "linea": 88,
+   "columna": 74,
+   "regla": "AGREEMENT_POSTPONED_ADJ",
+   "categoria": "AGREEMENT_NOUNS",
+   "tipo": "inconsistency",
+   "mensaje": "Revise la concordancia de «subsecuentes» con los nombres precedentes o revise la puntuación.",
+   "texto": "subsecuentes"
+  },
+  {
+   "linea": 106,
+   "columna": 455,
+   "regla": "MORFOLOGIK_RULE_ES",
+   "categoria": "TYPOS",
+   "tipo": "misspelling",
+   "mensaje": "Se ha encontrado un posible error ortográfico.",
+   "texto": "rerenderizado"
+  },
+  {
+   "linea": 106,
+   "columna": 480,
+   "regla": "MORFOLOGIK_RULE_ES",
+   "categoria": "TYPOS",
+   "tipo": "misspelling",
+   "mensaje": "Se ha encontrado un posible error ortográfico.",
+   "texto": "props"
+  },
+  {
+   "linea": 116,
+   "columna": 46,
+   "regla": "MORFOLOGIK_RULE_ES",
+   "categoria": "TYPOS",
+   "tipo": "misspelling",
+   "mensaje": "Se ha encontrado un posible error ortográfico.",
+   "texto": "rerenderizado"
+  },
+  {
+   "linea": 116,
+   "columna": 73,
+   "regla": "MORFOLOGIK_RULE_ES",
+   "categoria": "TYPOS",
+   "tipo": "misspelling",
+   "mensaje": "Se ha encontrado un posible error ortográfico.",
+   "texto": "props"
+  },
+  {
+   "linea": 137,
+   "columna": 245,
+   "regla": "MORFOLOGIK_RULE_ES",
+   "categoria": "TYPOS",
+   "tipo": "misspelling",
+   "mensaje": "Se ha encontrado un posible error ortográfico.",
+   "texto": "props"
+  },
+  {
+   "linea": 158,
+   "columna": 424,
+   "regla": "MORFOLOGIK_RULE_ES",
+   "categoria": "TYPOS",
+   "tipo": "misspelling",
+   "mensaje": "Se ha encontrado un posible error ortográfico.",
+   "texto": "rerenderizado"
+  },
+  {
+   "linea": 168,
+   "columna": 25,
+   "regla": "MORFOLOGIK_RULE_ES",
+   "categoria": "TYPOS",
+   "tipo": "misspelling",
+   "mensaje": "Se ha encontrado un posible error ortográfico.",
+   "texto": "useCallback"
+  },
+  {
+   "linea": 168,
+   "columna": 41,
+   "regla": "MORFOLOGIK_RULE_ES",
+   "categoria": "TYPOS",
+   "tipo": "misspelling",
+   "mensaje": "Se ha encontrado un posible error ortográfico.",
+   "texto": "useMemo"
+  },
+  {
+   "linea": 170,
+   "columna": 1,
+   "regla": "COMMA_ADVERB",
+   "categoria": "PUNCTUATION",
+   "tipo": "uncategorized",
+   "mensaje": "Si el adverbio «ocasionalmente» se refiere a toda la frase, y no solo al verbo, es recomendable usar una coma.",
+   "texto": "Ocasionalmente"
+  },
+  {
+   "linea": 170,
+   "columna": 157,
+   "regla": "MORFOLOGIK_RULE_ES",
+   "categoria": "TYPOS",
+   "tipo": "misspelling",
+   "mensaje": "Se ha encontrado un posible error ortográfico.",
+   "texto": "memoizar"
+  },
+  {
+   "linea": 199,
+   "columna": 258,
+   "regla": "MORFOLOGIK_RULE_ES",
+   "categoria": "TYPOS",
+   "tipo": "misspelling",
+   "mensaje": "Se ha encontrado un posible error ortográfico.",
+   "texto": "rerenderizar"
+  },
+  {
+   "linea": 200,
+   "columna": 299,
+   "regla": "MORFOLOGIK_RULE_ES",
+   "categoria": "TYPOS",
+   "tipo": "misspelling",
+   "mensaje": "Se ha encontrado un posible error ortográfico.",
+   "texto": "rerenderizar"
+  },
+  {
+   "linea": 217,
+   "columna": 29,
+   "regla": "MORFOLOGIK_RULE_ES",
+   "categoria": "TYPOS",
+   "tipo": "misspelling",
+   "mensaje": "Se ha encontrado un posible error ortográfico.",
+   "texto": "useCallback"
+  },
+  {
+   "linea": 219,
+   "columna": 142,
+   "regla": "MORFOLOGIK_RULE_ES",
+   "categoria": "TYPOS",
+   "tipo": "misspelling",
+   "mensaje": "Se ha encontrado un posible error ortográfico.",
+   "texto": "memoización"
+  },
+  {
+   "linea": 219,
+   "columna": 336,
+   "regla": "MORFOLOGIK_RULE_ES",
+   "categoria": "TYPOS",
+   "tipo": "misspelling",
+   "mensaje": "Se ha encontrado un posible error ortográfico.",
+   "texto": "memoización"
+  },
+  {
+   "linea": 223,
+   "columna": 20,
+   "regla": "MORFOLOGIK_RULE_ES",
+   "categoria": "TYPOS",
+   "tipo": "misspelling",
+   "mensaje": "Se ha encontrado un posible error ortográfico.",
+   "texto": "prop"
+  },
+  {
+   "linea": 223,
+   "columna": 157,
+   "regla": "MORFOLOGIK_RULE_ES",
+   "categoria": "TYPOS",
+   "tipo": "misspelling",
+   "mensaje": "Se ha encontrado un posible error ortográfico.",
+   "texto": "memoización"
+  },
+  {
+   "linea": 224,
+   "columna": 80,
+   "regla": "MORFOLOGIK_RULE_ES",
+   "categoria": "TYPOS",
+   "tipo": "misspelling",
+   "mensaje": "Se ha encontrado un posible error ortográfico.",
+   "texto": "Hook"
+  },
+  {
+   "linea": 226,
+   "columna": 215,
+   "regla": "MORFOLOGIK_RULE_ES",
+   "categoria": "TYPOS",
+   "tipo": "misspelling",
+   "mensaje": "Se ha encontrado un posible error ortográfico.",
+   "texto": "memoizar"
+  },
+  {
+   "linea": 226,
+   "columna": 339,
+   "regla": "MORFOLOGIK_RULE_ES",
+   "categoria": "TYPOS",
+   "tipo": "misspelling",
+   "mensaje": "Se ha encontrado un posible error ortográfico.",
+   "texto": "memoización"
+  },
+  {
+   "linea": 226,
+   "columna": 382,
+   "regla": "COMILLAS_TIPOGRAFICAS",
+   "categoria": "ACCURATE_TYPOGRAPHY",
+   "tipo": "typographical",
+   "mensaje": "En una tipografía cuidada, use comillas tipográficas.",
+   "texto": "\""
+  },
+  {
+   "linea": 226,
+   "columna": 399,
+   "regla": "COMILLAS_TIPOGRAFICAS",
+   "categoria": "ACCURATE_TYPOGRAPHY",
+   "tipo": "typographical",
+   "mensaje": "En una tipografía cuidada, use comillas tipográficas.",
+   "texto": "\""
+  },
+  {
+   "linea": 226,
+   "columna": 430,
+   "regla": "MORFOLOGIK_RULE_ES",
+   "categoria": "TYPOS",
+   "tipo": "misspelling",
+   "mensaje": "Se ha encontrado un posible error ortográfico.",
+   "texto": "memoización"
+  },
+  {
+   "linea": 230,
+   "columna": 42,
+   "regla": "MORFOLOGIK_RULE_ES",
+   "categoria": "TYPOS",
+   "tipo": "misspelling",
+   "mensaje": "Se ha encontrado un posible error ortográfico.",
+   "texto": "memoización"
+  },
+  {
+   "linea": 233,
+   "columna": 215,
+   "regla": "MORFOLOGIK_RULE_ES",
+   "categoria": "TYPOS",
+   "tipo": "misspelling",
+   "mensaje": "Se ha encontrado un posible error ortográfico.",
+   "texto": "hover"
+  },
+  {
+   "linea": 234,
+   "columna": 79,
+   "regla": "MORFOLOGIK_RULE_ES",
+   "categoria": "TYPOS",
+   "tipo": "misspelling",
+   "mensaje": "Se ha encontrado un posible error ortográfico.",
+   "texto": "rerenderizar"
+  },
+  {
+   "linea": 234,
+   "columna": 235,
+   "regla": "MORFOLOGIK_RULE_ES",
+   "categoria": "TYPOS",
+   "tipo": "misspelling",
+   "mensaje": "Se ha encontrado un posible error ortográfico.",
+   "texto": "memoización"
+  },
+  {
+   "linea": 236,
+   "columna": 139,
+   "regla": "MORFOLOGIK_RULE_ES",
+   "categoria": "TYPOS",
+   "tipo": "misspelling",
+   "mensaje": "Se ha encontrado un posible error ortográfico.",
+   "texto": "memoización"
+  },
+  {
+   "linea": 238,
+   "columna": 254,
+   "regla": "MORFOLOGIK_RULE_ES",
+   "categoria": "TYPOS",
+   "tipo": "misspelling",
+   "mensaje": "Se ha encontrado un posible error ortográfico.",
+   "texto": "memoización"
+  },
+  {
+   "linea": 238,
+   "columna": 485,
+   "regla": "MORFOLOGIK_RULE_ES",
+   "categoria": "TYPOS",
+   "tipo": "misspelling",
+   "mensaje": "Se ha encontrado un posible error ortográfico.",
+   "texto": "memoización"
+  },
+  {
+   "linea": 244,
+   "columna": 13,
+   "regla": "MORFOLOGIK_RULE_ES",
+   "categoria": "TYPOS",
+   "tipo": "misspelling",
+   "mensaje": "Se ha encontrado un posible error ortográfico.",
+   "texto": "rerenderizados"
+  },
+  {
+   "linea": 386,
+   "columna": 14,
+   "regla": "MORFOLOGIK_RULE_ES",
+   "categoria": "TYPOS",
+   "tipo": "misspelling",
+   "mensaje": "Se ha encontrado un posible error ortográfico.",
+   "texto": "rerenderizar"
+  },
+  {
+   "linea": 390,
+   "columna": 262,
+   "regla": "MORFOLOGIK_RULE_ES",
+   "categoria": "TYPOS",
+   "tipo": "misspelling",
+   "mensaje": "Se ha encontrado un posible error ortográfico.",
+   "texto": "rerenderizado"
+  },
+  {
+   "linea": 653,
+   "columna": 29,
+   "regla": "MORFOLOGIK_RULE_ES",
+   "categoria": "TYPOS",
+   "tipo": "misspelling",
+   "mensaje": "Se ha encontrado un posible error ortográfico.",
+   "texto": "memoización"
+  },
+  {
+   "linea": 653,
+   "columna": 128,
+   "regla": "MORFOLOGIK_RULE_ES",
+   "categoria": "TYPOS",
+   "tipo": "misspelling",
+   "mensaje": "Se ha encontrado un posible error ortográfico.",
+   "texto": "memoización"
+  },
+  {
+   "linea": 663,
+   "columna": 32,
+   "regla": "MORFOLOGIK_RULE_ES",
+   "categoria": "TYPOS",
+   "tipo": "misspelling",
+   "mensaje": "Se ha encontrado un posible error ortográfico.",
+   "texto": "callback"
+  },
+  {
+   "linea": 665,
+   "columna": 91,
+   "regla": "MORFOLOGIK_RULE_ES",
+   "categoria": "TYPOS",
+   "tipo": "misspelling",
+   "mensaje": "Se ha encontrado un posible error ortográfico.",
+   "texto": "callback"
+  },
+  {
+   "linea": 754,
+   "columna": 78,
+   "regla": "AGREEMENT_POSTPONED_ADJ",
+   "categoria": "AGREEMENT_NOUNS",
+   "tipo": "inconsistency",
+   "mensaje": "Revise la concordancia de «subsecuentes» con los nombres precedentes o revise la puntuación.",
+   "texto": "ubsecuentes,"
+  },
+  {
+   "linea": 780,
+   "columna": 19,
+   "regla": "MORFOLOGIK_RULE_ES",
+   "categoria": "TYPOS",
+   "tipo": "misspelling",
+   "mensaje": "Se ha encontrado un posible error ortográfico.",
+   "texto": "ook "
+  },
+  {
+   "linea": 782,
+   "columna": 27,
+   "regla": "MORFOLOGIK_RULE_ES",
+   "categoria": "TYPOS",
+   "tipo": "misspelling",
+   "mensaje": "Se ha encontrado un posible error ortográfico.",
+   "texto": "ook "
+  },
+  {
+   "linea": 782,
+   "columna": 138,
+   "regla": "MORFOLOGIK_RULE_ES",
+   "categoria": "TYPOS",
+   "tipo": "misspelling",
+   "mensaje": "Se ha encontrado un posible error ortográfico.",
+   "texto": "ook "
+  },
+  {
+   "linea": 803,
+   "columna": 41,
+   "regla": "MORFOLOGIK_RULE_ES",
+   "categoria": "TYPOS",
+   "tipo": "misspelling",
+   "mensaje": "Se ha encontrado un posible error ortográfico.",
+   "texto": "Hook"
+  },
+  {
+   "linea": 811,
+   "columna": 38,
+   "regla": "MORFOLOGIK_RULE_ES",
+   "categoria": "TYPOS",
+   "tipo": "misspelling",
+   "mensaje": "Se ha encontrado un posible error ortográfico.",
+   "texto": "array"
+  },
+  {
+   "linea": 813,
+   "columna": 16,
+   "regla": "MORFOLOGIK_RULE_ES",
+   "categoria": "TYPOS",
+   "tipo": "misspelling",
+   "mensaje": "Se ha encontrado un posible error ortográfico.",
+   "texto": "array"
+  },
+  {
+   "linea": 826,
+   "columna": 45,
+   "regla": "MORFOLOGIK_RULE_ES",
+   "categoria": "TYPOS",
+   "tipo": "misspelling",
+   "mensaje": "Se ha encontrado un posible error ortográfico.",
+   "texto": "rray*"
+  },
+  {
+   "linea": 849,
+   "columna": 24,
+   "regla": "CLICK_CLIC",
+   "categoria": "MISSPELLING",
+   "tipo": "misspelling",
+   "mensaje": "La adaptación adecuada de este anglicismo es «clic».",
+   "texto": "lick "
+  },
+  {
+   "linea": 849,
+   "columna": 46,
+   "regla": "MORFOLOGIK_RULE_ES",
+   "categoria": "TYPOS",
+   "tipo": "misspelling",
+   "mensaje": "Se ha encontrado un posible error ortográfico.",
+   "texto": "rrays*"
+  },
+  {
+   "linea": 849,
+   "columna": 122,
+   "regla": "COMILLAS_TIPOGRAFICAS",
+   "categoria": "ACCURATE_TYPOGRAPHY",
+   "tipo": "typographical",
+   "mensaje": "En una tipografía cuidada, use comillas tipográficas.",
+   "texto": "G"
+  },
+  {
+   "linea": 849,
+   "columna": 151,
+   "regla": "COMILLAS_TIPOGRAFICAS",
+   "categoria": "ACCURATE_TYPOGRAPHY",
+   "tipo": "typographical",
+   "mensaje": "En una tipografía cuidada, use comillas tipográficas.",
+   "texto": " "
+  },
+  {
+   "linea": 849,
+   "columna": 348,
+   "regla": "MORFOLOGIK_RULE_ES",
+   "categoria": "TYPOS",
+   "tipo": "misspelling",
+   "mensaje": "Se ha encontrado un posible error ortográfico.",
+   "texto": "rrays*"
+  },
+  {
+   "linea": 857,
+   "columna": 55,
+   "regla": "MORFOLOGIK_RULE_ES",
+   "categoria": "TYPOS",
+   "tipo": "misspelling",
+   "mensaje": "Se ha encontrado un posible error ortográfico.",
+   "texto": "emoización,"
+  },
+  {
+   "linea": 857,
+   "columna": 113,
+   "regla": "MORFOLOGIK_RULE_ES",
+   "categoria": "TYPOS",
+   "tipo": "misspelling",
+   "mensaje": "Se ha encontrado un posible error ortográfico.",
+   "texto": "emoízala "
+  },
+  {
+   "linea": 863,
+   "columna": 106,
+   "regla": "MORFOLOGIK_RULE_ES",
+   "categoria": "TYPOS",
+   "tipo": "misspelling",
+   "mensaje": "Se ha encontrado un posible error ortográfico.",
+   "texto": "erenderizado "
+  },
+  {
+   "linea": 863,
+   "columna": 185,
+   "regla": "MORFOLOGIK_RULE_ES",
+   "categoria": "TYPOS",
+   "tipo": "misspelling",
+   "mensaje": "Se ha encontrado un posible error ortográfico.",
+   "texto": "erenderiza."
+  },
+  {
+   "linea": 913,
+   "columna": 154,
+   "regla": "MORFOLOGIK_RULE_ES",
+   "categoria": "TYPOS",
+   "tipo": "misspelling",
+   "mensaje": "Se ha encontrado un posible error ortográfico.",
+   "texto": "op `"
+  },
+  {
+   "linea": 913,
+   "columna": 197,
+   "regla": "MORFOLOGIK_RULE_ES",
+   "categoria": "TYPOS",
+   "tipo": "misspelling",
+   "mensaje": "Se ha encontrado un posible error ortográfico.",
+   "texto": "renderizado, "
+  }
+ ]
+}

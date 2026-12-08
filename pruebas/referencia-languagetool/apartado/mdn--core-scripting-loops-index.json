@@ -1,0 +1,682 @@
+{
+ "fichero": "mdn--core-scripting-loops-index.md",
+ "palabras_prosa": 3136,
+ "version": "6.9-SNAPSHOT",
+ "avisos": [
+  {
+   "linea": 14,
+   "columna": 1,
+   "regla": "WHITESPACE_RULE",
+   "categoria": "TYPOGRAPHY",
+   "tipo": "whitespace",
+   "mensaje": "Posible error tipográfico: múltiples espacios en blanco",
+   "texto": "  "
+  },
+  {
+   "linea": 28,
+   "columna": 1,
+   "regla": "WHITESPACE_RULE",
+   "categoria": "TYPOGRAPHY",
+   "tipo": "whitespace",
+   "mensaje": "Posible error tipográfico: múltiples espacios en blanco",
+   "texto": "  "
+  },
+  {
+   "linea": 37,
+   "columna": 71,
+   "regla": "WHITESPACE_RULE",
+   "categoria": "TYPOGRAPHY",
+   "tipo": "whitespace",
+   "mensaje": "Posible error tipográfico: múltiples espacios en blanco",
+   "texto": " {{htmlelement(\"canvas\")}} "
+  },
+  {
+   "linea": 148,
+   "columna": 25,
+   "regla": "EL_TILDE",
+   "categoria": "DIACRITICS",
+   "tipo": "misspelling",
+   "mensaje": "El pronombre personal «él» lleva tilde.",
+   "texto": "el"
+  },
+  {
+   "linea": 148,
+   "columna": 27,
+   "regla": "COMMA_PARENTHESIS_WHITESPACE",
+   "categoria": "TYPOGRAPHY",
+   "tipo": "whitespace",
+   "mensaje": "Se deja un espacio después de coma y nunca antes del signo ortográfico.",
+   "texto": " {{jsxref(\"Array\",\"Arreglo\")}},"
+  },
+  {
+   "linea": 149,
+   "columna": 55,
+   "regla": "WHITESPACE_RULE",
+   "categoria": "TYPOGRAPHY",
+   "tipo": "whitespace",
+   "mensaje": "Posible error tipográfico: múltiples espacios en blanco",
+   "texto": " {{jsxref (\"Set\")}} "
+  },
+  {
+   "linea": 149,
+   "columna": 76,
+   "regla": "COMMA_PARENTHESIS_WHITESPACE",
+   "categoria": "TYPOGRAPHY",
+   "tipo": "whitespace",
+   "mensaje": "No se deja un espacio antes del punto.",
+   "texto": " {{jsxref(\"Map\")}}."
+  },
+  {
+   "linea": 151,
+   "columna": 14,
+   "regla": "MORFOLOGIK_RULE_ES",
+   "categoria": "TYPOS",
+   "tipo": "misspelling",
+   "mensaje": "Se ha encontrado un posible error ortográfico.",
+   "texto": "for"
+  },
+  {
+   "linea": 151,
+   "columna": 20,
+   "regla": "MORFOLOGIK_RULE_ES",
+   "categoria": "TYPOS",
+   "tipo": "misspelling",
+   "mensaje": "Se ha encontrado un posible error ortográfico.",
+   "texto": "of"
+  },
+  {
+   "linea": 153,
+   "columna": 57,
+   "regla": "INCORRECT_SPACES",
+   "categoria": "TYPOGRAPHY",
+   "tipo": "typographical",
+   "mensaje": "Sobra un espacio.",
+   "texto": "bucle {{jsxref(\"Statements/for...of\",\"for...of\")}}:"
+  },
+  {
+   "linea": 169,
+   "columna": 5,
+   "regla": "MORFOLOGIK_RULE_ES",
+   "categoria": "TYPOS",
+   "tipo": "misspelling",
+   "mensaje": "Se ha encontrado un posible error ortográfico.",
+   "texto": "map"
+  },
+  {
+   "linea": 169,
+   "columna": 13,
+   "regla": "MORFOLOGIK_RULE_ES",
+   "categoria": "TYPOS",
+   "tipo": "misspelling",
+   "mensaje": "Se ha encontrado un posible error ortográfico.",
+   "texto": "filter"
+  },
+  {
+   "linea": 188,
+   "columna": 27,
+   "regla": "COMMA_PARENTHESIS_WHITESPACE",
+   "categoria": "TYPOGRAPHY",
+   "tipo": "whitespace",
+   "mensaje": "Se deja un espacio después de coma y nunca antes del signo ortográfico.",
+   "texto": " {{jsxref(\"Array.prototype.map()\",\"cats.map()\")}},"
+  },
+  {
+   "linea": 194,
+   "columna": 11,
+   "regla": "WHITESPACE_RULE",
+   "categoria": "TYPOGRAPHY",
+   "tipo": "whitespace",
+   "mensaje": "Posible error tipográfico: múltiples espacios en blanco",
+   "texto": " {{jsxref(\"Array.prototype.filter()\",\"filter()\")}} "
+  },
+  {
+   "linea": 216,
+   "columna": 122,
+   "regla": "MORFOLOGIK_RULE_ES",
+   "categoria": "TYPOS",
+   "tipo": "misspelling",
+   "mensaje": "Se ha encontrado un posible error ortográfico.",
+   "texto": "Functions"
+  },
+  {
+   "linea": 227,
+   "columna": 22,
+   "regla": "MORFOLOGIK_RULE_ES",
+   "categoria": "TYPOS",
+   "tipo": "misspelling",
+   "mensaje": "Se ha encontrado un posible error ortográfico.",
+   "texto": "for"
+  },
+  {
+   "linea": 230,
+   "columna": 41,
+   "regla": "COMMA_PARENTHESIS_WHITESPACE",
+   "categoria": "TYPOGRAPHY",
+   "tipo": "whitespace",
+   "mensaje": "No se deja un espacio antes del punto.",
+   "texto": " {{jsxref(\"Statements/for\",\"for\")}}."
+  },
+  {
+   "linea": 290,
+   "columna": 4,
+   "regla": "MISSING_POINT",
+   "categoria": "PUNCTUATION",
+   "tipo": "uncategorized",
+   "mensaje": "Probablemente falta un punto.",
+   "texto": "`i++`"
+  },
+  {
+   "linea": 299,
+   "columna": 42,
+   "regla": "MORFOLOGIK_RULE_ES",
+   "categoria": "TYPOS",
+   "tipo": "misspelling",
+   "mensaje": "Se ha encontrado un posible error ortográfico.",
+   "texto": "for"
+  },
+  {
+   "linea": 303,
+   "columna": 57,
+   "regla": "MORFOLOGIK_RULE_ES",
+   "categoria": "TYPOS",
+   "tipo": "misspelling",
+   "mensaje": "Se ha encontrado un posible error ortográfico.",
+   "texto": "for"
+  },
+  {
+   "linea": 303,
+   "columna": 63,
+   "regla": "MORFOLOGIK_RULE_ES",
+   "categoria": "TYPOS",
+   "tipo": "misspelling",
+   "mensaje": "Se ha encontrado un posible error ortográfico.",
+   "texto": "of"
+  },
+  {
+   "linea": 329,
+   "columna": 3,
+   "regla": "UPPERCASE_SENTENCE_START",
+   "categoria": "CASING",
+   "tipo": "typographical",
+   "mensaje": "Esta frase no empieza con mayúscula.",
+   "texto": "puede"
+  },
+  {
+   "linea": 330,
+   "columna": 3,
+   "regla": "UPPERCASE_SENTENCE_START",
+   "categoria": "CASING",
+   "tipo": "typographical",
+   "mensaje": "Esta frase no empieza con mayúscula.",
+   "texto": "puede"
+  },
+  {
+   "linea": 383,
+   "columna": 73,
+   "regla": "MORFOLOGIK_RULE_ES",
+   "categoria": "TYPOS",
+   "tipo": "misspelling",
+   "mensaje": "Se ha encontrado un posible error ortográfico.",
+   "texto": "switch"
+  },
+  {
+   "linea": 383,
+   "columna": 202,
+   "regla": "MORFOLOGIK_RULE_ES",
+   "categoria": "TYPOS",
+   "tipo": "misspelling",
+   "mensaje": "Se ha encontrado un posible error ortográfico.",
+   "texto": "switch"
+  },
+  {
+   "linea": 383,
+   "columna": 308,
+   "regla": "MORFOLOGIK_RULE_ES",
+   "categoria": "TYPOS",
+   "tipo": "misspelling",
+   "mensaje": "Se ha encontrado un posible error ortográfico.",
+   "texto": "switch"
+  },
+  {
+   "linea": 388,
+   "columna": 26,
+   "regla": "UN_UNO",
+   "categoria": "INCORRECT_EXPRESSIONS",
+   "tipo": "grammar",
+   "mensaje": "En este contexto probablemente hay que decir «uno».",
+   "texto": "un"
+  },
+  {
+   "linea": 388,
+   "columna": 28,
+   "regla": "WHITESPACE_RULE",
+   "categoria": "TYPOGRAPHY",
+   "tipo": "whitespace",
+   "mensaje": "Posible error tipográfico: múltiples espacios en blanco",
+   "texto": " {{htmlelement(\"input\")}} "
+  },
+  {
+   "linea": 388,
+   "columna": 122,
+   "regla": "WHITESPACE_RULE",
+   "categoria": "TYPOGRAPHY",
+   "tipo": "whitespace",
+   "mensaje": "Posible error tipográfico: múltiples espacios en blanco",
+   "texto": " {{htmlelement (\"button\")}} "
+  },
+  {
+   "linea": 388,
+   "columna": 188,
+   "regla": "WHITESPACE_RULE",
+   "categoria": "TYPOGRAPHY",
+   "tipo": "whitespace",
+   "mensaje": "Posible error tipográfico: múltiples espacios en blanco",
+   "texto": " {{htmlelement(\"p\")}} "
+  },
+  {
+   "linea": 435,
+   "columna": 1,
+   "regla": "WHITESPACE_RULE",
+   "categoria": "TYPOGRAPHY",
+   "tipo": "whitespace",
+   "mensaje": "Posible error tipográfico: múltiples espacios en blanco",
+   "texto": "   "
+  },
+  {
+   "linea": 442,
+   "columna": 1,
+   "regla": "ESPACIO_DESPUES_DE_PUNTO",
+   "categoria": "TYPOGRAPHY",
+   "tipo": "typographical",
+   "mensaje": "Falta un espacio tras el punto, no antes.",
+   "texto": "\n> [!NOTE"
+  },
+  {
+   "linea": 443,
+   "columna": 9,
+   "regla": "ES_UNPAIRED_BRACKETS",
+   "categoria": "PUNCTUATION",
+   "tipo": "typographical",
+   "mensaje": "Símbolo desparejado: Parece que falta un ‘[’.",
+   "texto": "]"
+  },
+  {
+   "linea": 446,
+   "columna": 27,
+   "regla": "MORFOLOGIK_RULE_ES",
+   "categoria": "TYPOS",
+   "tipo": "misspelling",
+   "mensaje": "Se ha encontrado un posible error ortográfico.",
+   "texto": "continue"
+  },
+  {
+   "linea": 448,
+   "columna": 17,
+   "regla": "MORFOLOGIK_RULE_ES",
+   "categoria": "TYPOS",
+   "tipo": "misspelling",
+   "mensaje": "Se ha encontrado un posible error ortográfico.",
+   "texto": "continue"
+  },
+  {
+   "linea": 487,
+   "columna": 287,
+   "regla": "MORFOLOGIK_RULE_ES",
+   "categoria": "TYPOS",
+   "tipo": "misspelling",
+   "mensaje": "Se ha encontrado un posible error ortográfico.",
+   "texto": "iterador"
+  },
+  {
+   "linea": 491,
+   "columna": 1,
+   "regla": "ESPACIO_DESPUES_DE_PUNTO",
+   "categoria": "TYPOGRAPHY",
+   "tipo": "typographical",
+   "mensaje": "Falta un espacio tras el punto, no antes.",
+   "texto": "\n> [!NOTE"
+  },
+  {
+   "linea": 492,
+   "columna": 9,
+   "regla": "ES_UNPAIRED_BRACKETS",
+   "categoria": "PUNCTUATION",
+   "tipo": "typographical",
+   "mensaje": "Símbolo desparejado: Parece que falta un ‘[’.",
+   "texto": "]"
+  },
+  {
+   "linea": 495,
+   "columna": 4,
+   "regla": "MORFOLOGIK_RULE_ES",
+   "categoria": "TYPOS",
+   "tipo": "misspelling",
+   "mensaje": "Se ha encontrado un posible error ortográfico.",
+   "texto": "while"
+  },
+  {
+   "linea": 495,
+   "columna": 17,
+   "regla": "MORFOLOGIK_RULE_ES",
+   "categoria": "TYPOS",
+   "tipo": "misspelling",
+   "mensaje": "Se ha encontrado un posible error ortográfico.",
+   "texto": "while"
+  },
+  {
+   "linea": 499,
+   "columna": 39,
+   "regla": "MORFOLOGIK_RULE_ES",
+   "categoria": "TYPOS",
+   "tipo": "misspelling",
+   "mensaje": "Se ha encontrado un posible error ortográfico.",
+   "texto": "while"
+  },
+  {
+   "linea": 513,
+   "columna": 121,
+   "regla": "MORFOLOGIK_RULE_ES",
+   "categoria": "TYPOS",
+   "tipo": "misspelling",
+   "mensaje": "Se ha encontrado un posible error ortográfico.",
+   "texto": "for"
+  },
+  {
+   "linea": 517,
+   "columna": 100,
+   "regla": "MORFOLOGIK_RULE_ES",
+   "categoria": "TYPOS",
+   "tipo": "misspelling",
+   "mensaje": "Se ha encontrado un posible error ortográfico.",
+   "texto": "while"
+  },
+  {
+   "linea": 539,
+   "columna": 4,
+   "regla": "ESPACIO_DESPUES_DE_PUNTO",
+   "categoria": "TYPOGRAPHY",
+   "tipo": "typographical",
+   "mensaje": "Falta un espacio tras el punto.",
+   "texto": "!NOTE"
+  },
+  {
+   "linea": 539,
+   "columna": 9,
+   "regla": "ES_UNPAIRED_BRACKETS",
+   "categoria": "PUNCTUATION",
+   "tipo": "typographical",
+   "mensaje": "Símbolo desparejado: Parece que falta un ‘[’.",
+   "texto": "]"
+  },
+  {
+   "linea": 542,
+   "columna": 16,
+   "regla": "MORFOLOGIK_RULE_ES",
+   "categoria": "TYPOS",
+   "tipo": "misspelling",
+   "mensaje": "Se ha encontrado un posible error ortográfico.",
+   "texto": "while"
+  },
+  {
+   "linea": 542,
+   "columna": 144,
+   "regla": "MORFOLOGIK_RULE_ES",
+   "categoria": "TYPOS",
+   "tipo": "misspelling",
+   "mensaje": "Se ha encontrado un posible error ortográfico.",
+   "texto": "while"
+  },
+  {
+   "linea": 557,
+   "columna": 85,
+   "regla": "MORFOLOGIK_RULE_ES",
+   "categoria": "TYPOS",
+   "tipo": "misspelling",
+   "mensaje": "Se ha encontrado un posible error ortográfico.",
+   "texto": "while"
+  },
+  {
+   "linea": 579,
+   "columna": 4,
+   "regla": "ESPACIO_DESPUES_DE_PUNTO",
+   "categoria": "TYPOGRAPHY",
+   "tipo": "typographical",
+   "mensaje": "Falta un espacio tras el punto.",
+   "texto": "!NOTE"
+  },
+  {
+   "linea": 579,
+   "columna": 9,
+   "regla": "ES_UNPAIRED_BRACKETS",
+   "categoria": "PUNCTUATION",
+   "tipo": "typographical",
+   "mensaje": "Símbolo desparejado: Parece que falta un ‘[’.",
+   "texto": "]"
+  },
+  {
+   "linea": 581,
+   "columna": 1,
+   "regla": "ESPACIO_DESPUES_DE_PUNTO",
+   "categoria": "TYPOGRAPHY",
+   "tipo": "typographical",
+   "mensaje": "Falta un espacio tras el punto, no antes.",
+   "texto": "\n> [!WARNING"
+  },
+  {
+   "linea": 582,
+   "columna": 12,
+   "regla": "ES_UNPAIRED_BRACKETS",
+   "categoria": "PUNCTUATION",
+   "tipo": "typographical",
+   "mensaje": "Símbolo desparejado: Parece que falta un ‘[’.",
+   "texto": "]"
+  },
+  {
+   "linea": 583,
+   "columna": 7,
+   "regla": "MORFOLOGIK_RULE_ES",
+   "categoria": "TYPOS",
+   "tipo": "misspelling",
+   "mensaje": "Se ha encontrado un posible error ortográfico.",
+   "texto": "while"
+  },
+  {
+   "linea": 583,
+   "columna": 20,
+   "regla": "MORFOLOGIK_RULE_ES",
+   "categoria": "TYPOS",
+   "tipo": "misspelling",
+   "mensaje": "Se ha encontrado un posible error ortográfico.",
+   "texto": "while"
+  },
+  {
+   "linea": 588,
+   "columna": 123,
+   "regla": "MORFOLOGIK_RULE_ES",
+   "categoria": "TYPOS",
+   "tipo": "misspelling",
+   "mensaje": "Se ha encontrado un posible error ortográfico.",
+   "texto": "Blastoff"
+  },
+  {
+   "linea": 596,
+   "columna": 5,
+   "regla": "MISSING_POINT",
+   "categoria": "PUNCTUATION",
+   "tipo": "uncategorized",
+   "mensaje": "Probablemente falta un punto.",
+   "texto": "`para.textContent =`"
+  },
+  {
+   "linea": 598,
+   "columna": 29,
+   "regla": "NUMERO_DE_SG_PL",
+   "categoria": "AGREEMENT_NOUNS",
+   "tipo": "inconsistency",
+   "mensaje": "En este contexto, probablemente es más adecuado el nombre en plural.",
+   "texto": "iteración"
+  },
+  {
+   "linea": 600,
+   "columna": 5,
+   "regla": "ES_QUESTION_MARK",
+   "categoria": "TYPOGRAPHY",
+   "tipo": "typographical",
+   "mensaje": "Símbolo desparejado: Parece que falta un ‘¡’",
+   "texto": "Si"
+  },
+  {
+   "linea": 600,
+   "columna": 44,
+   "regla": "CAPITALIZATION_AFTER_QUESTION_MARK",
+   "categoria": "TYPOGRAPHY",
+   "tipo": "typographical",
+   "mensaje": "Falta una mayúscula o un signo de puntuación.",
+   "texto": " en"
+  },
+  {
+   "linea": 603,
+   "columna": 24,
+   "regla": "MORFOLOGIK_RULE_ES",
+   "categoria": "TYPOS",
+   "tipo": "misspelling",
+   "mensaje": "Se ha encontrado un posible error ortográfico.",
+   "texto": "iterador"
+  },
+  {
+   "linea": 605,
+   "columna": 4,
+   "regla": "ESPACIO_DESPUES_DE_PUNTO",
+   "categoria": "TYPOGRAPHY",
+   "tipo": "typographical",
+   "mensaje": "Falta un espacio tras el punto.",
+   "texto": "!NOTE"
+  },
+  {
+   "linea": 605,
+   "columna": 9,
+   "regla": "ES_UNPAIRED_BRACKETS",
+   "categoria": "PUNCTUATION",
+   "tipo": "typographical",
+   "mensaje": "Símbolo desparejado: Parece que falta un ‘[’.",
+   "texto": "]"
+  },
+  {
+   "linea": 606,
+   "columna": 35,
+   "regla": "ES_UNPAIRED_BRACKETS",
+   "categoria": "PUNCTUATION",
+   "tipo": "typographical",
+   "mensaje": "Símbolo desparejado: Parece que falta un ‘)’.",
+   "texto": "("
+  },
+  {
+   "linea": 606,
+   "columna": 50,
+   "regla": "MORFOLOGIK_RULE_ES",
+   "categoria": "TYPOS",
+   "tipo": "misspelling",
+   "mensaje": "Se ha encontrado un posible error ortográfico.",
+   "texto": "while"
+  },
+  {
+   "linea": 776,
+   "columna": 3,
+   "regla": "MISSING_POINT",
+   "categoria": "PUNCTUATION",
+   "tipo": "uncategorized",
+   "mensaje": "Probablemente falta un punto.",
+   "texto": "`admitted.textContent +=`"
+  },
+  {
+   "linea": 991,
+   "columna": 4,
+   "regla": "ESPACIO_DESPUES_DE_PUNTO",
+   "categoria": "TYPOGRAPHY",
+   "tipo": "typographical",
+   "mensaje": "Falta un espacio tras el punto.",
+   "texto": "!NOTE"
+  },
+  {
+   "linea": 991,
+   "columna": 9,
+   "regla": "ES_UNPAIRED_BRACKETS",
+   "categoria": "PUNCTUATION",
+   "tipo": "typographical",
+   "mensaje": "Símbolo desparejado: Parece que falta un ‘[’.",
+   "texto": "]"
+  },
+  {
+   "linea": 1005,
+   "columna": 4,
+   "regla": "MORFOLOGIK_RULE_ES",
+   "categoria": "TYPOS",
+   "tipo": "misspelling",
+   "mensaje": "Se ha encontrado un posible error ortográfico.",
+   "texto": "Vease"
+  },
+  {
+   "linea": 1008,
+   "columna": 4,
+   "regla": "MORFOLOGIK_RULE_ES",
+   "categoria": "TYPOS",
+   "tipo": "misspelling",
+   "mensaje": "Se ha encontrado un posible error ortográfico.",
+   "texto": "for"
+  },
+  {
+   "linea": 1008,
+   "columna": 10,
+   "regla": "MORFOLOGIK_RULE_ES",
+   "categoria": "TYPOS",
+   "tipo": "misspelling",
+   "mensaje": "Se ha encontrado un posible error ortográfico.",
+   "texto": "of"
+  },
+  {
+   "linea": 1008,
+   "columna": 13,
+   "regla": "SPANISH_WORD_REPEAT_RULE",
+   "categoria": "MISC",
+   "tipo": "duplication",
+   "mensaje": "Posible error: repetición de una palabra",
+   "texto": "referencia](/es/docs/Web/JavaScript/Reference/Statements/for...of)\n- [Referencia"
+  },
+  {
+   "linea": 1009,
+   "columna": 33,
+   "regla": "MORFOLOGIK_RULE_ES",
+   "categoria": "TYPOS",
+   "tipo": "misspelling",
+   "mensaje": "Se ha encontrado un posible error ortográfico.",
+   "texto": "for"
+  },
+  {
+   "linea": 1010,
+   "columna": 19,
+   "regla": "MORFOLOGIK_RULE_ES",
+   "categoria": "TYPOS",
+   "tipo": "misspelling",
+   "mensaje": "Se ha encontrado un posible error ortográfico.",
+   "texto": "while"
+  },
+  {
+   "linea": 1010,
+   "columna": 86,
+   "regla": "MORFOLOGIK_RULE_ES",
+   "categoria": "TYPOS",
+   "tipo": "misspelling",
+   "mensaje": "Se ha encontrado un posible error ortográfico.",
+   "texto": "while"
+  },
+  {
+   "linea": 1011,
+   "columna": 81,
+   "regla": "MORFOLOGIK_RULE_ES",
+   "categoria": "TYPOS",
+   "tipo": "misspelling",
+   "mensaje": "Se ha encontrado un posible error ortográfico.",
+   "texto": "continue"
+  }
+ ]
+}

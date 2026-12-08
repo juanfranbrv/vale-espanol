@@ -1,0 +1,581 @@
+---
+sidebar_position: 3
+---
+
+import Tabs from '@theme/Tabs';
+import TabItem from '@theme/TabItem';
+
+# Productos
+
+Registrar tu catálogo de productos o servicios en Facturapi te permite almacenar
+todos los datos necesarios para facturar de manera centralizada y referenciar
+dicha información en futuras facturas.
+
+Al crear una factura, puedes incluir la información de tu producto o servicio
+de 2 maneras distintas:
+
+1. En el campo `items` > `product`, enviando un objeto con la información del
+producto o servicio.
+2. En el campo `items` > `product`, enviando el `id` de un producto previamente
+registrado.
+
+Ambas opciones son válidas y te recomendamos usar la que mejor se acomode a tu
+caso de uso.
+
+## Ejemplos
+
+Los siguiente ejemplos muestran cómo registrar la información de tu producto o
+servicio para usarse en futuras facturas.
+
+Para conocer todos los argumentos que puedes incluir en la llamada, consulta la
+[referencia del método Crear Producto](/api/#tag/product/operation/createProduct).
+
+### Producto con IVA 16% con impuestos incluidos (default)
+
+Por default, se considera que el precio de un producto tiene impuestos incluidos,
+y que el producto tiene un impuesto de IVA 16%.
+
+Facturapi se encarga de desglosar los impuestos y calcular el precio unitario.
+
+<Tabs groupId="codeExamples">
+<TabItem value="js" label="Node.js" default>
+
+```javascript
+const product = await facturapi.products.create({
+  description: 'Ukelele',
+  product_key: '60131324',
+  price: 345.60,
+  sku: 'ABC1234'
+});
+```
+
+</TabItem>
+<TabItem value="cs" label="C#">
+
+```csharp
+var product = await facturapi.Product.CreateAsync(new Dictionary<string, object>
+{
+  ["description"] = "Ukelele",
+  ["product_key"] = "60131324",
+  ["price"] = 345.60,
+  ["sku"] = "ABC1234"
+});
+```
+
+</TabItem>
+<TabItem value="java" label="Java">
+
+```java
+import io.facturapi.Facturapi;
+import java.util.List;
+import java.util.Map;
+
+Facturapi facturapi = new Facturapi("sk_test_API_KEY");
+var product = facturapi.products().create(Map.of(
+  "description", "Ukelele",
+  "product_key", "60131324",
+  "price", 345.60,
+  "sku", "ABC1234"
+));
+```
+
+</TabItem>
+<TabItem value="php" label="PHP">
+
+```php
+$facturapi = new FacturapiClient('API_KEY');
+
+$product = $facturapi->Products->create([
+  "description" => "Ukelele",
+  "product_key" => "4319150114",
+  "price" => 345.60,
+  "sku" => "ABC1234"
+];
+
+$new_product =  $product );
+```
+
+</TabItem>
+<TabItem value="curl" label="cURL">
+
+```bash
+curl https://www.facturapi.io/v1/products \
+  -H "Authorization: Bearer sk_test_API_KEY" \
+  -H "Content-Type: application/json" \
+  -d '{
+        "description": "Ukelele",
+        "product_key": "60131324",
+        "price": 345.60,
+        "sku": "ABC1234"
+    }'
+```
+
+</TabItem>
+</Tabs>
+
+que es equivalente a:
+
+<Tabs groupId="codeExamples">
+<TabItem value="js" label="Node.js" default>
+
+```javascript
+const product = await facturapi.products.create({
+  description: 'Ukelele',
+  product_key: '60131324',
+  price: 345.60,
+  sku: 'ABC1234',
+  tax_included: true,
+  taxes: [
+    {
+      type: 'IVA',
+      rate: 0.16
+    }
+  ]
+});
+```
+
+</TabItem>
+<TabItem value="cs" label="C#">
+
+```csharp
+var product = await facturapi.Product.CreateAsync(new Dictionary<string, object>
+{
+  ["description"] = "Ukelele",
+  ["product_key"] = "60131324",
+  ["price"] = 345.60,
+  ["sku"] = "ABC1234",
+  ["tax_included"] = true,
+  ["taxes"] = new List<Dictionary<string, object>>
+  {
+    new Dictionary<string, object>
+    {
+      ["type"] = "IVA",
+      ["rate"] = 0.16
+    }
+  }
+});
+```
+
+</TabItem>
+<TabItem value="java" label="Java">
+
+```java
+import io.facturapi.Facturapi;
+import java.util.List;
+import java.util.Map;
+
+Facturapi facturapi = new Facturapi("sk_test_API_KEY");
+var product = facturapi.products().create(Map.of(
+  "description", "Ukelele",
+  "product_key", "60131324",
+  "price", 345.60,
+  "sku", "ABC1234",
+  "tax_included", false,
+  "taxes", List.of(Map.of(
+    "type", "IVA",
+    "rate", 0.16
+  ))
+));
+```
+
+</TabItem>
+<TabItem value="php" label="PHP">
+
+```php
+$product = $facturapi->Products->create([
+  "description" => "Ukelele",
+  "product_key" => "4319150114",
+  "price" => 345.60,
+  "sku" => "ABC1234",
+  "tax_included" => true,
+  "taxes" => [
+    [
+      "type" => "IVA",
+      "rate" => 0.16
+    ]
+  ]
+]);
+```
+
+</TabItem>
+<TabItem value="curl" label="cURL">
+
+```bash
+curl https://www.facturapi.io/v1/products \
+  -H "Authorization: Bearer sk_test_API_KEY" \
+  -H "Content-Type: application/json" \
+  -d '{
+        "description": "Ukelele",
+        "product_key": "60131324",
+        "price": 345.60,
+        "sku": "ABC1234",
+        "tax_included": true,
+        "taxes": [
+          {
+            "type": "IVA",
+            "rate": 0.16
+          }
+        ]
+    }'
+```
+
+</TabItem>
+</Tabs>
+
+Este producto se facturaría como:
+
+|                     |        |
+| ------------------- | ------ |
+| **Precio unitario** | 297.93 |
+| **IVA 16%**         |  47.67 |
+| **Precio total**    | 345.60 |
+
+
+### Producto con precio unitario antes de impuestos
+
+<Tabs groupId="codeExamples">
+<TabItem value="js" label="Node.js" default>
+
+```javascript
+const product = await facturapi.products.create({
+  description: 'Ukelele',
+  product_key: '60131324',
+  price: 345.60,
+  sku: 'ABC1234',
+  tax_included: false,
+  taxes: [
+    {
+      type: 'IVA',
+      rate: 0.16
+    }
+  ]
+});
+```
+
+</TabItem>
+<TabItem value="cs" label="C#">
+
+```csharp
+var product = await facturapi.Product.CreateAsync(new Dictionary<string, object>
+{
+  ["description"] = "Ukelele",
+  ["product_key"] = "60131324",
+  ["price"] = 345.60,
+  ["sku"] = "ABC1234",
+  ["tax_included"] = false,
+  ["taxes"] = new List<Dictionary<string, object>>
+  {
+    new Dictionary<string, object>
+    {
+      ["type"] = "IVA",
+      ["rate"] = 0.16
+    }
+  }
+});
+```
+
+</TabItem>
+<TabItem value="java" label="Java">
+
+```java
+import io.facturapi.Facturapi;
+import java.util.List;
+import java.util.Map;
+
+Facturapi facturapi = new Facturapi("sk_test_API_KEY");
+var product = facturapi.products().create(Map.of(
+  "description", "Ukelele",
+  "product_key", "60131324",
+  "price", 345.60,
+  "sku", "ABC1234",
+  "tax_included", false,
+  "taxes", List.of(Map.of(
+    "type", "IVA",
+    "rate", 0
+  ))
+));
+```
+
+</TabItem>
+<TabItem value="php" label="PHP">
+
+```php
+$facturapi = new FacturapiClient('API_KEY');
+
+$product = $facturapi->Products->create([
+  "description" => "Ukelele",
+  "product_key" => "4319150114",
+  "price" => 345.60,
+  "sku" => "ABC1234",
+  "tax_included" => false,
+  "taxes" => [
+    [
+      "type" => "IVA",
+      "rate" => 0.16
+    ]
+  ]
+];
+
+$new_product =  $product );
+```
+
+</TabItem>
+<TabItem value="curl" label="cURL">
+
+```bash
+curl https://www.facturapi.io/v1/products \
+  -H "Authorization: Bearer sk_test_API_KEY" \
+  -H "Content-Type: application/json" \
+  -d '{
+        "description": "Ukelele",
+        "product_key": "60131324",
+        "price": 345.60,
+        "sku": "ABC1234",
+        "tax_included": false,
+        "taxes": [
+          {
+            "type": "IVA",
+            "rate": 0.16
+          }
+        ]
+    }'
+```
+
+</TabItem>
+</Tabs>
+
+Este producto se facturaría como:
+
+|                     |        |
+| ------------------- | ------ |
+| **Precio unitario** | 345.60 |
+| **IVA 16%**         |  55.30 |
+| **Precio total**    | 400.90 |
+
+### Producto con IVA tasa 0
+
+<Tabs groupId="codeExamples">
+<TabItem value="js" label="Node.js" default>
+
+```javascript
+const product = await facturapi.products.create({
+  description: 'Ukelele',
+  product_key: '60131324',
+  price: 345.60,
+  sku: 'ABC1234',
+  tax_included: false,
+  taxes: [
+    {
+      type: 'IVA',
+      rate: 0
+    }
+  ]
+});
+```
+
+</TabItem>
+<TabItem value="cs" label="C#">
+
+```csharp
+var product = await facturapi.Product.CreateAsync(new Dictionary<string, object>
+{
+  ["description"] = "Ukelele",
+  ["product_key"] = "60131324",
+  ["price"] = 345.60,
+  ["sku"] = "ABC1234",
+  ["tax_included"] = false,
+  ["taxes"] = new List<Dictionary<string, object>>
+  {
+    new Dictionary<string, object>
+    {
+      ["type"] = "IVA",
+      ["rate"] = 0
+    }
+  }
+});
+```
+
+</TabItem>
+<TabItem value="java" label="Java">
+
+```java
+import io.facturapi.Facturapi;
+import java.util.List;
+import java.util.Map;
+
+Facturapi facturapi = new Facturapi("sk_test_API_KEY");
+var product = facturapi.products().create(Map.of(
+  "description", "Ukelele",
+  "product_key", "60131324",
+  "price", 345.60,
+  "sku", "ABC1234",
+  "tax_included", false,
+  "taxes", List.of(Map.of(
+    "type", "IVA",
+    "factor", "Exento",
+    "rate", 0
+  ))
+));
+```
+
+</TabItem>
+<TabItem value="php" label="PHP">
+
+```php
+$facturapi = new FacturapiClient('API_KEY');
+
+$product = $facturapi->Products->create([
+  "description" => "Ukelele",
+  "product_key" => "4319150114",
+  "price" => 345.60,
+  "sku" => "ABC1234",
+  "tax_included" => false,
+  "taxes" => [
+    [
+      "type" => "IVA",
+      "rate" => 0
+    ]
+  ]
+];
+
+$new_product =  $product );
+```
+
+</TabItem>
+<TabItem value="curl" label="cURL">
+
+```bash
+curl https://www.facturapi.io/v1/products \
+  -H "Authorization: Bearer sk_test_API_KEY" \
+  -H "Content-Type: application/json" \
+  -d '{
+        "description": "Ukelele",
+        "product_key": "60131324",
+        "price": 345.60,
+        "sku": "ABC1234",
+        "tax_included": false,
+        "taxes": [
+          {
+            "type": "IVA",
+            "rate": 0
+          }
+        ]
+    }'
+```
+
+</TabItem>
+</Tabs>
+
+### Producto con IVA exento
+
+<Tabs groupId="codeExamples">
+<TabItem value="js" label="Node.js" default>
+
+```javascript
+const product = await facturapi.products.create({
+  description: 'Ukelele',
+  product_key: '60131324',
+  price: 345.60,
+  sku: 'ABC1234',
+  tax_included: false,
+  taxes: [
+    {
+      type: 'IVA',
+      factor: 'Exento',
+      rate: 0
+    }
+  ]
+});
+```
+
+</TabItem>
+<TabItem value="cs" label="C#">
+
+```csharp
+var product = await facturapi.Product.CreateAsync(new Dictionary<string, object>
+{
+  ["description"] = "Ukelele",
+  ["product_key"] = "60131324",
+  ["price"] = 345.60,
+  ["sku"] = "ABC1234",
+  ["tax_included"] = false,
+  ["taxes"] = new List<Dictionary<string, object>>
+  {
+    new Dictionary<string, object>
+    {
+      ["type"] = "IVA",
+      ["factor"] = "Exento",
+      ["rate"] = 0
+    }
+  }
+});
+```
+
+</TabItem>
+<TabItem value="java" label="Java">
+
+```java
+import io.facturapi.Facturapi;
+import java.util.Map;
+
+Facturapi facturapi = new Facturapi("sk_test_API_KEY");
+var product = facturapi.products().update("PRODUCT_ID", Map.of(
+  "description", "Ukelele actualizado",
+  "price", 400.90
+));
+```
+
+</TabItem>
+<TabItem value="php" label="PHP">
+
+```php
+$facturapi = new FacturapiClient('API_KEY');
+
+$product = $facturapi->Products->create([
+  "description" => "Ukelele",
+  "product_key" => "4319150114",
+  "price" => 345.60,
+  "sku" => "ABC1234",
+  "tax_included" => false,
+  "taxes" => [
+    [
+      "type" => "IVA",
+      "factor" => "Exento",
+      "rate" => 0
+    ]
+  ]
+];
+
+$new_product =  $product );
+```
+
+</TabItem>
+<TabItem value="curl" label="cURL">
+
+```bash
+curl https://www.facturapi.io/v1/products \
+  -H "Authorization: Bearer sk_test_API_KEY" \
+  -H "Content-Type: application/json" \
+  -d '{
+        "description": "Ukelele",
+        "product_key": "60131324",
+        "price": 345.60,
+        "sku": "ABC1234",
+        "tax_included": false,
+        "taxes": [
+          {
+            "type": "IVA",
+            "factor": "Exento",
+            "rate": 0
+          }
+        ]
+    }'
+```
+
+</TabItem>
+</Tabs>
+
+<!-- Fuente: https://github.com/FacturAPI/facturapi-docs/blob/fe12f55dc30a05f5cf5be83dfc19f3b8b50ad9ff/website/docs/guides/products.mdx
+     Proyecto: FacturAPI/facturapi-docs (commit fe12f55dc3).
+     Licencia: Apache 2.0, https://github.com/FacturAPI/facturapi-docs/blob/main/LICENSE
+     Cambios: ninguno, salvo este comentario. -->

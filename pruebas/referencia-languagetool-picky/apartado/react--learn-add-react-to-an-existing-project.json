@@ -1,0 +1,367 @@
+{
+ "fichero": "react--learn-add-react-to-an-existing-project.md",
+ "palabras_prosa": 869,
+ "version": "6.9-SNAPSHOT",
+ "avisos": [
+  {
+   "linea": 7,
+   "columna": 130,
+   "regla": "MORFOLOGIK_RULE_ES",
+   "categoria": "TYPOS",
+   "tipo": "misspelling",
+   "mensaje": "Se ha encontrado un posible error ortográfico.",
+   "texto": "stack"
+  },
+  {
+   "linea": 17,
+   "columna": 28,
+   "regla": "MORFOLOGIK_RULE_ES",
+   "categoria": "TYPOS",
+   "tipo": "misspelling",
+   "mensaje": "Se ha encontrado un posible error ortográfico.",
+   "texto": "subruta"
+  },
+  {
+   "linea": 19,
+   "columna": 115,
+   "regla": "MORFOLOGIK_RULE_ES",
+   "categoria": "TYPOS",
+   "tipo": "misspelling",
+   "mensaje": "Se ha encontrado un posible error ortográfico.",
+   "texto": "Rails"
+  },
+  {
+   "linea": 23,
+   "columna": 67,
+   "regla": "MORFOLOGIK_RULE_ES",
+   "categoria": "TYPOS",
+   "tipo": "misspelling",
+   "mensaje": "Se ha encontrado un posible error ortográfico.",
+   "texto": "frameworks"
+  },
+  {
+   "linea": 24,
+   "columna": 50,
+   "regla": "WHITESPACE_RULE",
+   "categoria": "TYPOGRAPHY",
+   "tipo": "whitespace",
+   "mensaje": "Posible error tipográfico: múltiples espacios en blanco",
+   "texto": "  "
+  },
+  {
+   "linea": 24,
+   "columna": 78,
+   "regla": "MORFOLOGIK_RULE_ES",
+   "categoria": "TYPOS",
+   "tipo": "misspelling",
+   "mensaje": "Se ha encontrado un posible error ortográfico.",
+   "texto": "framework"
+  },
+  {
+   "linea": 24,
+   "columna": 193,
+   "regla": "MORFOLOGIK_RULE_ES",
+   "categoria": "TYPOS",
+   "tipo": "misspelling",
+   "mensaje": "Se ha encontrado un posible error ortográfico.",
+   "texto": "Gatsby"
+  },
+  {
+   "linea": 25,
+   "columna": 33,
+   "regla": "MORFOLOGIK_RULE_ES",
+   "categoria": "TYPOS",
+   "tipo": "misspelling",
+   "mensaje": "Se ha encontrado un posible error ortográfico.",
+   "texto": "proxy"
+  },
+  {
+   "linea": 27,
+   "columna": 88,
+   "regla": "PRACTICA",
+   "categoria": "DIACRITICS",
+   "tipo": "misspelling",
+   "mensaje": "Si es adjetivo o nombre, se escribe con tilde. Correcto si es del v. ‘practicar’.",
+   "texto": "practicas"
+  },
+  {
+   "linea": 27,
+   "columna": 192,
+   "regla": "MORFOLOGIK_RULE_ES",
+   "categoria": "TYPOS",
+   "tipo": "misspelling",
+   "mensaje": "Se ha encontrado un posible error ortográfico.",
+   "texto": "frameworks"
+  },
+  {
+   "linea": 29,
+   "columna": 8,
+   "regla": "MORFOLOGIK_RULE_ES",
+   "categoria": "TYPOS",
+   "tipo": "misspelling",
+   "mensaje": "Se ha encontrado un posible error ortográfico.",
+   "texto": "frameworks"
+  },
+  {
+   "linea": 29,
+   "columna": 388,
+   "regla": "MORFOLOGIK_RULE_ES",
+   "categoria": "TYPOS",
+   "tipo": "misspelling",
+   "mensaje": "Se ha encontrado un posible error ortográfico.",
+   "texto": "Gatsby"
+  },
+  {
+   "linea": 33,
+   "columna": 90,
+   "regla": "MORFOLOGIK_RULE_ES",
+   "categoria": "TYPOS",
+   "tipo": "misspelling",
+   "mensaje": "Se ha encontrado un posible error ortográfico.",
+   "texto": "Rails"
+  },
+  {
+   "linea": 33,
+   "columna": 115,
+   "regla": "MORFOLOGIK_RULE_ES",
+   "categoria": "TYPOS",
+   "tipo": "misspelling",
+   "mensaje": "Se ha encontrado un posible error ortográfico.",
+   "texto": "Backbone"
+  },
+  {
+   "linea": 37,
+   "columna": 416,
+   "regla": "MORFOLOGIK_RULE_ES",
+   "categoria": "TYPOS",
+   "tipo": "misspelling",
+   "mensaje": "Se ha encontrado un posible error ortográfico.",
+   "texto": "npm"
+  },
+  {
+   "linea": 44,
+   "columna": 271,
+   "regla": "MORFOLOGIK_RULE_ES",
+   "categoria": "TYPOS",
+   "tipo": "misspelling",
+   "mensaje": "Se ha encontrado un posible error ortográfico.",
+   "texto": "npm"
+  },
+  {
+   "linea": 46,
+   "columna": 355,
+   "regla": "MORFOLOGIK_RULE_ES",
+   "categoria": "TYPOS",
+   "tipo": "misspelling",
+   "mensaje": "Se ha encontrado un posible error ortográfico.",
+   "texto": "preset"
+  },
+  {
+   "linea": 48,
+   "columna": 112,
+   "regla": "MORFOLOGIK_RULE_ES",
+   "categoria": "TYPOS",
+   "tipo": "misspelling",
+   "mensaje": "Se ha encontrado un posible error ortográfico.",
+   "texto": "Vite"
+  },
+  {
+   "linea": 48,
+   "columna": 159,
+   "regla": "MORFOLOGIK_RULE_ES",
+   "categoria": "TYPOS",
+   "tipo": "misspelling",
+   "mensaje": "Se ha encontrado un posible error ortográfico.",
+   "texto": "Vite"
+  },
+  {
+   "linea": 48,
+   "columna": 200,
+   "regla": "MORFOLOGIK_RULE_ES",
+   "categoria": "TYPOS",
+   "tipo": "misspelling",
+   "mensaje": "Se ha encontrado un posible error ortográfico.",
+   "texto": "frameworks"
+  },
+  {
+   "linea": 48,
+   "columna": 215,
+   "regla": "MORFOLOGIK_RULE_ES",
+   "categoria": "TYPOS",
+   "tipo": "misspelling",
+   "mensaje": "Se ha encontrado un posible error ortográfico.",
+   "texto": "backend"
+  },
+  {
+   "linea": 48,
+   "columna": 303,
+   "regla": "MORFOLOGIK_RULE_ES",
+   "categoria": "TYPOS",
+   "tipo": "misspelling",
+   "mensaje": "Se ha encontrado un posible error ortográfico.",
+   "texto": "Rails"
+  },
+  {
+   "linea": 48,
+   "columna": 335,
+   "regla": "MORFOLOGIK_RULE_ES",
+   "categoria": "TYPOS",
+   "tipo": "misspelling",
+   "mensaje": "Se ha encontrado un posible error ortográfico.",
+   "texto": "framework"
+  },
+  {
+   "linea": 48,
+   "columna": 349,
+   "regla": "MORFOLOGIK_RULE_ES",
+   "categoria": "TYPOS",
+   "tipo": "misspelling",
+   "mensaje": "Se ha encontrado un posible error ortográfico.",
+   "texto": "backend"
+  },
+  {
+   "linea": 48,
+   "columna": 486,
+   "regla": "MORFOLOGIK_RULE_ES",
+   "categoria": "TYPOS",
+   "tipo": "misspelling",
+   "mensaje": "Se ha encontrado un posible error ortográfico.",
+   "texto": "Vite"
+  },
+  {
+   "linea": 48,
+   "columna": 498,
+   "regla": "MORFOLOGIK_RULE_ES",
+   "categoria": "TYPOS",
+   "tipo": "misspelling",
+   "mensaje": "Se ha encontrado un posible error ortográfico.",
+   "texto": "backend"
+  },
+  {
+   "linea": 53,
+   "columna": 1,
+   "regla": "MORFOLOGIK_RULE_ES",
+   "categoria": "TYPOS",
+   "tipo": "misspelling",
+   "mensaje": "Se ha encontrado un posible error ortográfico.",
+   "texto": "npm"
+  },
+  {
+   "linea": 53,
+   "columna": 5,
+   "regla": "MORFOLOGIK_RULE_ES",
+   "categoria": "TYPOS",
+   "tipo": "misspelling",
+   "mensaje": "Se ha encontrado un posible error ortográfico.",
+   "texto": "install"
+  },
+  {
+   "linea": 53,
+   "columna": 13,
+   "regla": "MORFOLOGIK_RULE_ES",
+   "categoria": "TYPOS",
+   "tipo": "misspelling",
+   "mensaje": "Se ha encontrado un posible error ortográfico.",
+   "texto": "react"
+  },
+  {
+   "linea": 53,
+   "columna": 19,
+   "regla": "MORFOLOGIK_RULE_ES",
+   "categoria": "TYPOS",
+   "tipo": "misspelling",
+   "mensaje": "Se ha encontrado un posible error ortográfico.",
+   "texto": "react"
+  },
+  {
+   "linea": 53,
+   "columna": 25,
+   "regla": "MORFOLOGIK_RULE_ES",
+   "categoria": "TYPOS",
+   "tipo": "misspelling",
+   "mensaje": "Se ha encontrado un posible error ortográfico.",
+   "texto": "dom"
+  },
+  {
+   "linea": 84,
+   "columna": 62,
+   "regla": "COMILLAS_TIPOGRAFICAS",
+   "categoria": "ACCURATE_TYPOGRAPHY",
+   "tipo": "typographical",
+   "mensaje": "En una tipografía cuidada, use comillas tipográficas.",
+   "texto": "\""
+  },
+  {
+   "linea": 84,
+   "columna": 76,
+   "regla": "COMILLAS_TIPOGRAFICAS",
+   "categoria": "ACCURATE_TYPOGRAPHY",
+   "tipo": "typographical",
+   "mensaje": "En una tipografía cuidada, use comillas tipográficas.",
+   "texto": "\""
+  },
+  {
+   "linea": 84,
+   "columna": 98,
+   "regla": "INTERROGACION_PUNTO",
+   "categoria": "PUNCTUATION",
+   "tipo": "uncategorized",
+   "mensaje": "Posible error de puntuación. El punto es innecesario.",
+   "texto": "!."
+  },
+  {
+   "linea": 88,
+   "columna": 211,
+   "regla": "MORFOLOGIK_RULE_ES",
+   "categoria": "TYPOS",
+   "tipo": "misspelling",
+   "mensaje": "Se ha encontrado un posible error ortográfico.",
+   "texto": "Vite"
+  },
+  {
+   "linea": 107,
+   "columna": 72,
+   "regla": "INTERROGACION_PUNTO",
+   "categoria": "PUNCTUATION",
+   "tipo": "uncategorized",
+   "mensaje": "Posible error de puntuación. El punto es innecesario.",
+   "texto": "!."
+  },
+  {
+   "linea": 111,
+   "columna": 76,
+   "regla": "DIACRITICS_04",
+   "categoria": "DIACRITICS",
+   "tipo": "misspelling",
+   "mensaje": "Si es adjetivo o nombre, se escribe con tilde.",
+   "texto": "especificas"
+  },
+  {
+   "linea": 152,
+   "columna": 134,
+   "regla": "COMILLAS_TIPOGRAFICAS",
+   "categoria": "ACCURATE_TYPOGRAPHY",
+   "tipo": "typographical",
+   "mensaje": "En una tipografía cuidada, use comillas tipográficas.",
+   "texto": "\""
+  },
+  {
+   "linea": 152,
+   "columna": 156,
+   "regla": "COMILLAS_TIPOGRAFICAS",
+   "categoria": "ACCURATE_TYPOGRAPHY",
+   "tipo": "typographical",
+   "mensaje": "En una tipografía cuidada, use comillas tipográficas.",
+   "texto": "\""
+  },
+  {
+   "linea": 152,
+   "columna": 291,
+   "regla": "MORFOLOGIK_RULE_ES",
+   "categoria": "TYPOS",
+   "tipo": "misspelling",
+   "mensaje": "Se ha encontrado un posible error ortográfico.",
+   "texto": "framework"
+  }
+ ]
+}

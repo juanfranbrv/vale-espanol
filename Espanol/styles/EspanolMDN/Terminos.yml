@@ -1,0 +1,28 @@
+# Términos técnicos de la guía de MDN en español («Convención de traducciones»).
+extends: substitution
+message: "Glosario de MDN: '%s' en vez de '%s'."
+link: https://github.com/mdn/translated-content/blob/main/docs/es/README.md
+level: suggestion
+ignorecase: true
+swap:
+  '(?:oyente|escucha|escuchador|agente de escucha) de eventos?': detector de eventos
+  '(?:oyentes|escuchas|escuchadores|agentes de escucha) de eventos?': detectores de eventos
+  'controlador de eventos?': manejador de eventos
+  'controladores de eventos?': manejadores de eventos
+  'marco de trabajo': framework
+  'marcos de trabajo': frameworks
+
+tests:
+  - name: marca
+    lang: es
+    input: |
+      Añade un oyente de eventos al botón y registra el controlador de eventos en el marco de trabajo.
+    contains:
+      - "'detector de eventos' en vez de 'oyente de eventos'"
+      - "'manejador de eventos' en vez de 'controlador de eventos'"
+      - "'framework' en vez de 'marco de trabajo'"
+  - name: limpio
+    lang: es
+    input: |
+      Añade un detector de eventos al botón y registra el manejador de eventos en el framework.
+    want: ""

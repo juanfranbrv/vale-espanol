@@ -1,0 +1,1006 @@
+{
+ "fichero": "react--learn-react-compiler.md",
+ "palabras_prosa": 2123,
+ "version": "6.9-SNAPSHOT",
+ "avisos": [
+  {
+   "linea": 12,
+   "columna": 38,
+   "regla": "MORFOLOGIK_RULE_ES",
+   "categoria": "TYPOS",
+   "tipo": "misspelling",
+   "mensaje": "Se ha encontrado un posible error ortográfico.",
+   "texto": "plugin"
+  },
+  {
+   "linea": 13,
+   "columna": 3,
+   "regla": "MORFOLOGIK_RULE_ES",
+   "categoria": "TYPOS",
+   "tipo": "misspelling",
+   "mensaje": "Se ha encontrado un posible error ortográfico.",
+   "texto": "Troubleshooting"
+  },
+  {
+   "linea": 18,
+   "columna": 58,
+   "regla": "COMILLAS_TIPOGRAFICAS",
+   "categoria": "ACCURATE_TYPOGRAPHY",
+   "tipo": "typographical",
+   "mensaje": "En una tipografía cuidada, use el apóstrofo tipográfico.",
+   "texto": "'"
+  },
+  {
+   "linea": 23,
+   "columna": 41,
+   "regla": "COMILLAS_TIPOGRAFICAS",
+   "categoria": "ACCURATE_TYPOGRAPHY",
+   "tipo": "typographical",
+   "mensaje": "En una tipografía cuidada, use el apóstrofo tipográfico.",
+   "texto": "'"
+  },
+  {
+   "linea": 23,
+   "columna": 266,
+   "regla": "COMILLAS_TIPOGRAFICAS",
+   "categoria": "ACCURATE_TYPOGRAPHY",
+   "tipo": "typographical",
+   "mensaje": "En una tipografía cuidada, use el apóstrofo tipográfico.",
+   "texto": "'"
+  },
+  {
+   "linea": 25,
+   "columna": 1,
+   "regla": "MORFOLOGIK_RULE_ES",
+   "categoria": "TYPOS",
+   "tipo": "misspelling",
+   "mensaje": "Se ha encontrado un posible error ortográfico.",
+   "texto": "eslint"
+  },
+  {
+   "linea": 33,
+   "columna": 11,
+   "regla": "COMILLAS_TIPOGRAFICAS",
+   "categoria": "ACCURATE_TYPOGRAPHY",
+   "tipo": "typographical",
+   "mensaje": "En una tipografía cuidada, use el apóstrofo tipográfico.",
+   "texto": "'"
+  },
+  {
+   "linea": 43,
+   "columna": 42,
+   "regla": "MORFOLOGIK_RULE_ES",
+   "categoria": "TYPOS",
+   "tipo": "misspelling",
+   "mensaje": "Se ha encontrado un posible error ortográfico.",
+   "texto": "Compiler"
+  },
+  {
+   "linea": 43,
+   "columna": 51,
+   "regla": "MORFOLOGIK_RULE_ES",
+   "categoria": "TYPOS",
+   "tipo": "misspelling",
+   "mensaje": "Se ha encontrado un posible error ortográfico.",
+   "texto": "automatically"
+  },
+  {
+   "linea": 43,
+   "columna": 65,
+   "regla": "MORFOLOGIK_RULE_ES",
+   "categoria": "TYPOS",
+   "tipo": "misspelling",
+   "mensaje": "Se ha encontrado un posible error ortográfico.",
+   "texto": "memoizes"
+  },
+  {
+   "linea": 43,
+   "columna": 116,
+   "regla": "MORFOLOGIK_RULE_ES",
+   "categoria": "TYPOS",
+   "tipo": "misspelling",
+   "mensaje": "Se ha encontrado un posible error ortográfico.",
+   "texto": "memoization"
+  },
+  {
+   "linea": 43,
+   "columna": 136,
+   "regla": "SIGLAS",
+   "categoria": "MISSPELLING",
+   "tipo": "misspelling",
+   "mensaje": "El plural de las siglas no se marca gráficamente.",
+   "texto": "APIs"
+  },
+  {
+   "linea": 43,
+   "columna": 175,
+   "regla": "MORFOLOGIK_RULE_ES",
+   "categoria": "TYPOS",
+   "tipo": "misspelling",
+   "mensaje": "Se ha encontrado un posible error ortográfico.",
+   "texto": "and"
+  },
+  {
+   "linea": 43,
+   "columna": 204,
+   "regla": "SIGLAS",
+   "categoria": "MISSPELLING",
+   "tipo": "misspelling",
+   "mensaje": "El plural de las siglas no se marca gráficamente.",
+   "texto": "APIs"
+  },
+  {
+   "linea": 43,
+   "columna": 270,
+   "regla": "COMILLAS_TIPOGRAFICAS",
+   "categoria": "ACCURATE_TYPOGRAPHY",
+   "tipo": "typographical",
+   "mensaje": "En una tipografía cuidada, use el apóstrofo tipográfico.",
+   "texto": "'"
+  },
+  {
+   "linea": 43,
+   "columna": 312,
+   "regla": "COMILLAS_TIPOGRAFICAS",
+   "categoria": "ACCURATE_TYPOGRAPHY",
+   "tipo": "typographical",
+   "mensaje": "En una tipografía cuidada, use el apóstrofo tipográfico.",
+   "texto": "'"
+  },
+  {
+   "linea": 43,
+   "columna": 313,
+   "regla": "MORFOLOGIK_RULE_ES",
+   "categoria": "TYPOS",
+   "tipo": "misspelling",
+   "mensaje": "Se ha encontrado un posible error ortográfico.",
+   "texto": "t"
+  },
+  {
+   "linea": 43,
+   "columna": 368,
+   "regla": "COMILLAS_TIPOGRAFICAS",
+   "categoria": "ACCURATE_TYPOGRAPHY",
+   "tipo": "typographical",
+   "mensaje": "En una tipografía cuidada, use el apóstrofo tipográfico.",
+   "texto": "'"
+  },
+  {
+   "linea": 43,
+   "columna": 395,
+   "regla": "MORFOLOGIK_RULE_ES",
+   "categoria": "TYPOS",
+   "tipo": "misspelling",
+   "mensaje": "Se ha encontrado un posible error ortográfico.",
+   "texto": "memoization"
+  },
+  {
+   "linea": 43,
+   "columna": 518,
+   "regla": "COMILLAS_TIPOGRAFICAS",
+   "categoria": "ACCURATE_TYPOGRAPHY",
+   "tipo": "typographical",
+   "mensaje": "En una tipografía cuidada, use el apóstrofo tipográfico.",
+   "texto": "'"
+  },
+  {
+   "linea": 45,
+   "columna": 56,
+   "regla": "COMILLAS_TIPOGRAFICAS",
+   "categoria": "ACCURATE_TYPOGRAPHY",
+   "tipo": "typographical",
+   "mensaje": "En una tipografía cuidada, use el apóstrofo tipográfico.",
+   "texto": "'"
+  },
+  {
+   "linea": 45,
+   "columna": 82,
+   "regla": "MORFOLOGIK_RULE_ES",
+   "categoria": "TYPOS",
+   "tipo": "misspelling",
+   "mensaje": "Se ha encontrado un posible error ortográfico.",
+   "texto": "memoize"
+  },
+  {
+   "linea": 51,
+   "columna": 39,
+   "regla": "MORFOLOGIK_RULE_ES",
+   "categoria": "TYPOS",
+   "tipo": "misspelling",
+   "mensaje": "Se ha encontrado un posible error ortográfico.",
+   "texto": "memoized"
+  },
+  {
+   "linea": 51,
+   "columna": 148,
+   "regla": "MORFOLOGIK_RULE_ES",
+   "categoria": "TYPOS",
+   "tipo": "misspelling",
+   "mensaje": "Se ha encontrado un posible error ortográfico.",
+   "texto": "memoizing"
+  },
+  {
+   "linea": 54,
+   "columna": 19,
+   "regla": "MORFOLOGIK_RULE_ES",
+   "categoria": "TYPOS",
+   "tipo": "misspelling",
+   "mensaje": "Se ha encontrado un posible error ortográfico.",
+   "texto": "memoization"
+  },
+  {
+   "linea": 65,
+   "columna": 75,
+   "regla": "MORFOLOGIK_RULE_ES",
+   "categoria": "TYPOS",
+   "tipo": "misspelling",
+   "mensaje": "Se ha encontrado un posible error ortográfico.",
+   "texto": "concretely"
+  },
+  {
+   "linea": 65,
+   "columna": 168,
+   "regla": "COMILLAS_TIPOGRAFICAS",
+   "categoria": "ACCURATE_TYPOGRAPHY",
+   "tipo": "typographical",
+   "mensaje": "En una tipografía cuidada, use el apóstrofo tipográfico.",
+   "texto": "'"
+  },
+  {
+   "linea": 65,
+   "columna": 294,
+   "regla": "MORFOLOGIK_RULE_ES",
+   "categoria": "TYPOS",
+   "tipo": "misspelling",
+   "mensaje": "Se ha encontrado un posible error ortográfico.",
+   "texto": "memoization"
+  },
+  {
+   "linea": 65,
+   "columna": 306,
+   "regla": "MORFOLOGIK_RULE_ES",
+   "categoria": "TYPOS",
+   "tipo": "misspelling",
+   "mensaje": "Se ha encontrado un posible error ortográfico.",
+   "texto": "with"
+  },
+  {
+   "linea": 65,
+   "columna": 341,
+   "regla": "MORFOLOGIK_RULE_ES",
+   "categoria": "TYPOS",
+   "tipo": "misspelling",
+   "mensaje": "Se ha encontrado un posible error ortográfico.",
+   "texto": "or"
+  },
+  {
+   "linea": 65,
+   "columna": 441,
+   "regla": "SIGLAS",
+   "categoria": "MISSPELLING",
+   "tipo": "misspelling",
+   "mensaje": "El plural de las siglas no se marca gráficamente.",
+   "texto": "`<FriendList>`'s"
+  },
+  {
+   "linea": 86,
+   "columna": 63,
+   "regla": "MORFOLOGIK_RULE_ES",
+   "categoria": "TYPOS",
+   "tipo": "misspelling",
+   "mensaje": "Se ha encontrado un posible error ortográfico.",
+   "texto": "memoization"
+  },
+  {
+   "linea": 86,
+   "columna": 186,
+   "regla": "COMILLAS_TIPOGRAFICAS",
+   "categoria": "ACCURATE_TYPOGRAPHY",
+   "tipo": "typographical",
+   "mensaje": "En una tipografía cuidada, use comillas tipográficas.",
+   "texto": "\""
+  },
+  {
+   "linea": 86,
+   "columna": 210,
+   "regla": "COMILLAS_TIPOGRAFICAS",
+   "categoria": "ACCURATE_TYPOGRAPHY",
+   "tipo": "typographical",
+   "mensaje": "En una tipografía cuidada, use comillas tipográficas.",
+   "texto": "\""
+  },
+  {
+   "linea": 88,
+   "columna": 38,
+   "regla": "MORFOLOGIK_RULE_ES",
+   "categoria": "TYPOS",
+   "tipo": "misspelling",
+   "mensaje": "Se ha encontrado un posible error ortográfico.",
+   "texto": "memoized"
+  },
+  {
+   "linea": 90,
+   "columna": 37,
+   "regla": "MORFOLOGIK_RULE_ES",
+   "categoria": "TYPOS",
+   "tipo": "misspelling",
+   "mensaje": "Se ha encontrado un posible error ortográfico.",
+   "texto": "memoize"
+  },
+  {
+   "linea": 105,
+   "columna": 1,
+   "regla": "MORFOLOGIK_RULE_ES",
+   "categoria": "TYPOS",
+   "tipo": "misspelling",
+   "mensaje": "Se ha encontrado un posible error ortográfico.",
+   "texto": "However"
+  },
+  {
+   "linea": 105,
+   "columna": 10,
+   "regla": "MORFOLOGIK_RULE_ES",
+   "categoria": "TYPOS",
+   "tipo": "misspelling",
+   "mensaje": "Se ha encontrado un posible error ortográfico.",
+   "texto": "if"
+  },
+  {
+   "linea": 105,
+   "columna": 138,
+   "regla": "MORFOLOGIK_RULE_ES",
+   "categoria": "TYPOS",
+   "tipo": "misspelling",
+   "mensaje": "Se ha encontrado un posible error ortográfico.",
+   "texto": "memoization"
+  },
+  {
+   "linea": 105,
+   "columna": 168,
+   "regla": "MORFOLOGIK_RULE_ES",
+   "categoria": "TYPOS",
+   "tipo": "misspelling",
+   "mensaje": "Se ha encontrado un posible error ortográfico.",
+   "texto": "because"
+  },
+  {
+   "linea": 107,
+   "columna": 23,
+   "regla": "MORFOLOGIK_RULE_ES",
+   "categoria": "TYPOS",
+   "tipo": "misspelling",
+   "mensaje": "Se ha encontrado un posible error ortográfico.",
+   "texto": "memoizes"
+  },
+  {
+   "linea": 108,
+   "columna": 17,
+   "regla": "COMILLAS_TIPOGRAFICAS",
+   "categoria": "ACCURATE_TYPOGRAPHY",
+   "tipo": "typographical",
+   "mensaje": "En una tipografía cuidada, use el apóstrofo tipográfico.",
+   "texto": "'"
+  },
+  {
+   "linea": 108,
+   "columna": 20,
+   "regla": "MORFOLOGIK_RULE_ES",
+   "categoria": "TYPOS",
+   "tipo": "misspelling",
+   "mensaje": "Se ha encontrado un posible error ortográfico.",
+   "texto": "memoization"
+  },
+  {
+   "linea": 115,
+   "columna": 246,
+   "regla": "COMILLAS_TIPOGRAFICAS",
+   "categoria": "ACCURATE_TYPOGRAPHY",
+   "tipo": "typographical",
+   "mensaje": "En una tipografía cuidada, use el apóstrofo tipográfico.",
+   "texto": "'"
+  },
+  {
+   "linea": 117,
+   "columna": 10,
+   "regla": "COMILLAS_TIPOGRAFICAS",
+   "categoria": "ACCURATE_TYPOGRAPHY",
+   "tipo": "typographical",
+   "mensaje": "En una tipografía cuidada, use el apóstrofo tipográfico.",
+   "texto": "'"
+  },
+  {
+   "linea": 117,
+   "columna": 57,
+   "regla": "COMILLAS_TIPOGRAFICAS",
+   "categoria": "ACCURATE_TYPOGRAPHY",
+   "tipo": "typographical",
+   "mensaje": "En una tipografía cuidada, use el apóstrofo tipográfico.",
+   "texto": "'"
+  },
+  {
+   "linea": 123,
+   "columna": 5,
+   "regla": "MORFOLOGIK_RULE_ES",
+   "categoria": "TYPOS",
+   "tipo": "misspelling",
+   "mensaje": "Se ha encontrado un posible error ortográfico.",
+   "texto": "Installing"
+  },
+  {
+   "linea": 123,
+   "columna": 16,
+   "regla": "MORFOLOGIK_RULE_ES",
+   "categoria": "TYPOS",
+   "tipo": "misspelling",
+   "mensaje": "Se ha encontrado un posible error ortográfico.",
+   "texto": "eslint"
+  },
+  {
+   "linea": 125,
+   "columna": 38,
+   "regla": "MORFOLOGIK_RULE_ES",
+   "categoria": "TYPOS",
+   "tipo": "misspelling",
+   "mensaje": "Se ha encontrado un posible error ortográfico.",
+   "texto": "plugin"
+  },
+  {
+   "linea": 125,
+   "columna": 79,
+   "regla": "MORFOLOGIK_RULE_ES",
+   "categoria": "TYPOS",
+   "tipo": "misspelling",
+   "mensaje": "Se ha encontrado un posible error ortográfico.",
+   "texto": "eslint"
+  },
+  {
+   "linea": 125,
+   "columna": 99,
+   "regla": "MORFOLOGIK_RULE_ES",
+   "categoria": "TYPOS",
+   "tipo": "misspelling",
+   "mensaje": "Se ha encontrado un posible error ortográfico.",
+   "texto": "hooks@"
+  },
+  {
+   "linea": 125,
+   "columna": 112,
+   "regla": "MORFOLOGIK_RULE_ES",
+   "categoria": "TYPOS",
+   "tipo": "misspelling",
+   "mensaje": "Se ha encontrado un posible error ortográfico.",
+   "texto": "rc"
+  },
+  {
+   "linea": 133,
+   "columna": 1,
+   "regla": "MORFOLOGIK_RULE_ES",
+   "categoria": "TYPOS",
+   "tipo": "misspelling",
+   "mensaje": "Se ha encontrado un posible error ortográfico.",
+   "texto": "The"
+  },
+  {
+   "linea": 136,
+   "columna": 10,
+   "regla": "COMILLAS_TIPOGRAFICAS",
+   "categoria": "ACCURATE_TYPOGRAPHY",
+   "tipo": "typographical",
+   "mensaje": "En una tipografía cuidada, use el apóstrofo tipográfico.",
+   "texto": "'"
+  },
+  {
+   "linea": 158,
+   "columna": 7,
+   "regla": "COMILLAS_TIPOGRAFICAS",
+   "categoria": "ACCURATE_TYPOGRAPHY",
+   "tipo": "typographical",
+   "mensaje": "En una tipografía cuidada, use el apóstrofo tipográfico.",
+   "texto": "'"
+  },
+  {
+   "linea": 160,
+   "columna": 40,
+   "regla": "MORFOLOGIK_RULE_ES",
+   "categoria": "TYPOS",
+   "tipo": "misspelling",
+   "mensaje": "Se ha encontrado un posible error ortográfico.",
+   "texto": "or"
+  },
+  {
+   "linea": 162,
+   "columna": 41,
+   "regla": "MORFOLOGIK_RULE_ES",
+   "categoria": "TYPOS",
+   "tipo": "misspelling",
+   "mensaje": "Se ha encontrado un posible error ortográfico.",
+   "texto": "RC"
+  },
+  {
+   "linea": 168,
+   "columna": 67,
+   "regla": "MORFOLOGIK_RULE_ES",
+   "categoria": "TYPOS",
+   "tipo": "misspelling",
+   "mensaje": "Se ha encontrado un posible error ortográfico.",
+   "texto": "where"
+  },
+  {
+   "linea": 187,
+   "columna": 191,
+   "regla": "COMILLAS_TIPOGRAFICAS",
+   "categoria": "ACCURATE_TYPOGRAPHY",
+   "tipo": "typographical",
+   "mensaje": "En una tipografía cuidada, use el apóstrofo tipográfico.",
+   "texto": "'"
+  },
+  {
+   "linea": 187,
+   "columna": 392,
+   "regla": "MORFOLOGIK_RULE_ES",
+   "categoria": "TYPOS",
+   "tipo": "misspelling",
+   "mensaje": "Se ha encontrado un posible error ortográfico.",
+   "texto": "npm"
+  },
+  {
+   "linea": 189,
+   "columna": 140,
+   "regla": "MORFOLOGIK_RULE_ES",
+   "categoria": "TYPOS",
+   "tipo": "misspelling",
+   "mensaje": "Se ha encontrado un posible error ortográfico.",
+   "texto": "memoization"
+  },
+  {
+   "linea": 189,
+   "columna": 227,
+   "regla": "MORFOLOGIK_RULE_ES",
+   "categoria": "TYPOS",
+   "tipo": "misspelling",
+   "mensaje": "Se ha encontrado un posible error ortográfico.",
+   "texto": "specify"
+  },
+  {
+   "linea": 189,
+   "columna": 237,
+   "regla": "MORFOLOGIK_RULE_ES",
+   "categoria": "TYPOS",
+   "tipo": "misspelling",
+   "mensaje": "Se ha encontrado un posible error ortográfico.",
+   "texto": "minimum"
+  },
+  {
+   "linea": 189,
+   "columna": 415,
+   "regla": "SIGLAS",
+   "categoria": "MISSPELLING",
+   "tipo": "misspelling",
+   "mensaje": "El plural de las siglas no se marca gráficamente.",
+   "texto": "APIs"
+  },
+  {
+   "linea": 189,
+   "columna": 448,
+   "regla": "COMILLAS_TIPOGRAFICAS",
+   "categoria": "ACCURATE_TYPOGRAPHY",
+   "tipo": "typographical",
+   "mensaje": "En una tipografía cuidada, use el apóstrofo tipográfico.",
+   "texto": "'"
+  },
+  {
+   "linea": 189,
+   "columna": 485,
+   "regla": "SIGLAS",
+   "categoria": "MISSPELLING",
+   "tipo": "misspelling",
+   "mensaje": "El plural de las siglas no se marca gráficamente.",
+   "texto": "APIs"
+  },
+  {
+   "linea": 191,
+   "columna": 355,
+   "regla": "MORFOLOGIK_RULE_ES",
+   "categoria": "TYPOS",
+   "tipo": "misspelling",
+   "mensaje": "Se ha encontrado un posible error ortográfico.",
+   "texto": "directive"
+  },
+  {
+   "linea": 193,
+   "columna": 245,
+   "regla": "COMILLAS_TIPOGRAFICAS",
+   "categoria": "ACCURATE_TYPOGRAPHY",
+   "tipo": "typographical",
+   "mensaje": "En una tipografía cuidada, use el apóstrofo tipográfico.",
+   "texto": "'"
+  },
+  {
+   "linea": 195,
+   "columna": 4,
+   "regla": "MORFOLOGIK_RULE_ES",
+   "categoria": "TYPOS",
+   "tipo": "misspelling",
+   "mensaje": "Se ha encontrado un posible error ortográfico.",
+   "texto": "Usage"
+  },
+  {
+   "linea": 205,
+   "columna": 67,
+   "regla": "COMILLAS_TIPOGRAFICAS",
+   "categoria": "ACCURATE_TYPOGRAPHY",
+   "tipo": "typographical",
+   "mensaje": "En una tipografía cuidada, use el apóstrofo tipográfico.",
+   "texto": "'"
+  },
+  {
+   "linea": 223,
+   "columna": 5,
+   "regla": "MORFOLOGIK_RULE_ES",
+   "categoria": "TYPOS",
+   "tipo": "misspelling",
+   "mensaje": "Se ha encontrado un posible error ortográfico.",
+   "texto": "Vite"
+  },
+  {
+   "linea": 225,
+   "columna": 12,
+   "regla": "MORFOLOGIK_RULE_ES",
+   "categoria": "TYPOS",
+   "tipo": "misspelling",
+   "mensaje": "Se ha encontrado un posible error ortográfico.",
+   "texto": "Vite"
+  },
+  {
+   "linea": 225,
+   "columna": 44,
+   "regla": "MORFOLOGIK_RULE_ES",
+   "categoria": "TYPOS",
+   "tipo": "misspelling",
+   "mensaje": "Se ha encontrado un posible error ortográfico.",
+   "texto": "vite"
+  },
+  {
+   "linea": 251,
+   "columna": 5,
+   "regla": "MORFOLOGIK_RULE_ES",
+   "categoria": "TYPOS",
+   "tipo": "misspelling",
+   "mensaje": "Se ha encontrado un posible error ortográfico.",
+   "texto": "Remix"
+  },
+  {
+   "linea": 252,
+   "columna": 1,
+   "regla": "MORFOLOGIK_RULE_ES",
+   "categoria": "TYPOS",
+   "tipo": "misspelling",
+   "mensaje": "Se ha encontrado un posible error ortográfico.",
+   "texto": "Install"
+  },
+  {
+   "linea": 252,
+   "columna": 50,
+   "regla": "COMILLAS_TIPOGRAFICAS",
+   "categoria": "ACCURATE_TYPOGRAPHY",
+   "tipo": "typographical",
+   "mensaje": "En una tipografía cuidada, use el apóstrofo tipográfico.",
+   "texto": "'"
+  },
+  {
+   "linea": 284,
+   "columna": 5,
+   "regla": "MORFOLOGIK_RULE_ES",
+   "categoria": "TYPOS",
+   "tipo": "misspelling",
+   "mensaje": "Se ha encontrado un posible error ortográfico.",
+   "texto": "Expo"
+  },
+  {
+   "linea": 286,
+   "columna": 22,
+   "regla": "COMILLAS_TIPOGRAFICAS",
+   "categoria": "ACCURATE_TYPOGRAPHY",
+   "tipo": "typographical",
+   "mensaje": "En una tipografía cuidada, use el apóstrofo tipográfico.",
+   "texto": "'"
+  },
+  {
+   "linea": 290,
+   "columna": 14,
+   "regla": "SUBJUNTIVO_INCORRECTO",
+   "categoria": "DIACRITICS",
+   "tipo": "misspelling",
+   "mensaje": "Posible confusión: «uses» es un verbo en modo subjuntivo, improbable en este contexto.",
+   "texto": "uses"
+  },
+  {
+   "linea": 292,
+   "columna": 5,
+   "regla": "MORFOLOGIK_RULE_ES",
+   "categoria": "TYPOS",
+   "tipo": "misspelling",
+   "mensaje": "Se ha encontrado un posible error ortográfico.",
+   "texto": "Rspack"
+  },
+  {
+   "linea": 294,
+   "columna": 18,
+   "regla": "MORFOLOGIK_RULE_ES",
+   "categoria": "TYPOS",
+   "tipo": "misspelling",
+   "mensaje": "Se ha encontrado un posible error ortográfico.",
+   "texto": "Rspack"
+  },
+  {
+   "linea": 294,
+   "columna": 24,
+   "regla": "COMILLAS_TIPOGRAFICAS",
+   "categoria": "ACCURATE_TYPOGRAPHY",
+   "tipo": "typographical",
+   "mensaje": "En una tipografía cuidada, use el apóstrofo tipográfico.",
+   "texto": "'"
+  },
+  {
+   "linea": 294,
+   "columna": 113,
+   "regla": "MORFOLOGIK_RULE_ES",
+   "categoria": "TYPOS",
+   "tipo": "misspelling",
+   "mensaje": "Se ha encontrado un posible error ortográfico.",
+   "texto": "Compiler in"
+  },
+  {
+   "linea": 294,
+   "columna": 125,
+   "regla": "MORFOLOGIK_RULE_ES",
+   "categoria": "TYPOS",
+   "tipo": "misspelling",
+   "mensaje": "Se ha encontrado un posible error ortográfico.",
+   "texto": "Rspack"
+  },
+  {
+   "linea": 296,
+   "columna": 5,
+   "regla": "MORFOLOGIK_RULE_ES",
+   "categoria": "TYPOS",
+   "tipo": "misspelling",
+   "mensaje": "Se ha encontrado un posible error ortográfico.",
+   "texto": "Rsbuild"
+  },
+  {
+   "linea": 298,
+   "columna": 18,
+   "regla": "MORFOLOGIK_RULE_ES",
+   "categoria": "TYPOS",
+   "tipo": "misspelling",
+   "mensaje": "Se ha encontrado un posible error ortográfico.",
+   "texto": "Rsbuild"
+  },
+  {
+   "linea": 298,
+   "columna": 25,
+   "regla": "COMILLAS_TIPOGRAFICAS",
+   "categoria": "ACCURATE_TYPOGRAPHY",
+   "tipo": "typographical",
+   "mensaje": "En una tipografía cuidada, use el apóstrofo tipográfico.",
+   "texto": "'"
+  },
+  {
+   "linea": 298,
+   "columna": 120,
+   "regla": "MORFOLOGIK_RULE_ES",
+   "categoria": "TYPOS",
+   "tipo": "misspelling",
+   "mensaje": "Se ha encontrado un posible error ortográfico.",
+   "texto": "Compiler in"
+  },
+  {
+   "linea": 298,
+   "columna": 132,
+   "regla": "MORFOLOGIK_RULE_ES",
+   "categoria": "TYPOS",
+   "tipo": "misspelling",
+   "mensaje": "Se ha encontrado un posible error ortográfico.",
+   "texto": "Rsbuild"
+  },
+  {
+   "linea": 300,
+   "columna": 4,
+   "regla": "MORFOLOGIK_RULE_ES",
+   "categoria": "TYPOS",
+   "tipo": "misspelling",
+   "mensaje": "Se ha encontrado un posible error ortográfico.",
+   "texto": "Troubleshooting"
+  },
+  {
+   "linea": 302,
+   "columna": 49,
+   "regla": "MORFOLOGIK_RULE_ES",
+   "categoria": "TYPOS",
+   "tipo": "misspelling",
+   "mensaje": "Se ha encontrado un posible error ortográfico.",
+   "texto": "repro"
+  },
+  {
+   "linea": 302,
+   "columna": 184,
+   "regla": "MORFOLOGIK_RULE_ES",
+   "categoria": "TYPOS",
+   "tipo": "misspelling",
+   "mensaje": "Se ha encontrado un posible error ortográfico.",
+   "texto": "facebook"
+  },
+  {
+   "linea": 302,
+   "columna": 193,
+   "regla": "MORFOLOGIK_RULE_ES",
+   "categoria": "TYPOS",
+   "tipo": "misspelling",
+   "mensaje": "Se ha encontrado un posible error ortográfico.",
+   "texto": "react"
+  },
+  {
+   "linea": 304,
+   "columna": 111,
+   "regla": "MORFOLOGIK_RULE_ES",
+   "categoria": "TYPOS",
+   "tipo": "misspelling",
+   "mensaje": "Se ha encontrado un posible error ortográfico.",
+   "texto": "README"
+  },
+  {
+   "linea": 310,
+   "columna": 14,
+   "regla": "MORFOLOGIK_RULE_ES",
+   "categoria": "TYPOS",
+   "tipo": "misspelling",
+   "mensaje": "Se ha encontrado un posible error ortográfico.",
+   "texto": "semantic"
+  },
+  {
+   "linea": 314,
+   "columna": 173,
+   "regla": "MORFOLOGIK_RULE_ES",
+   "categoria": "TYPOS",
+   "tipo": "misspelling",
+   "mensaje": "Se ha encontrado un posible error ortográfico.",
+   "texto": "eslint"
+  },
+  {
+   "linea": 318,
+   "columna": 8,
+   "regla": "MORFOLOGIK_RULE_ES",
+   "categoria": "TYPOS",
+   "tipo": "misspelling",
+   "mensaje": "Se ha encontrado un posible error ortográfico.",
+   "texto": "DevTools"
+  },
+  {
+   "linea": 318,
+   "columna": 49,
+   "regla": "MORFOLOGIK_RULE_ES",
+   "categoria": "TYPOS",
+   "tipo": "misspelling",
+   "mensaje": "Se ha encontrado un posible error ortográfico.",
+   "texto": "v5.0"
+  },
+  {
+   "linea": 318,
+   "columna": 196,
+   "regla": "COMILLAS_TIPOGRAFICAS",
+   "categoria": "ACCURATE_TYPOGRAPHY",
+   "tipo": "typographical",
+   "mensaje": "En una tipografía cuidada, use comillas tipográficas.",
+   "texto": "\""
+  },
+  {
+   "linea": 318,
+   "columna": 203,
+   "regla": "COMILLAS_TIPOGRAFICAS",
+   "categoria": "ACCURATE_TYPOGRAPHY",
+   "tipo": "typographical",
+   "mensaje": "En una tipografía cuidada, use comillas tipográficas.",
+   "texto": "\""
+  },
+  {
+   "linea": 321,
+   "columna": 13,
+   "regla": "MORFOLOGIK_RULE_ES",
+   "categoria": "TYPOS",
+   "tipo": "misspelling",
+   "mensaje": "Se ha encontrado un posible error ortográfico.",
+   "texto": "eslint"
+  },
+  {
+   "linea": 321,
+   "columna": 351,
+   "regla": "COMILLAS_TIPOGRAFICAS",
+   "categoria": "ACCURATE_TYPOGRAPHY",
+   "tipo": "typographical",
+   "mensaje": "En una tipografía cuidada, use el apóstrofo tipográfico.",
+   "texto": "'"
+  },
+  {
+   "linea": 323,
+   "columna": 65,
+   "regla": "COMILLAS_TIPOGRAFICAS",
+   "categoria": "ACCURATE_TYPOGRAPHY",
+   "tipo": "typographical",
+   "mensaje": "En una tipografía cuidada, use el apóstrofo tipográfico.",
+   "texto": "'"
+  },
+  {
+   "linea": 325,
+   "columna": 18,
+   "regla": "COMILLAS_TIPOGRAFICAS",
+   "categoria": "ACCURATE_TYPOGRAPHY",
+   "tipo": "typographical",
+   "mensaje": "En una tipografía cuidada, use el apóstrofo tipográfico.",
+   "texto": "'"
+  },
+  {
+   "linea": 325,
+   "columna": 65,
+   "regla": "COMILLAS_TIPOGRAFICAS",
+   "categoria": "ACCURATE_TYPOGRAPHY",
+   "tipo": "typographical",
+   "mensaje": "En una tipografía cuidada, use el apóstrofo tipográfico.",
+   "texto": "'"
+  },
+  {
+   "linea": 325,
+   "columna": 295,
+   "regla": "MORFOLOGIK_RULE_ES",
+   "categoria": "TYPOS",
+   "tipo": "misspelling",
+   "mensaje": "Se ha encontrado un posible error ortográfico.",
+   "texto": "directive"
+  },
+  {
+   "linea": 337,
+   "columna": 194,
+   "regla": "MORFOLOGIK_RULE_ES",
+   "categoria": "TYPOS",
+   "tipo": "misspelling",
+   "mensaje": "Se ha encontrado un posible error ortográfico.",
+   "texto": "eg"
+  },
+  {
+   "linea": 337,
+   "columna": 198,
+   "regla": "ES_SPLIT_WORDS",
+   "categoria": "CONFUSIONS",
+   "tipo": "uncategorized",
+   "mensaje": "¿Quería decir «Xis»?",
+   "texto": "`\"use client\"`](/reference/rsc/use-client) is"
+  },
+  {
+   "linea": 339,
+   "columna": 60,
+   "regla": "COMILLAS_TIPOGRAFICAS",
+   "categoria": "ACCURATE_TYPOGRAPHY",
+   "tipo": "typographical",
+   "mensaje": "En una tipografía cuidada, use el apóstrofo tipográfico.",
+   "texto": "'"
+  },
+  {
+   "linea": 342,
+   "columna": 174,
+   "regla": "MORFOLOGIK_RULE_ES",
+   "categoria": "TYPOS",
+   "tipo": "misspelling",
+   "mensaje": "Se ha encontrado un posible error ortográfico.",
+   "texto": "repro"
+  },
+  {
+   "linea": 342,
+   "columna": 189,
+   "regla": "COMILLAS_TIPOGRAFICAS",
+   "categoria": "ACCURATE_TYPOGRAPHY",
+   "tipo": "typographical",
+   "mensaje": "En una tipografía cuidada, use el apóstrofo tipográfico.",
+   "texto": "'"
+  }
+ ]
+}

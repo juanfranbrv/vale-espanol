@@ -1,0 +1,593 @@
+---
+sidebar_position: 3
+title: Egreso
+---
+
+import Tabs from '@theme/Tabs';
+import TabItem from '@theme/TabItem';
+
+# Comprobante de Egreso
+
+El comprobante fiscal de tipo **Egreso**, o **Nota de crédito**, se utiliza para
+registrar fiscalmente salidas de dinero como devoluciones, descuentos y bonificaciones.
+La función principal de este tipo de comprobantes es la deductibilidad ya que se utilizan para corregir o restar montos de comprobantes de ingresos emitidos con anterioridad.
+
+Para emitir este tipo de comprobante deberás usar el valor "E" en la propiedad `type` al crear la factura.
+
+:::info[¿Cuándo relacionar un comprobante de Egreso?]
+Cuando el descuento aplicado se hace sobre una venta que ya fue facturada, el comprobante debe relacionarse
+con uno o varios comprobantes de Ingreso utilizando la clave de relación correspondiente y el UUID de la factura
+de Ingreso.
+:::
+
+:::info[No es una cancelación]
+Es importante mencionar que un comprobante de Egreso no sirve para cancelar un comprobante de Ingreso.
+:::
+
+## Ejemplos
+
+A continuación se listan algunos casos de uso comunes.
+
+Para conocer a fondo todas las opciones disponibles al crear una factura, descripciones
+detalladas de cada campo y los catálogos más utilizados consulta la
+[referencia del método Crear Factura](/api/#tag/invoice/operation/createInvoice).
+
+### Descuento por una venta ya facturada
+En este ejemplo, se recibió un pago de $3,600.00 pesos por un producto con el 10% descuento que tiene un valor de $4,000.00 pesos, los $400.00 pesos descontados se amparan emitiendo un CFDI de egreso.
+
+<Tabs groupId="codeExamples">
+<TabItem value="js" label="Node.js" default>
+
+```javascript
+import Facturapi from 'facturapi'
+const facturapi = new Facturapi('sk_test_API_KEY');
+
+const invoice = await facturapi.invoices.create({
+  type: "E",
+  customer: {
+    legal_name: 'Dunder Mifflin',
+    email: 'email@example.com',
+    tax_id: 'ABC101010111',
+    tax_system: '601',
+    address: {
+      zip: '85900'
+    }
+  },
+  items: [{
+    product: {
+      description: 'Descuento',
+      price: 400,
+      taxes: [
+        {
+          type: 'IVA',
+          rate: 0.16
+        }
+      ]
+    }
+  }],
+  payment_form: "28", // "Tarjeta de débito"
+  related_documents: [
+    {
+      relationship: "01", // "Nota de crédito de los documentos relacionados"
+      documents: "UUID_DEL_CFDI_DE_INGRESO"
+    }
+  ]
+});
+```
+
+</TabItem>
+<TabItem value="cs" label="C#">
+
+```csharp
+var facturapi = new FacturapiClient("sk_test_API_KEY");
+
+var invoice = await facturapi.Invoice.CreateAsync(new Dictionary<string, object>
+{
+  ["type"] = "E",
+  ["customer"] = new Dictionary<string, object>
+  {
+    ["legal_name"] = "Dunder Mifflin",
+    ["email"] = "email@example.com",
+    ["tax_id"] = "ABC101010111",
+    ["tax_system"] = "601",
+    ["address"] = new Dictionary<string, object>
+    {
+      ["zip"] = "85900"
+    }
+  },
+  ["items"] = new Dictionary<string, object>[]
+  {
+    new Dictionary<string, object>
+    {
+      ["product"] = new Dictionary<string, object>
+      {
+        ["description"] = "Descuento",
+        ["price"] = 400,
+        ["taxes"] = new Dictionary<string, object>[]
+        {
+          new Dictionary<string, object>
+          {
+            ["type"] = "IVA",
+            ["rate"] = 0.16
+          }
+        }
+      }
+    }
+  },
+  ["payment_form"] = "28", // "Tarjeta de débito",
+  ["related_documents"] = new Dictionary<string, object>[]
+  {
+    new Dictionary<string, object>
+    {
+      ["relationship"] = "01", // "Nota de crédito de los documentos relacionados"
+      ["documents"] = "UUID_DEL_CFDI_DE_INGRESO"
+    }
+  }
+
+});
+```
+
+</TabItem>
+<TabItem value="java" label="Java">
+
+```java
+import io.facturapi.Facturapi;
+import java.util.List;
+import java.util.Map;
+
+Facturapi facturapi = new Facturapi("sk_test_API_KEY");
+var invoice = facturapi.invoices().create(Map.of(
+  "type", "E",
+  "customer", Map.of(
+    "legal_name", "Dunder Mifflin",
+    "email", "email@example.com",
+    "tax_id", "ABC101010111",
+    "tax_system", "601",
+    "address", Map.of("zip", "85900")
+  ),
+  "items", List.of(Map.of(
+    "product", Map.of(
+      "description", "Descuento",
+      "price", 400,
+      "taxes", List.of(Map.of(
+        "type", "IVA",
+        "rate", 0.16
+      ))
+    )
+  )),
+  "payment_form", "28",
+  "related_documents", List.of(Map.of(
+    "relationship", "01",
+    "documents", List.of("UUID_DEL_CFDI_DE_INGRESO")
+  ))
+));
+```
+
+</TabItem>
+<TabItem value="php" label="PHP">
+
+```php
+$facturapi = new Facturapi("sk_test_API_KEY");
+
+$invoice = $facturapi->Invoices->create([
+  "type" => "E",
+  "customer" => [
+    "legal_name" => "Dunder Mifflin",
+    "email" => "email@example.com",
+    "tax_id" => "ABC101010111",
+    "tax_system" => "601",
+    "address" => [
+      "zip" => "85900"
+    ]
+  ],
+  "items" => [
+    [
+      "product" => [
+        "description" => "Descuento",
+        "price" => 400,
+        "taxes" => [
+          [
+            "type" => "IVA",
+            "rate" => 0.16
+          ]
+        ]
+      ]
+    ]
+  ],
+  "payment_form" => "28", // "Tarjeta de débito",
+  "related_documents" => [
+    [
+      "relationship" => "01", // "Nota de crédito de los documentos relacionados"
+      "documents" => "UUID_DEL_CFDI_DE_INGRESO"
+    ]
+  ]
+]);
+```
+
+</TabItem>
+<TabItem value="curl" label="cURL">
+
+```bash
+curl https://www.facturapi.io/v2/invoices \
+  -H "Authorization: Bearer sk_test_API_KEY" \
+  -H "Content-Type: application/json" \
+  -d '{
+    "type": "E",
+    "customer": {
+      "legal_name": "Dunder Mifflin",
+      "email": "email@example.com",
+      "tax_id": "ABC101010111",
+      "tax_system": "601",
+      "address": {
+        "zip": "85900"
+      }
+    },
+    "items": [
+      {
+        "product": {
+          "description": "Descuento",
+          "price": 400,
+          "taxes": [
+            {
+              "type": "IVA",
+              "rate": 0.16
+            }
+          ]
+        }
+      }
+    ],
+    "payment_form": "28", // "Tarjeta de débito"
+    "related_documents": [
+      {
+        "relationship": "01", // "Nota de crédito de los documentos relacionados"
+        "documents": "UUID_DEL_CFDI_DE_INGRESO"
+      }
+    ]
+  }'
+```
+
+</TabItem>
+</Tabs>
+
+### Devolución de mercancía
+Para este escenario, se emite un comprobante de egreso por $5000.00 pesos para anular el monto total de un CFDI de ingreso previo con el mismo monto.
+
+<Tabs groupId="codeExamples">
+<TabItem value="js" label="Node.js" default>
+
+```javascript
+import Facturapi from 'facturapi'
+const facturapi = new Facturapi('sk_test_API_KEY');
+
+const invoice = await facturapi.invoices.create({
+  type: "E",
+  customer: {
+    legal_name: 'Dunder Mifflin',
+    email: 'email@example.com',
+    tax_id: 'ABC101010111',
+    tax_system: '601',
+    address: {
+      zip: '85900'
+    }
+  },
+  items: [{
+    product: {
+      description: 'Devolución total de mercancía',
+      price: 5000,
+      taxes: [
+        {
+          type: 'IVA',
+          rate: 0.16
+        }
+      ]
+    }
+  }],
+  payment_form: "28", // "Tarjeta de débito"
+  related_documents: [
+    {
+      relationship: "01", // "Nota de crédito de los documentos relacionados"
+      documents: "UUID_DEL_CFDI_DE_INGRESO"
+    }
+  ]
+});
+```
+
+</TabItem>
+<TabItem value="cs" label="C#">
+
+```csharp
+var facturapi = new FacturapiClient("sk_test_API_KEY");
+
+var invoice = await facturapi.Invoice.CreateAsync(new Dictionary<string, object>
+{
+  ["type"] = "E",
+  ["customer"] = new Dictionary<string, object>
+  {
+    ["legal_name"] = "Dunder Mifflin",
+    ["email"] = "email@example.com",
+    ["tax_id"] = "ABC101010111",
+    ["tax_system"] = "601",
+    ["address"] = new Dictionary<string, object>
+    {
+      ["zip"] = "85900"
+    }
+  },
+  ["items"] = new Dictionary<string, object>[]
+  {
+    new Dictionary<string, object>
+    {
+      ["product"] = new Dictionary<string, object>
+      {
+        ["description"] = "Devolución total de mercancía",
+        ["price"] = 5000,
+        ["taxes"] = new Dictionary<string, object>[]
+        {
+          new Dictionary<string, object>
+          {
+            ["type"] = "IVA",
+            ["rate"] = 0.16
+          }
+        }
+      }
+    }
+  },
+  ["payment_form"] = "28", // "Tarjeta de débito",
+  ["related_documents"] = new Dictionary<string, object>[]
+  {
+    new Dictionary<string, object>
+    {
+      ["relationship"] = "01", // "Nota de crédito de los documentos relacionados"
+      ["documents"] = "UUID_DEL_CFDI_DE_INGRESO"
+    }
+  }
+
+});
+```
+
+</TabItem>
+<TabItem value="php" label="PHP">
+
+```php
+$facturapi = new Facturapi("sk_test_API_KEY");
+
+$invoice = $facturapi->Invoices->create([
+  "type" => "E",
+  "customer" => [
+    "legal_name" => "Dunder Mifflin",
+    "email" => "email@example.com",
+    "tax_id" => "ABC101010111",
+    "tax_system" => "601",
+    "address" => [
+      "zip" => "85900"
+    ]
+  ],
+  "items" => [
+    [
+      "product" => [
+        "description" => "Devolución total de mercancía",
+        "price" => 5000,
+        "taxes" => [
+          [
+            "type" => "IVA",
+            "rate" => 0.16
+          ]
+        ]
+      ]
+    ]
+  ],
+  "payment_form" => "28", // "Tarjeta de débito",
+  "related_documents" => [
+    [
+      "relationship" => "01", // "Nota de crédito de los documentos relacionados"
+      "documents" => "UUID_DEL_CFDI_DE_INGRESO"
+    ]
+  ]
+]);
+```
+
+</TabItem>
+<TabItem value="curl" label="cURL">
+
+```bash
+curl https://www.facturapi.io/v2/invoices \
+  -H "Authorization: Bearer sk_test_API_KEY" \
+  -H "Content-Type: application/json" \
+  -d '{
+    "type": "E",
+    "customer": {
+      "legal_name": "Dunder Mifflin",
+      "email": "email@example.com",
+      "tax_id": "ABC101010111",
+      "tax_system": "601",
+      "address": {
+        "zip": "85900"
+      }
+    },
+    "items": [
+      {
+        "product": {
+          "description": "Devolución total de mercancía",
+          "price": 5000,
+          "taxes": [
+            {
+              "type": "IVA",
+              "rate": 0.16
+            }
+          ]
+        }
+      }
+    ],
+    "payment_form": "28", // "Tarjeta de débito"
+    "related_documents": [
+      {
+        "relationship": "01", // "Nota de crédito de los documentos relacionados"
+        "documents": "UUID_DEL_CFDI_DE_INGRESO"
+      }
+    ]
+  }'
+```
+
+</TabItem>
+</Tabs>
+
+### Bonificación a una venta futura
+
+Es posible ofrecer bonificaciones a ventas por realizarse de forma anticipada.
+En este ejemplo se emite un CFDI de egreso por $400.00 pesos para amparar un bono
+que será aplicado a una venta por 2,000.00 pesos.
+
+<Tabs groupId="codeExamples">
+<TabItem value="js" label="Node.js" default>
+
+```javascript
+import Facturapi from 'facturapi'
+const facturapi = new Facturapi('sk_test_API_KEY');
+
+const invoice = await facturapi.invoices.create({
+  type: "E",
+  customer: {
+    legal_name: 'Dunder Mifflin',
+    email: 'email@example.com',
+    tax_id: 'ABC101010111',
+    tax_system: '601',
+    address: {
+      zip: '85900'
+    }
+  },
+  items: [{
+    product: {
+      description: 'Bonificación a venta futura',
+      price: 400,
+      taxes: [
+        {
+          type: 'IVA',
+          rate: 0.16
+        }
+      ]
+    }
+  }],
+  payment_form: "23" // "Novación"
+});
+```
+
+</TabItem>
+<TabItem value="cs" label="C#">
+
+```csharp
+var facturapi = new FacturapiClient("sk_test_API_KEY");
+
+var invoice = await facturapi.Invoice.CreateAsync(new Dictionary<string, object>
+{
+  ["type"] = "E",
+  ["customer"] = new Dictionary<string, object>
+  {
+    ["legal_name"] = "Dunder Mifflin",
+    ["email"] = "email@example.com",
+    ["tax_id"] = "ABC101010111",
+    ["tax_system"] = "601",
+    ["address"] = new Dictionary<string, object>
+    {
+      ["zip"] = "85900"
+    }
+  },
+  ["items"] = new Dictionary<string, object>[]
+  {
+    new Dictionary<string, object>
+    {
+      ["product"] = new Dictionary<string, object>
+      {
+        ["description"] = "Bonificación a venta futura",
+        ["price"] = 400,
+        ["taxes"] = new Dictionary<string, object>[]
+        {
+          new Dictionary<string, object>
+          {
+            ["type"] = "IVA",
+            ["rate"] = 0.16
+          }
+        }
+      }
+    }
+  },
+  ["payment_form"] = "23" // "Novación"
+});
+```
+
+</TabItem>
+<TabItem value="php" label="PHP">
+
+```php
+$facturapi = new Facturapi("sk_test_API_KEY");
+
+$invoice = $facturapi->Invoices->create([
+  "type" => "E",
+  "customer" => [
+    "legal_name" => "Dunder Mifflin",
+    "email" => "email@example.com",
+    "tax_id" => "ABC101010111",
+    "tax_system" => "601",
+    "address" => [
+      "zip" => "85900"
+    ]
+  ],
+  "items" => [
+    [
+      "product" => [
+        "description" => "Bonificación a venta futura",
+        "price" => 400,
+        "taxes" => [
+          [
+            "type" => "IVA",
+            "rate" => 0.16
+          ]
+        ]
+      ]
+    ]
+  ],
+  "payment_form" => "23" // "Novación"
+]);
+```
+
+</TabItem>
+<TabItem value="curl" label="cURL">
+
+```bash
+curl https://www.facturapi.io/v2/invoices \
+  -H "Authorization: Bearer sk_test_API_KEY" \
+  -H "Content-Type: application/json" \
+  -d '{
+    "type": "E",
+    "customer": {
+      "legal_name": "Dunder Mifflin",
+      "email": "email@example.com",
+      "tax_id": "ABC101010111",
+      "tax_system": "601",
+      "address": {
+        "zip": "85900"
+      }
+    },
+    "items": [
+      {
+        "product": {
+          "description": "Descuento",
+          "price": 400,
+          "taxes": [
+            {
+              "type": "IVA",
+              "rate": 0.16
+            }
+          ]
+        }
+      }
+    ],
+    "payment_form": "23" // "Novación"
+  }'
+```
+
+</TabItem>
+</Tabs>
+
+<!-- Fuente: https://github.com/FacturAPI/facturapi-docs/blob/fe12f55dc30a05f5cf5be83dfc19f3b8b50ad9ff/website/docs/guides/invoices/egreso.mdx
+     Proyecto: FacturAPI/facturapi-docs (commit fe12f55dc3).
+     Licencia: Apache 2.0, https://github.com/FacturAPI/facturapi-docs/blob/main/LICENSE
+     Cambios: ninguno, salvo este comentario. -->

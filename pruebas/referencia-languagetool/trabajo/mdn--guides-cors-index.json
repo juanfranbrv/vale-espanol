@@ -1,0 +1,1285 @@
+{
+ "fichero": "mdn--guides-cors-index.md",
+ "palabras_prosa": 3523,
+ "version": "6.9-SNAPSHOT",
+ "avisos": [
+  {
+   "linea": 9,
+   "columna": 135,
+   "regla": "WHITESPACE_RULE",
+   "categoria": "TYPOGRAPHY",
+   "tipo": "whitespace",
+   "mensaje": "Posible error tipográfico: múltiples espacios en blanco",
+   "texto": " {{Glossary(\"HTTP\")}} "
+  },
+  {
+   "linea": 9,
+   "columna": 233,
+   "regla": "WHITESPACE_RULE",
+   "categoria": "TYPOGRAPHY",
+   "tipo": "whitespace",
+   "mensaje": "Posible error tipográfico: múltiples espacios en blanco",
+   "texto": " {{Glossary(\"origin\", \"origen\")}} "
+  },
+  {
+   "linea": 9,
+   "columna": 350,
+   "regla": "MORFOLOGIK_RULE_ES",
+   "categoria": "TYPOS",
+   "tipo": "misspelling",
+   "mensaje": "Se ha encontrado un posible error ortográfico.",
+   "texto": "CORS"
+  },
+  {
+   "linea": 11,
+   "columna": 123,
+   "regla": "WHITESPACE_RULE",
+   "categoria": "TYPOGRAPHY",
+   "tipo": "whitespace",
+   "mensaje": "Posible error tipográfico: múltiples espacios en blanco",
+   "texto": " {{domxref(\"XMLHttpRequest\")}} "
+  },
+  {
+   "linea": 11,
+   "columna": 216,
+   "regla": "COMMA_PARENTHESIS_WHITESPACE",
+   "categoria": "TYPOGRAPHY",
+   "tipo": "whitespace",
+   "mensaje": "No se deja un espacio antes del punto.",
+   "texto": " ."
+  },
+  {
+   "linea": 13,
+   "columna": 157,
+   "regla": "MORFOLOGIK_RULE_ES",
+   "categoria": "TYPOS",
+   "tipo": "misspelling",
+   "mensaje": "Se ha encontrado un posible error ortográfico.",
+   "texto": "Fetch"
+  },
+  {
+   "linea": 13,
+   "columna": 485,
+   "regla": "MORFOLOGIK_RULE_ES",
+   "categoria": "TYPOS",
+   "tipo": "misspelling",
+   "mensaje": "Se ha encontrado un posible error ortográfico.",
+   "texto": "CORS"
+  },
+  {
+   "linea": 15,
+   "columna": 45,
+   "regla": "MORFOLOGIK_RULE_ES",
+   "categoria": "TYPOS",
+   "tipo": "misspelling",
+   "mensaje": "Se ha encontrado un posible error ortográfico.",
+   "texto": "CORS"
+  },
+  {
+   "linea": 17,
+   "columna": 14,
+   "regla": "MORFOLOGIK_RULE_ES",
+   "categoria": "TYPOS",
+   "tipo": "misspelling",
+   "mensaje": "Se ha encontrado un posible error ortográfico.",
+   "texto": "CORS"
+  },
+  {
+   "linea": 17,
+   "columna": 155,
+   "regla": "MORFOLOGIK_RULE_ES",
+   "categoria": "TYPOS",
+   "tipo": "misspelling",
+   "mensaje": "Se ha encontrado un posible error ortográfico.",
+   "texto": "CORS"
+  },
+  {
+   "linea": 17,
+   "columna": 192,
+   "regla": "MORFOLOGIK_RULE_ES",
+   "categoria": "TYPOS",
+   "tipo": "misspelling",
+   "mensaje": "Se ha encontrado un posible error ortográfico.",
+   "texto": "Fetch"
+  },
+  {
+   "linea": 19,
+   "columna": 30,
+   "regla": "MORFOLOGIK_RULE_ES",
+   "categoria": "TYPOS",
+   "tipo": "misspelling",
+   "mensaje": "Se ha encontrado un posible error ortográfico.",
+   "texto": "CORS"
+  },
+  {
+   "linea": 23,
+   "columna": 26,
+   "regla": "WHITESPACE_RULE",
+   "categoria": "TYPOGRAPHY",
+   "tipo": "whitespace",
+   "mensaje": "Posible error tipográfico: múltiples espacios en blanco",
+   "texto": " {{domxref(\"XMLHttpRequest\")}} "
+  },
+  {
+   "linea": 23,
+   "columna": 60,
+   "regla": "MORFOLOGIK_RULE_ES",
+   "categoria": "TYPOS",
+   "tipo": "misspelling",
+   "mensaje": "Se ha encontrado un posible error ortográfico.",
+   "texto": "Fetch"
+  },
+  {
+   "linea": 24,
+   "columna": 7,
+   "regla": "MORFOLOGIK_RULE_ES",
+   "categoria": "TYPOS",
+   "tipo": "misspelling",
+   "mensaje": "Se ha encontrado un posible error ortográfico.",
+   "texto": "Fonts"
+  },
+  {
+   "linea": 24,
+   "columna": 134,
+   "regla": "MORFOLOGIK_RULE_ES",
+   "categoria": "TYPOS",
+   "tipo": "misspelling",
+   "mensaje": "Se ha encontrado un posible error ortográfico.",
+   "texto": "TrueType"
+  },
+  {
+   "linea": 26,
+   "columna": 48,
+   "regla": "MORFOLOGIK_RULE_ES",
+   "categoria": "TYPOS",
+   "tipo": "misspelling",
+   "mensaje": "Se ha encontrado un posible error ortográfico.",
+   "texto": "canvas"
+  },
+  {
+   "linea": 26,
+   "columna": 66,
+   "regla": "COMMA_PARENTHESIS_WHITESPACE",
+   "categoria": "TYPOGRAPHY",
+   "tipo": "whitespace",
+   "mensaje": "No se deja un espacio antes del punto.",
+   "texto": " {{domxref(\"CanvasRenderingContext2D.drawImage()\", \"drawImage()\")}}."
+  },
+  {
+   "linea": 33,
+   "columna": 402,
+   "regla": "WHITESPACE_RULE",
+   "categoria": "TYPOGRAPHY",
+   "tipo": "whitespace",
+   "mensaje": "Posible error tipográfico: múltiples espacios en blanco",
+   "texto": " {{HTTPMethod(\"GET\")}} "
+  },
+  {
+   "linea": 33,
+   "columna": 426,
+   "regla": "WHITESPACE_RULE",
+   "categoria": "TYPOGRAPHY",
+   "tipo": "whitespace",
+   "mensaje": "Posible error tipográfico: múltiples espacios en blanco",
+   "texto": " {{HTTPMethod(\"POST\")}} "
+  },
+  {
+   "linea": 33,
+   "columna": 678,
+   "regla": "COMMA_PARENTHESIS_WHITESPACE",
+   "categoria": "TYPOGRAPHY",
+   "tipo": "whitespace",
+   "mensaje": "Se deja un espacio después de coma y nunca antes del signo ortográfico.",
+   "texto": " {{HTTPMethod(\"OPTIONS\")}},"
+  },
+  {
+   "linea": 35,
+   "columna": 15,
+   "regla": "MORFOLOGIK_RULE_ES",
+   "categoria": "TYPOS",
+   "tipo": "misspelling",
+   "mensaje": "Se ha encontrado un posible error ortográfico.",
+   "texto": "CORS"
+  },
+  {
+   "linea": 41,
+   "columna": 133,
+   "regla": "COMMA_PARENTHESIS_WHITESPACE",
+   "categoria": "TYPOGRAPHY",
+   "tipo": "whitespace",
+   "mensaje": "Se deja un espacio después de coma y nunca antes del signo ortográfico.",
+   "texto": " {{domxref(\"XMLHttpRequest\")}},"
+  },
+  {
+   "linea": 45,
+   "columna": 34,
+   "regla": "COMMA_PARENTHESIS_WHITESPACE",
+   "categoria": "TYPOGRAPHY",
+   "tipo": "whitespace",
+   "mensaje": "No se deja un espacio antes del punto.",
+   "texto": " {{Glossary(\"preflight_request\",\"petición verificada previamente de CORS\")}}."
+  },
+  {
+   "linea": 45,
+   "columna": 182,
+   "regla": "MORFOLOGIK_RULE_ES",
+   "categoria": "TYPOS",
+   "tipo": "misspelling",
+   "mensaje": "Se ha encontrado un posible error ortográfico.",
+   "texto": "CORS"
+  },
+  {
+   "linea": 45,
+   "columna": 274,
+   "regla": "MORFOLOGIK_RULE_ES",
+   "categoria": "TYPOS",
+   "tipo": "misspelling",
+   "mensaje": "Se ha encontrado un posible error ortográfico.",
+   "texto": "Fetch"
+  },
+  {
+   "linea": 45,
+   "columna": 331,
+   "regla": "MORFOLOGIK_RULE_ES",
+   "categoria": "TYPOS",
+   "tipo": "misspelling",
+   "mensaje": "Se ha encontrado un posible error ortográfico.",
+   "texto": "CORS"
+  },
+  {
+   "linea": 47,
+   "columna": 37,
+   "regla": "WHITESPACE_RULE",
+   "categoria": "TYPOGRAPHY",
+   "tipo": "whitespace",
+   "mensaje": "Posible error tipográfico: múltiples espacios en blanco",
+   "texto": " {{HTMLElement(\"form\")}} "
+  },
+  {
+   "linea": 47,
+   "columna": 89,
+   "regla": "WHITESPACE_RULE",
+   "categoria": "TYPOGRAPHY",
+   "tipo": "whitespace",
+   "mensaje": "Posible error tipográfico: múltiples espacios en blanco",
+   "texto": " {{domxref(\"XMLHttpRequest\")}} "
+  },
+  {
+   "linea": 47,
+   "columna": 121,
+   "regla": "WHITESPACE_RULE",
+   "categoria": "TYPOGRAPHY",
+   "tipo": "whitespace",
+   "mensaje": "Posible error tipográfico: múltiples espacios en blanco",
+   "texto": " {{domxref(\"fetch\")}} "
+  },
+  {
+   "linea": 47,
+   "columna": 289,
+   "regla": "WHITESPACE_RULE",
+   "categoria": "TYPOGRAPHY",
+   "tipo": "whitespace",
+   "mensaje": "Posible error tipográfico: múltiples espacios en blanco",
+   "texto": " {{Glossary(\"CSRF\", \"cross-site request forgery\")}} "
+  },
+  {
+   "linea": 47,
+   "columna": 637,
+   "regla": "WHITESPACE_RULE",
+   "categoria": "TYPOGRAPHY",
+   "tipo": "whitespace",
+   "mensaje": "Posible error tipográfico: múltiples espacios en blanco",
+   "texto": " {{HTTPHeader(\"Access-Control-Allow-Origin\")}} "
+  },
+  {
+   "linea": 56,
+   "columna": 93,
+   "regla": "COMMA_PARENTHESIS_WHITESPACE",
+   "categoria": "TYPOGRAPHY",
+   "tipo": "whitespace",
+   "mensaje": "Se deja un espacio después de coma y nunca antes del signo ortográfico.",
+   "texto": " {{HTTPHeader(\"Connection\")}},"
+  },
+  {
+   "linea": 56,
+   "columna": 209,
+   "regla": "MORFOLOGIK_RULE_ES",
+   "categoria": "TYPOS",
+   "tipo": "misspelling",
+   "mensaje": "Se ha encontrado un posible error ortográfico.",
+   "texto": "Fetch"
+  },
+  {
+   "linea": 56,
+   "columna": 396,
+   "regla": "MORFOLOGIK_RULE_ES",
+   "categoria": "TYPOS",
+   "tipo": "misspelling",
+   "mensaje": "Se ha encontrado un posible error ortográfico.",
+   "texto": "Fetch"
+  },
+  {
+   "linea": 56,
+   "columna": 436,
+   "regla": "MORFOLOGIK_RULE_ES",
+   "categoria": "TYPOS",
+   "tipo": "misspelling",
+   "mensaje": "Se ha encontrado un posible error ortográfico.",
+   "texto": "CORS"
+  },
+  {
+   "linea": 56,
+   "columna": 441,
+   "regla": "MORFOLOGIK_RULE_ES",
+   "categoria": "TYPOS",
+   "tipo": "misspelling",
+   "mensaje": "Se ha encontrado un posible error ortográfico.",
+   "texto": "safelisted"
+  },
+  {
+   "linea": 63,
+   "columna": 4,
+   "regla": "ESPACIO_DESPUES_DE_PUNTO",
+   "categoria": "TYPOGRAPHY",
+   "tipo": "typographical",
+   "mensaje": "Falta un espacio tras el punto.",
+   "texto": "!NOTE"
+  },
+  {
+   "linea": 63,
+   "columna": 9,
+   "regla": "ES_UNPAIRED_BRACKETS",
+   "categoria": "PUNCTUATION",
+   "tipo": "typographical",
+   "mensaje": "Símbolo desparejado: Parece que falta un ‘[’.",
+   "texto": "]"
+  },
+  {
+   "linea": 66,
+   "columna": 62,
+   "regla": "WHITESPACE_RULE",
+   "categoria": "TYPOGRAPHY",
+   "tipo": "whitespace",
+   "mensaje": "Posible error tipográfico: múltiples espacios en blanco",
+   "texto": " {{Glossary(\"MIME type\",\"media type\")}} "
+  },
+  {
+   "linea": 66,
+   "columna": 129,
+   "regla": "WHITESPACE_RULE",
+   "categoria": "TYPOGRAPHY",
+   "tipo": "whitespace",
+   "mensaje": "Posible error tipográfico: múltiples espacios en blanco",
+   "texto": " {{HTTPHeader(\"Content-Type\")}} "
+  },
+  {
+   "linea": 67,
+   "columna": 5,
+   "regla": "SPANISH_WORD_REPEAT_RULE",
+   "categoria": "MISC",
+   "tipo": "duplication",
+   "mensaje": "Posible error: repetición de una palabra",
+   "texto": "`application/x-www-form-urlencoded`\n  - `multipart/form-data`"
+  },
+  {
+   "linea": 71,
+   "columna": 49,
+   "regla": "COMMA_PARENTHESIS_WHITESPACE",
+   "categoria": "TYPOGRAPHY",
+   "tipo": "whitespace",
+   "mensaje": "Se deja un espacio después de coma y nunca antes del signo ortográfico.",
+   "texto": " {{domxref(\"XMLHttpRequest\")}},"
+  },
+  {
+   "linea": 71,
+   "columna": 157,
+   "regla": "WHITESPACE_RULE",
+   "categoria": "TYPOGRAPHY",
+   "tipo": "whitespace",
+   "mensaje": "Posible error tipográfico: múltiples espacios en blanco",
+   "texto": " {{domxref(\"XMLHttpRequest.upload\")}} "
+  },
+  {
+   "linea": 71,
+   "columna": 258,
+   "regla": "COMMA_PARENTHESIS_WHITESPACE",
+   "categoria": "TYPOGRAPHY",
+   "tipo": "whitespace",
+   "mensaje": "Se deja un espacio después de coma y nunca antes del signo ortográfico.",
+   "texto": " {{domxref(\"XMLHttpRequest\")}},"
+  },
+  {
+   "linea": 72,
+   "columna": 30,
+   "regla": "WHITESPACE_RULE",
+   "categoria": "TYPOGRAPHY",
+   "tipo": "whitespace",
+   "mensaje": "Posible error tipográfico: múltiples espacios en blanco",
+   "texto": " {{domxref(\"ReadableStream\")}} "
+  },
+  {
+   "linea": 73,
+   "columna": 1,
+   "regla": "ESPACIO_DESPUES_DE_PUNTO",
+   "categoria": "TYPOGRAPHY",
+   "tipo": "typographical",
+   "mensaje": "Falta un espacio tras el punto, no antes.",
+   "texto": "\n> [!NOTE"
+  },
+  {
+   "linea": 74,
+   "columna": 9,
+   "regla": "ES_UNPAIRED_BRACKETS",
+   "categoria": "PUNCTUATION",
+   "tipo": "typographical",
+   "mensaje": "Símbolo desparejado: Parece que falta un ‘[’.",
+   "texto": "]"
+  },
+  {
+   "linea": 75,
+   "columna": 11,
+   "regla": "MORFOLOGIK_RULE_ES",
+   "categoria": "TYPOS",
+   "tipo": "misspelling",
+   "mensaje": "Se ha encontrado un posible error ortográfico.",
+   "texto": "Nightly"
+  },
+  {
+   "linea": 75,
+   "columna": 86,
+   "regla": "LO_LOS",
+   "categoria": "AGREEMENT_NOUNS",
+   "tipo": "inconsistency",
+   "mensaje": "Posible error de concordancia.",
+   "texto": "lo"
+  },
+  {
+   "linea": 75,
+   "columna": 124,
+   "regla": "COMMA_PARENTHESIS_WHITESPACE",
+   "categoria": "TYPOGRAPHY",
+   "tipo": "whitespace",
+   "mensaje": "Se deja un espacio después de coma y nunca antes del signo ortográfico.",
+   "texto": " {{HTTPHeader(\"Accept\")}},"
+  },
+  {
+   "linea": 75,
+   "columna": 150,
+   "regla": "WHITESPACE_RULE",
+   "categoria": "TYPOGRAPHY",
+   "tipo": "whitespace",
+   "mensaje": "Posible error tipográfico: múltiples espacios en blanco",
+   "texto": " {{HTTPHeader(\"Accept-Language\")}} "
+  },
+  {
+   "linea": 75,
+   "columna": 186,
+   "regla": "COMMA_PARENTHESIS_WHITESPACE",
+   "categoria": "TYPOGRAPHY",
+   "tipo": "whitespace",
+   "mensaje": "No se deja un espacio antes del punto.",
+   "texto": " {{HTTPHeader(\"Content-Language\")}}."
+  },
+  {
+   "linea": 77,
+   "columna": 64,
+   "regla": "MORFOLOGIK_RULE_ES",
+   "categoria": "TYPOS",
+   "tipo": "misspelling",
+   "mensaje": "Se ha encontrado un posible error ortográfico.",
+   "texto": "CORS"
+  },
+  {
+   "linea": 77,
+   "columna": 69,
+   "regla": "MORFOLOGIK_RULE_ES",
+   "categoria": "TYPOS",
+   "tipo": "misspelling",
+   "mensaje": "Se ha encontrado un posible error ortográfico.",
+   "texto": "safelisted"
+  },
+  {
+   "linea": 78,
+   "columna": 43,
+   "regla": "MORFOLOGIK_RULE_ES",
+   "categoria": "TYPOS",
+   "tipo": "misspelling",
+   "mensaje": "Se ha encontrado un posible error ortográfico.",
+   "texto": "CORS"
+  },
+  {
+   "linea": 79,
+   "columna": 55,
+   "regla": "MORFOLOGIK_RULE_ES",
+   "categoria": "TYPOS",
+   "tipo": "misspelling",
+   "mensaje": "Se ha encontrado un posible error ortográfico.",
+   "texto": "Accept"
+  },
+  {
+   "linea": 79,
+   "columna": 89,
+   "regla": "MORFOLOGIK_RULE_ES",
+   "categoria": "TYPOS",
+   "tipo": "misspelling",
+   "mensaje": "Se ha encontrado un posible error ortográfico.",
+   "texto": "CORS"
+  },
+  {
+   "linea": 94,
+   "columna": 101,
+   "regla": "MORFOLOGIK_RULE_ES",
+   "categoria": "TYPOS",
+   "tipo": "misspelling",
+   "mensaje": "Se ha encontrado un posible error ortográfico.",
+   "texto": "CORS"
+  },
+  {
+   "linea": 96,
+   "columna": 25,
+   "regla": "MORFOLOGIK_RULE_ES",
+   "categoria": "TYPOS",
+   "tipo": "misspelling",
+   "mensaje": "Se ha encontrado un posible error ortográfico.",
+   "texto": "CORS"
+  },
+  {
+   "linea": 111,
+   "columna": 42,
+   "regla": "WHITESPACE_RULE",
+   "categoria": "TYPOGRAPHY",
+   "tipo": "whitespace",
+   "mensaje": "Posible error tipográfico: múltiples espacios en blanco",
+   "texto": " {{HTTPHeader(\"Origin\")}} "
+  },
+  {
+   "linea": 128,
+   "columna": 48,
+   "regla": "WHITESPACE_RULE",
+   "categoria": "TYPOGRAPHY",
+   "tipo": "whitespace",
+   "mensaje": "Posible error tipográfico: múltiples espacios en blanco",
+   "texto": " {{HTTPHeader(\"Access-Control-Allow-Origin\")}} "
+  },
+  {
+   "linea": 134,
+   "columna": 29,
+   "regla": "WHITESPACE_RULE",
+   "categoria": "TYPOGRAPHY",
+   "tipo": "whitespace",
+   "mensaje": "Posible error tipográfico: múltiples espacios en blanco",
+   "texto": " {{HTTPHeader(\"Origin\")}} "
+  },
+  {
+   "linea": 134,
+   "columna": 56,
+   "regla": "WHITESPACE_RULE",
+   "categoria": "TYPOGRAPHY",
+   "tipo": "whitespace",
+   "mensaje": "Posible error tipográfico: múltiples espacios en blanco",
+   "texto": " {{HTTPHeader(\"Access-Control-Allow-Origin\")}} "
+  },
+  {
+   "linea": 140,
+   "columna": 4,
+   "regla": "ESPACIO_DESPUES_DE_PUNTO",
+   "categoria": "TYPOGRAPHY",
+   "tipo": "typographical",
+   "mensaje": "Falta un espacio tras el punto.",
+   "texto": "!NOTE"
+  },
+  {
+   "linea": 140,
+   "columna": 9,
+   "regla": "ES_UNPAIRED_BRACKETS",
+   "categoria": "PUNCTUATION",
+   "tipo": "typographical",
+   "mensaje": "Símbolo desparejado: Parece que falta un ‘[’.",
+   "texto": "]"
+  },
+  {
+   "linea": 145,
+   "columna": 178,
+   "regla": "WHITESPACE_RULE",
+   "categoria": "TYPOGRAPHY",
+   "tipo": "whitespace",
+   "mensaje": "Posible error tipográfico: múltiples espacios en blanco",
+   "texto": " {{HTTPMethod(\"OPTIONS\")}} "
+  },
+  {
+   "linea": 162,
+   "columna": 4,
+   "regla": "ESPACIO_DESPUES_DE_PUNTO",
+   "categoria": "TYPOGRAPHY",
+   "tipo": "typographical",
+   "mensaje": "Falta un espacio tras el punto.",
+   "texto": "!NOTE"
+  },
+  {
+   "linea": 162,
+   "columna": 9,
+   "regla": "ES_UNPAIRED_BRACKETS",
+   "categoria": "PUNCTUATION",
+   "tipo": "typographical",
+   "mensaje": "Símbolo desparejado: Parece que falta un ‘[’.",
+   "texto": "]"
+  },
+  {
+   "linea": 191,
+   "columna": 357,
+   "regla": "MORFOLOGIK_RULE_ES",
+   "categoria": "TYPOS",
+   "tipo": "misspelling",
+   "mensaje": "Se ha encontrado un posible error ortográfico.",
+   "texto": "OPTIONS"
+  },
+  {
+   "linea": 191,
+   "columna": 592,
+   "regla": "MORFOLOGIK_RULE_ES",
+   "categoria": "TYPOS",
+   "tipo": "misspelling",
+   "mensaje": "Se ha encontrado un posible error ortográfico.",
+   "texto": "OPTIONS"
+  },
+  {
+   "linea": 198,
+   "columna": 12,
+   "regla": "WHITESPACE_RULE",
+   "categoria": "TYPOGRAPHY",
+   "tipo": "whitespace",
+   "mensaje": "Posible error tipográfico: múltiples espacios en blanco",
+   "texto": " {{HTTPHeader(\"Access-Control-Request-Method\")}} "
+  },
+  {
+   "linea": 198,
+   "columna": 214,
+   "regla": "WHITESPACE_RULE",
+   "categoria": "TYPOGRAPHY",
+   "tipo": "whitespace",
+   "mensaje": "Posible error tipográfico: múltiples espacios en blanco",
+   "texto": " {{HTTPHeader(\"Access-Control-Request-Headers\")}} "
+  },
+  {
+   "linea": 198,
+   "columna": 379,
+   "regla": "MORFOLOGIK_RULE_ES",
+   "categoria": "TYPOS",
+   "tipo": "misspelling",
+   "mensaje": "Se ha encontrado un posible error ortográfico.",
+   "texto": "and"
+  },
+  {
+   "linea": 209,
+   "columna": 338,
+   "regla": "COMMA_PARENTHESIS_WHITESPACE",
+   "categoria": "TYPOGRAPHY",
+   "tipo": "whitespace",
+   "mensaje": "No se deja un espacio antes de un paréntesis derecho.",
+   "texto": " {{HTTPHeader(\"Allow\")}})"
+  },
+  {
+   "linea": 213,
+   "columna": 12,
+   "regla": "WHITESPACE_RULE",
+   "categoria": "TYPOGRAPHY",
+   "tipo": "whitespace",
+   "mensaje": "Posible error tipográfico: múltiples espacios en blanco",
+   "texto": " {{HTTPHeader(\"Access-Control-Max-Age\")}} "
+  },
+  {
+   "linea": 256,
+   "columna": 14,
+   "regla": "MORFOLOGIK_RULE_ES",
+   "categoria": "TYPOS",
+   "tipo": "misspelling",
+   "mensaje": "Se ha encontrado un posible error ortográfico.",
+   "texto": "CORS"
+  },
+  {
+   "linea": 265,
+   "columna": 61,
+   "regla": "WHITESPACE_RULE",
+   "categoria": "TYPOGRAPHY",
+   "tipo": "whitespace",
+   "mensaje": "Posible error tipográfico: múltiples espacios en blanco",
+   "texto": " {{domxref(\"Response.url\")}} "
+  },
+  {
+   "linea": 265,
+   "columna": 102,
+   "regla": "MORFOLOGIK_RULE_ES",
+   "categoria": "TYPOS",
+   "tipo": "misspelling",
+   "mensaje": "Se ha encontrado un posible error ortográfico.",
+   "texto": "Fetch"
+  },
+  {
+   "linea": 265,
+   "columna": 109,
+   "regla": "COMMA_PARENTHESIS_WHITESPACE",
+   "categoria": "TYPOGRAPHY",
+   "tipo": "whitespace",
+   "mensaje": "No se deja un espacio antes de un paréntesis derecho.",
+   "texto": " {{domxref(\"XMLHttpRequest.responseURL\")}})"
+  },
+  {
+   "linea": 272,
+   "columna": 4,
+   "regla": "ESPACIO_DESPUES_DE_PUNTO",
+   "categoria": "TYPOGRAPHY",
+   "tipo": "typographical",
+   "mensaje": "Falta un espacio tras el punto.",
+   "texto": "!NOTE"
+  },
+  {
+   "linea": 272,
+   "columna": 9,
+   "regla": "ES_UNPAIRED_BRACKETS",
+   "categoria": "PUNCTUATION",
+   "tipo": "typographical",
+   "mensaje": "Símbolo desparejado: Parece que falta un ‘[’.",
+   "texto": "]"
+  },
+  {
+   "linea": 275,
+   "columna": 42,
+   "regla": "WHITESPACE_RULE",
+   "categoria": "TYPOGRAPHY",
+   "tipo": "whitespace",
+   "mensaje": "Posible error tipográfico: múltiples espacios en blanco",
+   "texto": " {{domxref(\"XMLHttpRequest\")}} "
+  },
+  {
+   "linea": 275,
+   "columna": 76,
+   "regla": "MORFOLOGIK_RULE_ES",
+   "categoria": "TYPOS",
+   "tipo": "misspelling",
+   "mensaje": "Se ha encontrado un posible error ortográfico.",
+   "texto": "Fetch"
+  },
+  {
+   "linea": 275,
+   "columna": 113,
+   "regla": "MORFOLOGIK_RULE_ES",
+   "categoria": "TYPOS",
+   "tipo": "misspelling",
+   "mensaje": "Se ha encontrado un posible error ortográfico.",
+   "texto": "CORS"
+  },
+  {
+   "linea": 275,
+   "columna": 347,
+   "regla": "MORFOLOGIK_RULE_ES",
+   "categoria": "TYPOS",
+   "tipo": "misspelling",
+   "mensaje": "Se ha encontrado un posible error ortográfico.",
+   "texto": "Fetch"
+  },
+  {
+   "linea": 275,
+   "columna": 538,
+   "regla": "WHITESPACE_RULE",
+   "categoria": "TYPOGRAPHY",
+   "tipo": "whitespace",
+   "mensaje": "Posible error tipográfico: múltiples espacios en blanco",
+   "texto": " {{domxref(\"Request\")}} "
+  },
+  {
+   "linea": 277,
+   "columna": 106,
+   "regla": "MORFOLOGIK_RULE_ES",
+   "categoria": "TYPOS",
+   "tipo": "misspelling",
+   "mensaje": "Se ha encontrado un posible error ortográfico.",
+   "texto": "GET"
+  },
+  {
+   "linea": 277,
+   "columna": 185,
+   "regla": "MORFOLOGIK_RULE_ES",
+   "categoria": "TYPOS",
+   "tipo": "misspelling",
+   "mensaje": "Se ha encontrado un posible error ortográfico.",
+   "texto": "foo"
+  },
+  {
+   "linea": 277,
+   "columna": 189,
+   "regla": "MORFOLOGIK_RULE_ES",
+   "categoria": "TYPOS",
+   "tipo": "misspelling",
+   "mensaje": "Se ha encontrado un posible error ortográfico.",
+   "texto": "example"
+  },
+  {
+   "linea": 293,
+   "columna": 33,
+   "regla": "WHITESPACE_RULE",
+   "categoria": "TYPOGRAPHY",
+   "tipo": "whitespace",
+   "mensaje": "Posible error tipográfico: múltiples espacios en blanco",
+   "texto": " {{domxref(\"XMLHttpRequest\")}} "
+  },
+  {
+   "linea": 293,
+   "columna": 253,
+   "regla": "MORFOLOGIK_RULE_ES",
+   "categoria": "TYPOS",
+   "tipo": "misspelling",
+   "mensaje": "Se ha encontrado un posible error ortográfico.",
+   "texto": "uns"
+  },
+  {
+   "linea": 293,
+   "columna": 273,
+   "regla": "MORFOLOGIK_RULE_ES",
+   "categoria": "TYPOS",
+   "tipo": "misspelling",
+   "mensaje": "Se ha encontrado un posible error ortográfico.",
+   "texto": "GET"
+  },
+  {
+   "linea": 329,
+   "columna": 93,
+   "regla": "MORFOLOGIK_RULE_ES",
+   "categoria": "TYPOS",
+   "tipo": "misspelling",
+   "mensaje": "Se ha encontrado un posible error ortográfico.",
+   "texto": "other"
+  },
+  {
+   "linea": 333,
+   "columna": 1,
+   "regla": "AGREEMENT_DET_NOUN",
+   "categoria": "AGREEMENT_NOUNS",
+   "tipo": "inconsistency",
+   "mensaje": "Error de concordancia.",
+   "texto": "La solicitudes"
+  },
+  {
+   "linea": 333,
+   "columna": 16,
+   "regla": "MORFOLOGIK_RULE_ES",
+   "categoria": "TYPOS",
+   "tipo": "misspelling",
+   "mensaje": "Se ha encontrado un posible error ortográfico.",
+   "texto": "CORS"
+  },
+  {
+   "linea": 334,
+   "columna": 1,
+   "regla": "ESPACIO_DESPUES_DE_PUNTO",
+   "categoria": "TYPOGRAPHY",
+   "tipo": "typographical",
+   "mensaje": "Falta un espacio tras el punto, no antes.",
+   "texto": "\n> [!NOTE"
+  },
+  {
+   "linea": 335,
+   "columna": 9,
+   "regla": "ES_UNPAIRED_BRACKETS",
+   "categoria": "PUNCTUATION",
+   "tipo": "typographical",
+   "mensaje": "Símbolo desparejado: Parece que falta un ‘[’.",
+   "texto": "]"
+  },
+  {
+   "linea": 336,
+   "columna": 180,
+   "regla": "MORFOLOGIK_RULE_ES",
+   "categoria": "TYPOS",
+   "tipo": "misspelling",
+   "mensaje": "Se ha encontrado un posible error ortográfico.",
+   "texto": "Fetch"
+  },
+  {
+   "linea": 338,
+   "columna": 336,
+   "regla": "MORFOLOGIK_RULE_ES",
+   "categoria": "TYPOS",
+   "tipo": "misspelling",
+   "mensaje": "Se ha encontrado un posible error ortográfico.",
+   "texto": "CORS"
+  },
+  {
+   "linea": 352,
+   "columna": 245,
+   "regla": "MORFOLOGIK_RULE_ES",
+   "categoria": "TYPOS",
+   "tipo": "misspelling",
+   "mensaje": "Se ha encontrado un posible error ortográfico.",
+   "texto": "CORS"
+  },
+  {
+   "linea": 356,
+   "columna": 48,
+   "regla": "DE_TILDE",
+   "categoria": "DIACRITICS",
+   "tipo": "misspelling",
+   "mensaje": "Si es del v. ‘dar’, se escribe con tilde.",
+   "texto": "de"
+  },
+  {
+   "linea": 360,
+   "columna": 64,
+   "regla": "MORFOLOGIK_RULE_ES",
+   "categoria": "TYPOS",
+   "tipo": "misspelling",
+   "mensaje": "Se ha encontrado un posible error ortográfico.",
+   "texto": "CORS"
+  },
+  {
+   "linea": 360,
+   "columna": 85,
+   "regla": "AGREEMENT_DET_NOUN",
+   "categoria": "AGREEMENT_NOUNS",
+   "tipo": "inconsistency",
+   "mensaje": "Error de concordancia.",
+   "texto": "la políticas"
+  },
+  {
+   "linea": 360,
+   "columna": 196,
+   "regla": "COMMA_PERO",
+   "categoria": "PUNCTUATION",
+   "tipo": "uncategorized",
+   "mensaje": "En la mayoría de los casos la conjunción ‘pero’ va precedida de una coma.",
+   "texto": " pero"
+  },
+  {
+   "linea": 372,
+   "columna": 44,
+   "regla": "WHITESPACE_RULE",
+   "categoria": "TYPOGRAPHY",
+   "tipo": "whitespace",
+   "mensaje": "Posible error tipográfico: múltiples espacios en blanco",
+   "texto": " {{HTTPHeader(\"Access-Control-Allow-Origin\")}} "
+  },
+  {
+   "linea": 387,
+   "columna": 242,
+   "regla": "WHITESPACE_RULE",
+   "categoria": "TYPOGRAPHY",
+   "tipo": "whitespace",
+   "mensaje": "Posible error tipográfico: múltiples espacios en blanco",
+   "texto": " {{HTTPHeader(\"Vary\")}} "
+  },
+  {
+   "linea": 387,
+   "columna": 384,
+   "regla": "COMMA_PARENTHESIS_WHITESPACE",
+   "categoria": "TYPOGRAPHY",
+   "tipo": "whitespace",
+   "mensaje": "No se deja un espacio antes del punto.",
+   "texto": " {{HTTPHeader(\"Origin\")}}."
+  },
+  {
+   "linea": 391,
+   "columna": 12,
+   "regla": "WHITESPACE_RULE",
+   "categoria": "TYPOGRAPHY",
+   "tipo": "whitespace",
+   "mensaje": "Posible error tipográfico: múltiples espacios en blanco",
+   "texto": " {{HTTPHeader(\"Access-Control-Expose-Headers\")}} "
+  },
+  {
+   "linea": 391,
+   "columna": 97,
+   "regla": "AGREEMENT_DET_NOUN",
+   "categoria": "AGREEMENT_NOUNS",
+   "tipo": "inconsistency",
+   "mensaje": "Error de concordancia.",
+   "texto": "las lista"
+  },
+  {
+   "linea": 391,
+   "columna": 142,
+   "regla": "COMMA_PARENTHESIS_WHITESPACE",
+   "categoria": "TYPOGRAPHY",
+   "tipo": "whitespace",
+   "mensaje": "No se deja un espacio antes de un paréntesis derecho.",
+   "texto": " {{domxref(\"XMLHttpRequest.getResponseHeader()\",\"getResponseHeader()\")}})"
+  },
+  {
+   "linea": 403,
+   "columna": 5,
+   "regla": "UPPERCASE_SENTENCE_START",
+   "categoria": "CASING",
+   "tipo": "typographical",
+   "mensaje": "Esta frase no empieza con mayúscula.",
+   "texto": "permitiría"
+  },
+  {
+   "linea": 407,
+   "columna": 12,
+   "regla": "WHITESPACE_RULE",
+   "categoria": "TYPOGRAPHY",
+   "tipo": "whitespace",
+   "mensaje": "Posible error tipográfico: múltiples espacios en blanco",
+   "texto": " {{HTTPHeader(\"Access-Control-Max-Age\")}} "
+  },
+  {
+   "linea": 417,
+   "columna": 12,
+   "regla": "WHITESPACE_RULE",
+   "categoria": "TYPOGRAPHY",
+   "tipo": "whitespace",
+   "mensaje": "Posible error tipográfico: múltiples espacios en blanco",
+   "texto": " {{HTTPHeader(\"Access-Control-Allow-Credentials\")}} "
+  },
+  {
+   "linea": 427,
+   "columna": 12,
+   "regla": "WHITESPACE_RULE",
+   "categoria": "TYPOGRAPHY",
+   "tipo": "whitespace",
+   "mensaje": "Posible error tipográfico: múltiples espacios en blanco",
+   "texto": " {{HTTPHeader(\"Access-Control-Allow-Methods\")}} "
+  },
+  {
+   "linea": 427,
+   "columna": 189,
+   "regla": "UPPERCASE_SENTENCE_START",
+   "categoria": "CASING",
+   "tipo": "typographical",
+   "mensaje": "Esta frase no empieza con mayúscula.",
+   "texto": "las"
+  },
+  {
+   "linea": 433,
+   "columna": 48,
+   "regla": "COMMA_PARENTHESIS_WHITESPACE",
+   "categoria": "TYPOGRAPHY",
+   "tipo": "whitespace",
+   "mensaje": "Se deja un espacio después de coma y nunca antes del signo ortográfico.",
+   "texto": " {{Glossary(\"preflight request\", \"verificación previa\")}},"
+  },
+  {
+   "linea": 437,
+   "columna": 12,
+   "regla": "WHITESPACE_RULE",
+   "categoria": "TYPOGRAPHY",
+   "tipo": "whitespace",
+   "mensaje": "Posible error tipográfico: múltiples espacios en blanco",
+   "texto": " {{HTTPHeader(\"Access-Control-Allow-Headers\")}} "
+  },
+  {
+   "linea": 437,
+   "columna": 102,
+   "regla": "WHITESPACE_RULE",
+   "categoria": "TYPOGRAPHY",
+   "tipo": "whitespace",
+   "mensaje": "Posible error tipográfico: múltiples espacios en blanco",
+   "texto": " {{Glossary(\"preflight request\", \"verificación previa\")}} "
+  },
+  {
+   "linea": 437,
+   "columna": 298,
+   "regla": "WHITESPACE_RULE",
+   "categoria": "TYPOGRAPHY",
+   "tipo": "whitespace",
+   "mensaje": "Posible error tipográfico: múltiples espacios en blanco",
+   "texto": " {{HTTPHeader(\"Access-Control-Request-Headers\")}} "
+  },
+  {
+   "linea": 445,
+   "columna": 318,
+   "regla": "WHITESPACE_RULE",
+   "categoria": "TYPOGRAPHY",
+   "tipo": "whitespace",
+   "mensaje": "Posible error tipográfico: múltiples espacios en blanco",
+   "texto": " {{domxref(\"XMLHttpRequest\")}} "
+  },
+  {
+   "linea": 447,
+   "columna": 5,
+   "regla": "MORFOLOGIK_RULE_ES",
+   "categoria": "TYPOS",
+   "tipo": "misspelling",
+   "mensaje": "Se ha encontrado un posible error ortográfico.",
+   "texto": "Origin"
+  },
+  {
+   "linea": 449,
+   "columna": 12,
+   "regla": "WHITESPACE_RULE",
+   "categoria": "TYPOGRAPHY",
+   "tipo": "whitespace",
+   "mensaje": "Posible error tipográfico: múltiples espacios en blanco",
+   "texto": " {{HTTPHeader(\"Origin\")}} "
+  },
+  {
+   "linea": 455,
+   "columna": 122,
+   "regla": "SOLO",
+   "categoria": "CAMBIOS_NORMA",
+   "tipo": "uncategorized",
+   "mensaje": "La tilde es innecesaria según la norma actual. Con el sentido de «solamente» (adv.), cuando hay riesgo de ambigüedad con el adj. «solo», puede escribirse «sólo» (DRAE).",
+   "texto": "sólo"
+  },
+  {
+   "linea": 456,
+   "columna": 1,
+   "regla": "ESPACIO_DESPUES_DE_PUNTO",
+   "categoria": "TYPOGRAPHY",
+   "tipo": "typographical",
+   "mensaje": "Falta un espacio tras el punto, no antes.",
+   "texto": "\n> [!NOTE"
+  },
+  {
+   "linea": 457,
+   "columna": 9,
+   "regla": "ES_UNPAIRED_BRACKETS",
+   "categoria": "PUNCTUATION",
+   "tipo": "typographical",
+   "mensaje": "Símbolo desparejado: Parece que falta un ‘[’.",
+   "texto": "]"
+  },
+  {
+   "linea": 460,
+   "columna": 77,
+   "regla": "WHITESPACE_RULE",
+   "categoria": "TYPOGRAPHY",
+   "tipo": "whitespace",
+   "mensaje": "Posible error tipográfico: múltiples espacios en blanco",
+   "texto": " {{HTTPHeader(\"Origin\")}} "
+  },
+  {
+   "linea": 464,
+   "columna": 25,
+   "regla": "WHITESPACE_RULE",
+   "categoria": "TYPOGRAPHY",
+   "tipo": "whitespace",
+   "mensaje": "Posible error tipográfico: múltiples espacios en blanco",
+   "texto": " {{HTTPHeader(\"Access-Control-Request-Method\")}} "
+  },
+  {
+   "linea": 474,
+   "columna": 12,
+   "regla": "WHITESPACE_RULE",
+   "categoria": "TYPOGRAPHY",
+   "tipo": "whitespace",
+   "mensaje": "Posible error tipográfico: múltiples espacios en blanco",
+   "texto": " {{HTTPHeader(\"Access-Control-Request-Headers\")}} "
+  },
+  {
+   "linea": 474,
+   "columna": 230,
+   "regla": "COMMA_PARENTHESIS_WHITESPACE",
+   "categoria": "TYPOGRAPHY",
+   "tipo": "whitespace",
+   "mensaje": "No se deja un espacio antes de un paréntesis derecho.",
+   "texto": " {{domxref(\"XMLHttpRequest.setRequestHeader()\",\"setRequestHeader()\")}})"
+  },
+  {
+   "linea": 474,
+   "columna": 408,
+   "regla": "COMMA_PARENTHESIS_WHITESPACE",
+   "categoria": "TYPOGRAPHY",
+   "tipo": "whitespace",
+   "mensaje": "No se deja un espacio antes del punto.",
+   "texto": " {{HTTPHeader(\"Access-Control-Allow-Headers\")}}."
+  },
+  {
+   "linea": 492,
+   "columna": 12,
+   "regla": "MORFOLOGIK_RULE_ES",
+   "categoria": "TYPOS",
+   "tipo": "misspelling",
+   "mensaje": "Se ha encontrado un posible error ortográfico.",
+   "texto": "CORS"
+  },
+  {
+   "linea": 493,
+   "columna": 14,
+   "regla": "MORFOLOGIK_RULE_ES",
+   "categoria": "TYPOS",
+   "tipo": "misspelling",
+   "mensaje": "Se ha encontrado un posible error ortográfico.",
+   "texto": "CORS"
+  },
+  {
+   "linea": 493,
+   "columna": 42,
+   "regla": "MORFOLOGIK_RULE_ES",
+   "categoria": "TYPOS",
+   "tipo": "misspelling",
+   "mensaje": "Se ha encontrado un posible error ortográfico.",
+   "texto": "CORS"
+  },
+  {
+   "linea": 495,
+   "columna": 8,
+   "regla": "MORFOLOGIK_RULE_ES",
+   "categoria": "TYPOS",
+   "tipo": "misspelling",
+   "mensaje": "Se ha encontrado un posible error ortográfico.",
+   "texto": "Fetch"
+  },
+  {
+   "linea": 496,
+   "columna": 10,
+   "regla": "MORFOLOGIK_RULE_ES",
+   "categoria": "TYPOS",
+   "tipo": "misspelling",
+   "mensaje": "Se ha encontrado un posible error ortográfico.",
+   "texto": "CORS"
+  },
+  {
+   "linea": 496,
+   "columna": 85,
+   "regla": "MORFOLOGIK_RULE_ES",
+   "categoria": "TYPOS",
+   "tipo": "misspelling",
+   "mensaje": "Se ha encontrado un posible error ortográfico.",
+   "texto": "CORS"
+  },
+  {
+   "linea": 497,
+   "columna": 42,
+   "regla": "MORFOLOGIK_RULE_ES",
+   "categoria": "TYPOS",
+   "tipo": "misspelling",
+   "mensaje": "Se ha encontrado un posible error ortográfico.",
+   "texto": "CORS"
+  },
+  {
+   "linea": 498,
+   "columna": 11,
+   "regla": "MORFOLOGIK_RULE_ES",
+   "categoria": "TYPOS",
+   "tipo": "misspelling",
+   "mensaje": "Se ha encontrado un posible error ortográfico.",
+   "texto": "CORS"
+  },
+  {
+   "linea": 500,
+   "columna": 43,
+   "regla": "MORFOLOGIK_RULE_ES",
+   "categoria": "TYPOS",
+   "tipo": "misspelling",
+   "mensaje": "Se ha encontrado un posible error ortográfico.",
+   "texto": "CORS"
+  },
+  {
+   "linea": 501,
+   "columna": 22,
+   "regla": "MORFOLOGIK_RULE_ES",
+   "categoria": "TYPOS",
+   "tipo": "misspelling",
+   "mensaje": "Se ha encontrado un posible error ortográfico.",
+   "texto": "proxy"
+  },
+  {
+   "linea": 501,
+   "columna": 28,
+   "regla": "MORFOLOGIK_RULE_ES",
+   "categoria": "TYPOS",
+   "tipo": "misspelling",
+   "mensaje": "Se ha encontrado un posible error ortográfico.",
+   "texto": "CORS"
+  }
+ ]
+}

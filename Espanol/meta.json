@@ -1,0 +1,4 @@
+{
+  "vale_version": ">=3.30.0",
+  "license_files": ["LICENSE"]
+}

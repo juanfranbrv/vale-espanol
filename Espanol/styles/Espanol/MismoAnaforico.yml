@@ -1,0 +1,23 @@
+# «el mismo» en lugar de un pronombre o de repetir el nombre: «el fichero y el
+# contenido del mismo» por «el fichero y su contenido».
+# Solo se marca delante de puntuación: «de la misma forma» es correcto.
+extends: existence
+message: "'%s' hace de pronombre: usa «su», «este» o repite el nombre."
+level: suggestion
+ignorecase: true
+nonword: true
+tokens:
+  - '\b(?:del|de la|de los|de las|al|a la|en el|en la|con el|con la|sobre el|sobre la) mism[oa]s?(?=[.,;:)])'
+
+tests:
+  - name: marca
+    lang: es
+    input: |
+      Abre el fichero y revisa el contenido del mismo.
+    contains:
+      - "'del mismo' hace de pronombre: usa «su», «este» o repite el nombre."
+  - name: limpio
+    lang: es
+    input: |
+      Los dos servicios se configuran de la misma forma.
+    want: ""

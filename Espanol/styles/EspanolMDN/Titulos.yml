@@ -1,0 +1,35 @@
+# Títulos de sección fijos de MDN en español:
+# https://github.com/mdn/translated-content/blob/main/docs/es/README.md
+extends: substitution
+message: "Título de MDN: '%s' en vez de '%s'."
+link: https://github.com/mdn/translated-content/blob/main/docs/es/README.md
+level: suggestion
+scope: heading
+ignorecase: true
+action:
+  name: replace
+swap:
+  'Ver también': Véase también
+  'Vea también': Véase también
+  'Mira también': Véase también
+  'Valor devuelto': Valor de retorno
+  'Valor retornado': Valor de retorno
+  'Compatibilidad del navegador': Compatibilidad con navegadores
+  'Compatibilidad de navegadores': Compatibilidad con navegadores
+  'Compatibilidad en navegadores': Compatibilidad con navegadores
+  'Compatibilidad con los navegadores': Compatibilidad con navegadores
+
+tests:
+  - name: marca en un título
+    lang: es
+    input: |
+      ## Ver también
+
+      Texto.
+    contains:
+      - "Título de MDN: 'Véase también' en vez de 'Ver también'."
+  - name: no marca fuera de un título
+    lang: es
+    input: |
+      Puedes ver también la guía.
+    want: ""

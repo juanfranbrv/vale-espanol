@@ -1,0 +1,437 @@
+---
+sidebar_position: 1
+---
+
+import Tabs from '@theme/Tabs';
+import TabItem from '@theme/TabItem';
+
+# Registrar y validar clientes
+
+Registrar a tu clientes en Facturapi te permite validar sus datos fiscales y
+almacenarlos para futuras facturas.
+
+Este paso es **opcional**, ya que para crear comprobantes no es necesario haber
+registrado previamente a tu cliente, sin embargo, es algo que te recomendamos
+hacer siempre que te sea posible.
+
+Una vez registrado tu cliente, podrás guardar el `id` del objeto creado y usarlo para
+facturar al mismo receptor sin volver a enviar todos sus datos fiscales.
+
+Al crear una factura, puedes incluir la información del receptor de 2 maneras
+distintas:
+
+1. En el campo `customer`, enviando un objeto con los datos fiscales del
+cliente.
+2. En el campo `customer`, enviando el `id` de un cliente previamente
+registrado.
+
+Ambas opciones son válidas y te recomendamos usar la que mejor se adapte a tu
+caso de uso.
+
+## Cómo registrar un cliente
+
+En Facturapi, la forma de registrar los datos fiscales de clientes nacionales y
+extranjeros no es muy diferente entre sí, pero vale la pena analizarlos por
+separado, ya que sí es diferente de como lo indica el SAT en su estándar técnico.
+
+### Clientes nacionales
+
+El siguiente ejemplo muestra cómo registrar a un cliente nacional.
+
+Para conocer qué otros datos puedes incluir, consulta la
+[referencia del método Crear Cliente](/api/#tag/customer/operation/createCustomer).
+
+<Tabs groupId="codeExamples">
+<TabItem value="js" label="Node.js" default>
+
+```javascript
+import Facturapi from 'facturapi'
+const facturapi = new Facturapi('sk_test_API_KEY');
+
+const customer = await facturapi.customers.create({
+  legal_name: 'Dunder Mifflin', // Nombre o razón social
+  tax_id: 'ABC101010111', // RFC
+  tax_system: '601', // Regimen fiscal
+  email: 'email@example.com', // Correo para envío (opcional).
+  address: {
+    zip: '85900', // Código postal
+  }
+});
+```
+
+</TabItem>
+<TabItem value="cs" label="C#">
+
+```csharp
+var facturapi = new FacturapiClient("sk_test_API_KEY");
+
+var customer = await facturapi.Customer.CreateAsync(new Dictionary<string, object>
+{
+  ["legal_name"] = "Dunder Mifflin", // Nombre o razón social
+  ["tax_id"] = "ABC101010111", // RFC
+  ["tax_system"] = "601", // Regimen fiscal
+  ["email"] = "email@example.com", // Correo para envío (opcional).
+  ["address"] = new Dictionary<string, object>
+  {
+    ["zip"] = "85900", // Código postal
+  }
+});
+```
+
+</TabItem>
+<TabItem value="java" label="Java">
+
+```java
+import io.facturapi.Facturapi;
+import java.util.Map;
+
+Facturapi facturapi = new Facturapi("sk_test_API_KEY");
+var customer = facturapi.customers().create(Map.of(
+  "legal_name", "Dunder Mifflin",
+  "tax_id", "ABC101010111",
+  "tax_system", "601",
+  "email", "email@example.com",
+  "address", Map.of("zip", "85900")
+), null);
+```
+
+</TabItem>
+<TabItem value="php" label="PHP">
+
+```php
+$facturapi = new FacturapiClient("sk_test_API_KEY");
+
+$customer = $facturapi->Customers->create([
+  "legal_name" => "Dunder Mifflin", // Nombre o razón social
+  "tax_id" => "ABC101010111", // RFC
+  "tax_system" => "601", // Regimen fiscal
+  "email" => "walterwhite@gmail.com", // Correo para envío (opcional).
+  "address" => [
+    "zip" => "85900", // Código postal
+  ]
+]);
+```
+
+</TabItem>
+<TabItem value="curl" label="cURL">
+
+```bash
+curl https://www.facturapi.io/v2/customers \
+  -H "Authorization: Bearer sk_test_API_KEY" \
+  -H "Content-Type: application/json" \
+  -d '{
+      "legal_name": "Dunder Mifflin", // Nombre o razón social
+      "email": "email@example.com", // Correo para envío (opcional).
+      "tax_id": "ABC101010111", // RFC
+      "tax_system": "601", // Régimen fiscal
+      "address": {
+        "zip": "85900" // Código postal
+      }
+    }'
+```
+
+</TabItem>
+</Tabs>
+
+<details>
+<summary>Respuesta: Objeto Customer</summary>
+
+```json
+{
+  "id": "590ce6c56d04f840aa8438af",
+  "created_at": "2017-05-05T20:55:33.468Z",
+  "organization": "622a33e6f0175a00e01a8e80",
+  "livemode": false,
+  "legal_name": "Dunder Mifflin",
+  "tax_id": "ABC101010111",
+  "tax_system": "601",
+  "email": "email@example.com",
+  "phone": 6474010101,
+  "address": {
+    "street": null,
+    "exterior": null,
+    "interior": null,
+    "neighborhood": null,
+    "city": "Huatabampo",
+    "municipality": "Huatabampo",
+    "zip": 86500,
+    "state": "Sonora",
+    "country": "MEX"
+  }
+}
+```
+
+</details>
+
+### Clientes extranjeros
+
+Para registrar un cliente extranjero es necesario especificar el país de
+origen, enviando el [código ISO del país](https://es.wikipedia.org/wiki/ISO_3166-1_alfa-3)
+de origen por medio del campo `country`.
+
+:::caution
+No necesitas usar el RFC genérico para extranjeros del SAT. Nosotros lo
+pondremos por ti donde haga falta, siempre y cuando envíes un valor distinto
+de `"MEX"` para el campo `country`.
+:::
+
+Para conocer qué otros datos puedes incluir, consulta la
+[referencia completa del método Crear Cliente](/api/#tag/customer/operation/createCustomer).
+
+<Tabs groupId="codeExamples">
+<TabItem value="js" label="Node.js" default>
+
+```javascript
+import Facturapi from 'facturapi'
+const facturapi = new Facturapi('sk_test_API_KEY');
+
+const customer = await facturapi.customers.create({
+  legal_name: 'Vättenfall, A.B.', // Nombre o razón social
+  tax_id: '198912171234', // Núm. de reg. id. trib. (opcional)
+  email: 'email@example.com', // Correo para envío (opcional).
+  address: {
+    country: "SWE", // Código ISO del país.
+    zip: "17123", // Código postal
+    city: "Stockholm" // Ciudad (opcional).
+  }
+});
+```
+
+</TabItem>
+<TabItem value="cs" label="C#">
+
+```csharp
+var facturapi = new FacturapiClient("sk_test_API_KEY");
+
+var customer = await facturapi.Customer.CreateAsync(new Dictionary<string, object>
+{
+  ["legal_name"] = "Vättenfall, A.B.", // Nombre o razón social
+  ["tax_id"] = "198912171234", // // Núm. de reg. id. trib. (opcional)
+  ["email"] = "email@example.com", // Correo para envío (opcional).
+  ["address"] = new Dictionary<string, object>
+  {
+    ["country"] = "SWE", // Código ISO del país.
+    ["zip"] = "17123", // Código postal
+    ["city"] = "Stockholm" // Ciudad (opcional).
+  }
+});
+```
+
+</TabItem>
+<TabItem value="java" label="Java">
+
+```java
+import io.facturapi.Facturapi;
+import java.util.Map;
+
+Facturapi facturapi = new Facturapi("sk_test_API_KEY");
+var customer = facturapi.customers().create(Map.of(
+  "legal_name", "Vättenfall, A.B.",
+  "tax_id", "198912171234",
+  "email", "email@example.com",
+  "address", Map.of(
+    "country", "SWE",
+    "zip", "17123",
+    "city", "Stockholm"
+  )
+), null);
+```
+
+</TabItem>
+<TabItem value="php" label="PHP">
+
+```php
+$facturapi = new FacturapiClient("sk_test_API_KEY");
+$customer = $facturapi->Customers->create([
+  "legal_name" => "Vättenfall, A.B.", // Nombre o razón social
+  "tax_id" => "198912171234", // Núm. de reg. id. trib. (opcional)
+  "email" => "email@example.com", // Correo para envío (opcional).
+  "address" => [
+    "country" => "SWE", // Código ISO del país.
+    "zip" => "17123", // Código postal
+    "city" => "Stockholm" // Ciudad (opcional).
+  ]
+]);
+```
+
+</TabItem>
+<TabItem value="curl" label="cURL">
+
+```bash
+curl https://www.facturapi.io/v1/customers \
+  -H "Authorization: Bearer sk_test_API_KEY" \
+  -H "Content-Type: application/json" \
+  -d '{
+      "legal_name": "Vättenfall, A.B.", // Nombre o razón social
+      "tax_id": "198912171234", // Núm. de reg. id. trib. (opcional)
+      "email": "email@example.com", // Correo para envío (opcional).
+      "address": {
+        "country": "SWE", // Código ISO del país.
+        "zip": "17123", // Código postal
+        "city": "Stockholm" // Ciudad (opcional).
+      }
+    }'
+```
+
+</TabItem>
+</Tabs>
+
+<details>
+<summary>Respuesta: Objeto Customer</summary>
+
+```json
+{
+  "id": "62714bc2d1bfa410df1d98eb",
+  "created_at": "2022-05-03T15:35:30.034Z",
+  "organization": "622a33e6f0175a00e01a8e80",
+  "livemode": false,
+  "legal_name": "Vättenfall, A.B.",
+  "tax_id": "198912171234",
+  "email": "email@example.com",
+  "address": {
+    "country": "SWE",
+    "zip": "17123",
+    "city": "Stockholm"
+  },
+}
+```
+
+</details>
+
+## Crear cliente con enlace de edición
+
+Según convenga a tu flujo, puedes crear un cliente proporcionando únicamente el correo electrónico y el parámetro `createEditLink: true`. Esto genera un enlace que puedes enviar al cliente para que él mismo complete sus datos fiscales.
+
+<Tabs groupId="editLinkExamples">
+<TabItem value="js" label="Node.js" default>
+
+```javascript
+const customer = await facturapi.customers.create({
+  email: "cliente@ejemplo.com"
+}, {
+  createEditLink: true
+});
+```
+
+</TabItem>
+<TabItem value="cs" label="C#">
+
+```csharp
+var customer = await facturapi.Customer.CreateAsync(new Dictionary<string, object>
+{
+  ["email"] = "cliente@ejemplo.com"
+}, new Dictionary<string, object>
+{
+  ["createEditLink"] = true
+});
+```
+
+</TabItem>
+<TabItem value="java" label="Java">
+
+```java
+import io.facturapi.Facturapi;
+import java.util.Map;
+
+Facturapi facturapi = new Facturapi("sk_test_API_KEY");
+var customer = facturapi.customers().create(Map.of(
+  "email", "cliente@ejemplo.com"
+), Map.of("createEditLink", true));
+```
+
+</TabItem>
+<TabItem value="php" label="PHP">
+
+```php
+$customer = $facturapi->Customers->create([
+  "email" => "cliente@ejemplo.com"
+], [
+  "createEditLink" => true
+]);
+```
+
+</TabItem>
+<TabItem value="curl" label="cURL">
+
+```bash
+curl https://www.facturapi.io/v2/customers \
+  -H "Authorization: Bearer sk_test_API_KEY" \
+  -H "Content-Type: application/json" \
+  -d '{
+      "email": "cliente@ejemplo.com"
+    }' \
+  -G --data-urlencode 'createEditLink=true'
+```
+
+</TabItem>
+</Tabs>
+
+El objeto de respuesta incluirá el campo `edit_link`, que es el enlace que puedes enviar por correo electrónico al cliente:
+
+```json
+{
+  "id": "62714bc2d1bfa410df1d98eb",
+  "email": "cliente@ejemplo.com",
+  "edit_link": "https://auto.facturapi.io/tax-info/abcd1234"
+}
+```
+
+Puedes enviar este enlace al cliente usando tu propio sistema de correo, para que él mismo complete sus datos fiscales directamente en Facturapi.
+
+<Tabs groupId="sendEditLinkExamples">
+<TabItem value="js" label="Node.js" default>
+
+```javascript
+await facturapi.customers.sendEditLinkByEmail("62714bc2d1bfa410df1d98eb", {
+  email: "cliente@ejemplo.com" // Opcional, si no se incluye se usará el email del cliente
+});
+```
+
+</TabItem>
+<TabItem value="cs" label="C#">
+
+```csharp
+await facturapi.Customer.SendEditLinkByEmailAsync("62714bc2d1bfa410df1d98eb", new Dictionary<string, object>
+{
+  ["email"] = "cliente@ejemplo.com" // Opcional, si no se incluye se usará el email del cliente
+});
+```
+
+</TabItem>
+<TabItem value="java" label="Java">
+
+```java
+facturapi.customers().sendEditLinkByEmail(
+  "62714bc2d1bfa410df1d98eb",
+  "cliente@ejemplo.com"
+);
+```
+
+</TabItem>
+<TabItem value="php" label="PHP">
+
+```php
+$facturapi->Customers->sendEditLinkByEmail("62714bc2d1bfa410df1d98eb", [
+  "email" => "cliente@ejemplo.com" // Opcional, si no se incluye se usará el email del cliente
+]);
+```
+
+</TabItem>
+<TabItem value="curl" label="cURL">
+
+```bash
+curl -X POST https://www.facturapi.io/v2/customers/62714bc2d1bfa410df1d98eb/email-edit-link \
+  -H "Authorization: Bearer sk_test_API_KEY" \
+  -H "Content-Type: application/json" \
+  -d '{
+      "email": "cliente@ejemplo.com" // Opcional, si no se incluye se usará el email del cliente
+    }'
+```
+
+</TabItem>
+</Tabs>
+
+<!-- Fuente: https://github.com/FacturAPI/facturapi-docs/blob/fe12f55dc30a05f5cf5be83dfc19f3b8b50ad9ff/website/docs/guides/customers.mdx
+     Proyecto: FacturAPI/facturapi-docs (commit fe12f55dc3).
+     Licencia: Apache 2.0, https://github.com/FacturAPI/facturapi-docs/blob/main/LICENSE
+     Cambios: ninguno, salvo este comentario. -->

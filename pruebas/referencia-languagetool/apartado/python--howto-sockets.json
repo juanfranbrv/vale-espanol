@@ -1,0 +1,1069 @@
+{
+ "fichero": "python--howto-sockets.md",
+ "palabras_prosa": 2781,
+ "version": "6.9-SNAPSHOT",
+ "avisos": [
+  {
+   "linea": 1,
+   "columna": 27,
+   "regla": "MORFOLOGIK_RULE_ES",
+   "categoria": "TYPOS",
+   "tipo": "misspelling",
+   "mensaje": "Se ha encontrado un posible error ortográfico.",
+   "texto": "sockets"
+  },
+  {
+   "linea": 5,
+   "columna": 8,
+   "regla": "MORFOLOGIK_RULE_ES",
+   "categoria": "TYPOS",
+   "tipo": "misspelling",
+   "mensaje": "Se ha encontrado un posible error ortográfico.",
+   "texto": "McMillan"
+  },
+  {
+   "linea": 9,
+   "columna": 5,
+   "regla": "MORFOLOGIK_RULE_ES",
+   "categoria": "TYPOS",
+   "tipo": "misspelling",
+   "mensaje": "Se ha encontrado un posible error ortográfico.",
+   "texto": "sockets"
+  },
+  {
+   "linea": 9,
+   "columna": 44,
+   "regla": "COMMA_PERO",
+   "categoria": "PUNCTUATION",
+   "tipo": "uncategorized",
+   "mensaje": "En la mayoría de los casos la conjunción ‘pero’ va precedida de una coma.",
+   "texto": " pero"
+  },
+  {
+   "linea": 9,
+   "columna": 136,
+   "regla": "MORFOLOGIK_RULE_ES",
+   "categoria": "TYPOS",
+   "tipo": "misspelling",
+   "mensaje": "Se ha encontrado un posible error ortográfico.",
+   "texto": "sockets"
+  },
+  {
+   "linea": 11,
+   "columna": 1,
+   "regla": "MORFOLOGIK_RULE_ES",
+   "categoria": "TYPOS",
+   "tipo": "misspelling",
+   "mensaje": "Se ha encontrado un posible error ortográfico.",
+   "texto": "Sockets"
+  },
+  {
+   "linea": 13,
+   "columna": 26,
+   "regla": "MORFOLOGIK_RULE_ES",
+   "categoria": "TYPOS",
+   "tipo": "misspelling",
+   "mensaje": "Se ha encontrado un posible error ortográfico.",
+   "texto": "sockets"
+  },
+  {
+   "linea": 13,
+   "columna": 35,
+   "regla": "MORFOLOGIK_RULE_ES",
+   "categoria": "TYPOS",
+   "tipo": "misspelling",
+   "mensaje": "Se ha encontrado un posible error ortográfico.",
+   "texto": "INET"
+  },
+  {
+   "linea": 13,
+   "columna": 99,
+   "regla": "MORFOLOGIK_RULE_ES",
+   "categoria": "TYPOS",
+   "tipo": "misspelling",
+   "mensaje": "Se ha encontrado un posible error ortográfico.",
+   "texto": "sockets"
+  },
+  {
+   "linea": 13,
+   "columna": 388,
+   "regla": "MORFOLOGIK_RULE_ES",
+   "categoria": "TYPOS",
+   "tipo": "misspelling",
+   "mensaje": "Se ha encontrado un posible error ortográfico.",
+   "texto": "socket"
+  },
+  {
+   "linea": 13,
+   "columna": 444,
+   "regla": "MORFOLOGIK_RULE_ES",
+   "categoria": "TYPOS",
+   "tipo": "misspelling",
+   "mensaje": "Se ha encontrado un posible error ortográfico.",
+   "texto": "sockets"
+  },
+  {
+   "linea": 13,
+   "columna": 518,
+   "regla": "MORFOLOGIK_RULE_ES",
+   "categoria": "TYPOS",
+   "tipo": "misspelling",
+   "mensaje": "Se ha encontrado un posible error ortográfico.",
+   "texto": "sockets"
+  },
+  {
+   "linea": 15,
+   "columna": 45,
+   "regla": "MORFOLOGIK_RULE_ES",
+   "categoria": "TYPOS",
+   "tipo": "misspelling",
+   "mensaje": "Se ha encontrado un posible error ortográfico.",
+   "texto": "socket"
+  },
+  {
+   "linea": 15,
+   "columna": 191,
+   "regla": "MORFOLOGIK_RULE_ES",
+   "categoria": "TYPOS",
+   "tipo": "misspelling",
+   "mensaje": "Se ha encontrado un posible error ortográfico.",
+   "texto": "sockets"
+  },
+  {
+   "linea": 15,
+   "columna": 248,
+   "regla": "MORFOLOGIK_RULE_ES",
+   "categoria": "TYPOS",
+   "tipo": "misspelling",
+   "mensaje": "Se ha encontrado un posible error ortográfico.",
+   "texto": "socket"
+  },
+  {
+   "linea": 15,
+   "columna": 363,
+   "regla": "MORFOLOGIK_RULE_ES",
+   "categoria": "TYPOS",
+   "tipo": "misspelling",
+   "mensaje": "Se ha encontrado un posible error ortográfico.",
+   "texto": "sockets"
+  },
+  {
+   "linea": 15,
+   "columna": 447,
+   "regla": "MORFOLOGIK_RULE_ES",
+   "categoria": "TYPOS",
+   "tipo": "misspelling",
+   "mensaje": "Se ha encontrado un posible error ortográfico.",
+   "texto": "sockets"
+  },
+  {
+   "linea": 19,
+   "columna": 95,
+   "regla": "MORFOLOGIK_RULE_ES",
+   "categoria": "TYPOS",
+   "tipo": "misspelling",
+   "mensaje": "Se ha encontrado un posible error ortográfico.",
+   "texto": "sockets"
+  },
+  {
+   "linea": 19,
+   "columna": 257,
+   "regla": "MORFOLOGIK_RULE_ES",
+   "categoria": "TYPOS",
+   "tipo": "misspelling",
+   "mensaje": "Se ha encontrado un posible error ortográfico.",
+   "texto": "sockets"
+  },
+  {
+   "linea": 21,
+   "columna": 138,
+   "regla": "MORFOLOGIK_RULE_ES",
+   "categoria": "TYPOS",
+   "tipo": "misspelling",
+   "mensaje": "Se ha encontrado un posible error ortográfico.",
+   "texto": "sockets"
+  },
+  {
+   "linea": 21,
+   "columna": 150,
+   "regla": "MORFOLOGIK_RULE_ES",
+   "categoria": "TYPOS",
+   "tipo": "misspelling",
+   "mensaje": "Se ha encontrado un posible error ortográfico.",
+   "texto": "INET"
+  },
+  {
+   "linea": 23,
+   "columna": 12,
+   "regla": "MORFOLOGIK_RULE_ES",
+   "categoria": "TYPOS",
+   "tipo": "misspelling",
+   "mensaje": "Se ha encontrado un posible error ortográfico.",
+   "texto": "socket"
+  },
+  {
+   "linea": 25,
+   "columna": 35,
+   "regla": "CLICK_CLIC",
+   "categoria": "MISSPELLING",
+   "tipo": "misspelling",
+   "mensaje": "La adaptación adecuada de este anglicismo es «clic».",
+   "texto": "click"
+  },
+  {
+   "linea": 27,
+   "columna": 30,
+   "regla": "MORFOLOGIK_RULE_ES",
+   "categoria": "TYPOS",
+   "tipo": "misspelling",
+   "mensaje": "Se ha encontrado un posible error ortográfico.",
+   "texto": "socket"
+  },
+  {
+   "linea": 27,
+   "columna": 116,
+   "regla": "MORFOLOGIK_RULE_ES",
+   "categoria": "TYPOS",
+   "tipo": "misspelling",
+   "mensaje": "Se ha encontrado un posible error ortográfico.",
+   "texto": "socket"
+  },
+  {
+   "linea": 27,
+   "columna": 189,
+   "regla": "MORFOLOGIK_RULE_ES",
+   "categoria": "TYPOS",
+   "tipo": "misspelling",
+   "mensaje": "Se ha encontrado un posible error ortográfico.",
+   "texto": "sockets"
+  },
+  {
+   "linea": 27,
+   "columna": 267,
+   "regla": "NUMERO",
+   "categoria": "DIACRITICS",
+   "tipo": "misspelling",
+   "mensaje": "Si es sustantivo, lleva tilde. Correcto si es del verbo ‘numerar’.",
+   "texto": "numero"
+  },
+  {
+   "linea": 27,
+   "columna": 274,
+   "regla": "SE",
+   "categoria": "DIACRITICS",
+   "tipo": "misspelling",
+   "mensaje": "Posible confusión. Si es del v. ‘saber’ o ‘ser’ se escribe con tilde.",
+   "texto": "se intercambios"
+  },
+  {
+   "linea": 29,
+   "columna": 93,
+   "regla": "MORFOLOGIK_RULE_ES",
+   "categoria": "TYPOS",
+   "tipo": "misspelling",
+   "mensaje": "Se ha encontrado un posible error ortográfico.",
+   "texto": "socket"
+  },
+  {
+   "linea": 31,
+   "columna": 72,
+   "regla": "MORFOLOGIK_RULE_ES",
+   "categoria": "TYPOS",
+   "tipo": "misspelling",
+   "mensaje": "Se ha encontrado un posible error ortográfico.",
+   "texto": "socket"
+  },
+  {
+   "linea": 31,
+   "columna": 210,
+   "regla": "MORFOLOGIK_RULE_ES",
+   "categoria": "TYPOS",
+   "tipo": "misspelling",
+   "mensaje": "Se ha encontrado un posible error ortográfico.",
+   "texto": "socket"
+  },
+  {
+   "linea": 31,
+   "columna": 225,
+   "regla": "COMMA_PERO",
+   "categoria": "PUNCTUATION",
+   "tipo": "uncategorized",
+   "mensaje": "En la mayoría de los casos la conjunción ‘pero’ va precedida de una coma.",
+   "texto": " pero"
+  },
+  {
+   "linea": 31,
+   "columna": 314,
+   "regla": "MORFOLOGIK_RULE_ES",
+   "categoria": "TYPOS",
+   "tipo": "misspelling",
+   "mensaje": "Se ha encontrado un posible error ortográfico.",
+   "texto": "socket"
+  },
+  {
+   "linea": 33,
+   "columna": 113,
+   "regla": "MORFOLOGIK_RULE_ES",
+   "categoria": "TYPOS",
+   "tipo": "misspelling",
+   "mensaje": "Se ha encontrado un posible error ortográfico.",
+   "texto": "SNMP"
+  },
+  {
+   "linea": 33,
+   "columna": 148,
+   "regla": "MORFOLOGIK_RULE_ES",
+   "categoria": "TYPOS",
+   "tipo": "misspelling",
+   "mensaje": "Se ha encontrado un posible error ortográfico.",
+   "texto": "sockets"
+  },
+  {
+   "linea": 35,
+   "columna": 80,
+   "regla": "MORFOLOGIK_RULE_ES",
+   "categoria": "TYPOS",
+   "tipo": "misspelling",
+   "mensaje": "Se ha encontrado un posible error ortográfico.",
+   "texto": "socket"
+  },
+  {
+   "linea": 37,
+   "columna": 22,
+   "regla": "MORFOLOGIK_RULE_ES",
+   "categoria": "TYPOS",
+   "tipo": "misspelling",
+   "mensaje": "Se ha encontrado un posible error ortográfico.",
+   "texto": "socket"
+  },
+  {
+   "linea": 39,
+   "columna": 224,
+   "regla": "MORFOLOGIK_RULE_ES",
+   "categoria": "TYPOS",
+   "tipo": "misspelling",
+   "mensaje": "Se ha encontrado un posible error ortográfico.",
+   "texto": "sockets"
+  },
+  {
+   "linea": 39,
+   "columna": 276,
+   "regla": "MORFOLOGIK_RULE_ES",
+   "categoria": "TYPOS",
+   "tipo": "misspelling",
+   "mensaje": "Se ha encontrado un posible error ortográfico.",
+   "texto": "socket"
+  },
+  {
+   "linea": 39,
+   "columna": 429,
+   "regla": "MORFOLOGIK_RULE_ES",
+   "categoria": "TYPOS",
+   "tipo": "misspelling",
+   "mensaje": "Se ha encontrado un posible error ortográfico.",
+   "texto": "socket"
+  },
+  {
+   "linea": 39,
+   "columna": 511,
+   "regla": "MORFOLOGIK_RULE_ES",
+   "categoria": "TYPOS",
+   "tipo": "misspelling",
+   "mensaje": "Se ha encontrado un posible error ortográfico.",
+   "texto": "sockets"
+  },
+  {
+   "linea": 39,
+   "columna": 587,
+   "regla": "MORFOLOGIK_RULE_ES",
+   "categoria": "TYPOS",
+   "tipo": "misspelling",
+   "mensaje": "Se ha encontrado un posible error ortográfico.",
+   "texto": "socket"
+  },
+  {
+   "linea": 43,
+   "columna": 145,
+   "regla": "MORFOLOGIK_RULE_ES",
+   "categoria": "TYPOS",
+   "tipo": "misspelling",
+   "mensaje": "Se ha encontrado un posible error ortográfico.",
+   "texto": "sockets"
+  },
+  {
+   "linea": 45,
+   "columna": 60,
+   "regla": "AGREEMENT_DET_NOUN",
+   "categoria": "AGREEMENT_NOUNS",
+   "tipo": "inconsistency",
+   "mensaje": "Error de concordancia.",
+   "texto": "un API"
+  },
+  {
+   "linea": 47,
+   "columna": 11,
+   "regla": "MORFOLOGIK_RULE_ES",
+   "categoria": "TYPOS",
+   "tipo": "misspelling",
+   "mensaje": "Se ha encontrado un posible error ortográfico.",
+   "texto": "socket"
+  },
+  {
+   "linea": 49,
+   "columna": 33,
+   "regla": "MORFOLOGIK_RULE_ES",
+   "categoria": "TYPOS",
+   "tipo": "misspelling",
+   "mensaje": "Se ha encontrado un posible error ortográfico.",
+   "texto": "socket"
+  },
+  {
+   "linea": 49,
+   "columna": 69,
+   "regla": "MORFOLOGIK_RULE_ES",
+   "categoria": "TYPOS",
+   "tipo": "misspelling",
+   "mensaje": "Se ha encontrado un posible error ortográfico.",
+   "texto": "socket"
+  },
+  {
+   "linea": 49,
+   "columna": 318,
+   "regla": "MORFOLOGIK_RULE_ES",
+   "categoria": "TYPOS",
+   "tipo": "misspelling",
+   "mensaje": "Se ha encontrado un posible error ortográfico.",
+   "texto": "socket"
+  },
+  {
+   "linea": 49,
+   "columna": 477,
+   "regla": "MORFOLOGIK_RULE_ES",
+   "categoria": "TYPOS",
+   "tipo": "misspelling",
+   "mensaje": "Se ha encontrado un posible error ortográfico.",
+   "texto": "sockets"
+  },
+  {
+   "linea": 51,
+   "columna": 115,
+   "regla": "MORFOLOGIK_RULE_ES",
+   "categoria": "TYPOS",
+   "tipo": "misspelling",
+   "mensaje": "Se ha encontrado un posible error ortográfico.",
+   "texto": "socket"
+  },
+  {
+   "linea": 51,
+   "columna": 236,
+   "regla": "MORFOLOGIK_RULE_ES",
+   "categoria": "TYPOS",
+   "tipo": "misspelling",
+   "mensaje": "Se ha encontrado un posible error ortográfico.",
+   "texto": "sockets"
+  },
+  {
+   "linea": 51,
+   "columna": 339,
+   "regla": "MORFOLOGIK_RULE_ES",
+   "categoria": "TYPOS",
+   "tipo": "misspelling",
+   "mensaje": "Se ha encontrado un posible error ortográfico.",
+   "texto": "sockets"
+  },
+  {
+   "linea": 53,
+   "columna": 45,
+   "regla": "MORFOLOGIK_RULE_ES",
+   "categoria": "TYPOS",
+   "tipo": "misspelling",
+   "mensaje": "Se ha encontrado un posible error ortográfico.",
+   "texto": "sockets"
+  },
+  {
+   "linea": 57,
+   "columna": 31,
+   "regla": "MORFOLOGIK_RULE_ES",
+   "categoria": "TYPOS",
+   "tipo": "misspelling",
+   "mensaje": "Se ha encontrado un posible error ortográfico.",
+   "texto": "socket"
+  },
+  {
+   "linea": 57,
+   "columna": 138,
+   "regla": "MORFOLOGIK_RULE_ES",
+   "categoria": "TYPOS",
+   "tipo": "misspelling",
+   "mensaje": "Se ha encontrado un posible error ortográfico.",
+   "texto": "socket"
+  },
+  {
+   "linea": 59,
+   "columna": 27,
+   "regla": "MORFOLOGIK_RULE_ES",
+   "categoria": "TYPOS",
+   "tipo": "misspelling",
+   "mensaje": "Se ha encontrado un posible error ortográfico.",
+   "texto": "socket"
+  },
+  {
+   "linea": 59,
+   "columna": 83,
+   "regla": "QUEISMO",
+   "categoria": "GRAMMAR",
+   "tipo": "grammar",
+   "mensaje": "En este contexto, el verbo va seguido normalmente de la preposición ‘de’.",
+   "texto": "que"
+  },
+  {
+   "linea": 59,
+   "columna": 127,
+   "regla": "MORFOLOGIK_RULE_ES",
+   "categoria": "TYPOS",
+   "tipo": "misspelling",
+   "mensaje": "Se ha encontrado un posible error ortográfico.",
+   "texto": "socket"
+  },
+  {
+   "linea": 59,
+   "columna": 182,
+   "regla": "MORFOLOGIK_RULE_ES",
+   "categoria": "TYPOS",
+   "tipo": "misspelling",
+   "mensaje": "Se ha encontrado un posible error ortográfico.",
+   "texto": "socket"
+  },
+  {
+   "linea": 59,
+   "columna": 346,
+   "regla": "MORFOLOGIK_RULE_ES",
+   "categoria": "TYPOS",
+   "tipo": "misspelling",
+   "mensaje": "Se ha encontrado un posible error ortográfico.",
+   "texto": "socket"
+  },
+  {
+   "linea": 59,
+   "columna": 495,
+   "regla": "MORFOLOGIK_RULE_ES",
+   "categoria": "TYPOS",
+   "tipo": "misspelling",
+   "mensaje": "Se ha encontrado un posible error ortográfico.",
+   "texto": "sockets"
+  },
+  {
+   "linea": 59,
+   "columna": 547,
+   "regla": "MORFOLOGIK_RULE_ES",
+   "categoria": "TYPOS",
+   "tipo": "misspelling",
+   "mensaje": "Se ha encontrado un posible error ortográfico.",
+   "texto": "ouch"
+  },
+  {
+   "linea": 59,
+   "columna": 575,
+   "regla": "MORFOLOGIK_RULE_ES",
+   "categoria": "TYPOS",
+   "tipo": "misspelling",
+   "mensaje": "Se ha encontrado un posible error ortográfico.",
+   "texto": "ouch"
+  },
+  {
+   "linea": 63,
+   "columna": 28,
+   "regla": "MORFOLOGIK_RULE_ES",
+   "categoria": "TYPOS",
+   "tipo": "misspelling",
+   "mensaje": "Se ha encontrado un posible error ortográfico.",
+   "texto": "usable"
+  },
+  {
+   "linea": 65,
+   "columna": 44,
+   "regla": "MORFOLOGIK_RULE_ES",
+   "categoria": "TYPOS",
+   "tipo": "misspelling",
+   "mensaje": "Se ha encontrado un posible error ortográfico.",
+   "texto": "caracter"
+  },
+  {
+   "linea": 65,
+   "columna": 207,
+   "regla": "MORFOLOGIK_RULE_ES",
+   "categoria": "TYPOS",
+   "tipo": "misspelling",
+   "mensaje": "Se ha encontrado un posible error ortográfico.",
+   "texto": "caracter"
+  },
+  {
+   "linea": 65,
+   "columna": 394,
+   "regla": "Y_E_O_U",
+   "categoria": "GRAMMAR",
+   "tipo": "grammar",
+   "mensaje": "Cuando precede a palabras que comienzan por ‘o’, la conjunción ‘o’ se transforma en ‘u’.",
+   "texto": "o"
+  },
+  {
+   "linea": 69,
+   "columna": 515,
+   "regla": "ES_QUESTION_MARK",
+   "categoria": "TYPOGRAPHY",
+   "tipo": "typographical",
+   "mensaje": "Símbolo desparejado: Parece que falta un ‘¡’",
+   "texto": "Y"
+  },
+  {
+   "linea": 75,
+   "columna": 63,
+   "regla": "MORFOLOGIK_RULE_ES",
+   "categoria": "TYPOS",
+   "tipo": "misspelling",
+   "mensaje": "Se ha encontrado un posible error ortográfico.",
+   "texto": "socket"
+  },
+  {
+   "linea": 75,
+   "columna": 265,
+   "regla": "MORFOLOGIK_RULE_ES",
+   "categoria": "TYPOS",
+   "tipo": "misspelling",
+   "mensaje": "Se ha encontrado un posible error ortográfico.",
+   "texto": "big"
+  },
+  {
+   "linea": 75,
+   "columna": 269,
+   "regla": "MORFOLOGIK_RULE_ES",
+   "categoria": "TYPOS",
+   "tipo": "misspelling",
+   "mensaje": "Se ha encontrado un posible error ortográfico.",
+   "texto": "endian"
+  },
+  {
+   "linea": 75,
+   "columna": 466,
+   "regla": "MORFOLOGIK_RULE_ES",
+   "categoria": "TYPOS",
+   "tipo": "misspelling",
+   "mensaje": "Se ha encontrado un posible error ortográfico.",
+   "texto": "ARM"
+  },
+  {
+   "linea": 75,
+   "columna": 483,
+   "regla": "MORFOLOGIK_RULE_ES",
+   "categoria": "TYPOS",
+   "tipo": "misspelling",
+   "mensaje": "Se ha encontrado un posible error ortográfico.",
+   "texto": "little"
+  },
+  {
+   "linea": 75,
+   "columna": 490,
+   "regla": "MORFOLOGIK_RULE_ES",
+   "categoria": "TYPOS",
+   "tipo": "misspelling",
+   "mensaje": "Se ha encontrado un posible error ortográfico.",
+   "texto": "endian"
+  },
+  {
+   "linea": 77,
+   "columna": 20,
+   "regla": "MORFOLOGIK_RULE_ES",
+   "categoria": "TYPOS",
+   "tipo": "misspelling",
+   "mensaje": "Se ha encontrado un posible error ortográfico.",
+   "texto": "socket"
+  },
+  {
+   "linea": 77,
+   "columna": 134,
+   "regla": "MORFOLOGIK_RULE_ES",
+   "categoria": "TYPOS",
+   "tipo": "misspelling",
+   "mensaje": "Se ha encontrado un posible error ortográfico.",
+   "texto": "network"
+  },
+  {
+   "linea": 77,
+   "columna": 227,
+   "regla": "MORFOLOGIK_RULE_ES",
+   "categoria": "TYPOS",
+   "tipo": "misspelling",
+   "mensaje": "Se ha encontrado un posible error ortográfico.",
+   "texto": "long"
+  },
+  {
+   "linea": 83,
+   "columna": 67,
+   "regla": "MORFOLOGIK_RULE_ES",
+   "categoria": "TYPOS",
+   "tipo": "misspelling",
+   "mensaje": "Se ha encontrado un posible error ortográfico.",
+   "texto": "socket"
+  },
+  {
+   "linea": 83,
+   "columna": 105,
+   "regla": "MISSING_POINT",
+   "categoria": "PUNCTUATION",
+   "tipo": "uncategorized",
+   "mensaje": "Probablemente falta un punto.",
+   "texto": "`shutdown`"
+  },
+  {
+   "linea": 83,
+   "columna": 136,
+   "regla": "MORFOLOGIK_RULE_ES",
+   "categoria": "TYPOS",
+   "tipo": "misspelling",
+   "mensaje": "Se ha encontrado un posible error ortográfico.",
+   "texto": "socket"
+  },
+  {
+   "linea": 83,
+   "columna": 160,
+   "regla": "ES_QUESTION_MARK",
+   "categoria": "TYPOGRAPHY",
+   "tipo": "typographical",
+   "mensaje": "Símbolo desparejado: Parece que falta un ‘¡’",
+   "texto": "Dependiendo"
+  },
+  {
+   "linea": 83,
+   "columna": 332,
+   "regla": "MORFOLOGIK_RULE_ES",
+   "categoria": "TYPOS",
+   "tipo": "misspelling",
+   "mensaje": "Se ha encontrado un posible error ortográfico.",
+   "texto": "sockets"
+  },
+  {
+   "linea": 83,
+   "columna": 503,
+   "regla": "COMMA_MARCADOR_DISCURSIVO",
+   "categoria": "PUNCTUATION",
+   "tipo": "uncategorized",
+   "mensaje": "Los marcadores discursivos se escriben preferiblemente entre comas.",
+   "texto": "tanto"
+  },
+  {
+   "linea": 85,
+   "columna": 265,
+   "regla": "MORFOLOGIK_RULE_ES",
+   "categoria": "TYPOS",
+   "tipo": "misspelling",
+   "mensaje": "Se ha encontrado un posible error ortográfico.",
+   "texto": "EOF"
+  },
+  {
+   "linea": 87,
+   "columna": 75,
+   "regla": "MORFOLOGIK_RULE_ES",
+   "categoria": "TYPOS",
+   "tipo": "misspelling",
+   "mensaje": "Se ha encontrado un posible error ortográfico.",
+   "texto": "socket"
+  },
+  {
+   "linea": 87,
+   "columna": 218,
+   "regla": "MORFOLOGIK_RULE_ES",
+   "categoria": "TYPOS",
+   "tipo": "misspelling",
+   "mensaje": "Se ha encontrado un posible error ortográfico.",
+   "texto": "socket"
+  },
+  {
+   "linea": 87,
+   "columna": 273,
+   "regla": "MORFOLOGIK_RULE_ES",
+   "categoria": "TYPOS",
+   "tipo": "misspelling",
+   "mensaje": "Se ha encontrado un posible error ortográfico.",
+   "texto": "socket"
+  },
+  {
+   "linea": 87,
+   "columna": 344,
+   "regla": "ESTAS_TILDE",
+   "categoria": "DIACRITICS",
+   "tipo": "misspelling",
+   "mensaje": "Si es del verbo ‘estar’, se escribe con tilde.",
+   "texto": "estas"
+  },
+  {
+   "linea": 87,
+   "columna": 387,
+   "regla": "MORFOLOGIK_RULE_ES",
+   "categoria": "TYPOS",
+   "tipo": "misspelling",
+   "mensaje": "Se ha encontrado un posible error ortográfico.",
+   "texto": "sockets"
+  },
+  {
+   "linea": 89,
+   "columna": 12,
+   "regla": "MORFOLOGIK_RULE_ES",
+   "categoria": "TYPOS",
+   "tipo": "misspelling",
+   "mensaje": "Se ha encontrado un posible error ortográfico.",
+   "texto": "sockets"
+  },
+  {
+   "linea": 91,
+   "columna": 1,
+   "regla": "COMMA_ADVERB",
+   "categoria": "PUNCTUATION",
+   "tipo": "uncategorized",
+   "mensaje": "Si el adverbio «probablemente» se refiere a toda la frase, y no solo al verbo, es recomendable usar una coma.",
+   "texto": "Probablemente"
+  },
+  {
+   "linea": 91,
+   "columna": 31,
+   "regla": "MORFOLOGIK_RULE_ES",
+   "categoria": "TYPOS",
+   "tipo": "misspelling",
+   "mensaje": "Se ha encontrado un posible error ortográfico.",
+   "texto": "sockets"
+  },
+  {
+   "linea": 91,
+   "columna": 138,
+   "regla": "MORFOLOGIK_RULE_ES",
+   "categoria": "TYPOS",
+   "tipo": "misspelling",
+   "mensaje": "Se ha encontrado un posible error ortográfico.",
+   "texto": "socket"
+  },
+  {
+   "linea": 93,
+   "columna": 2,
+   "regla": "MORFOLOGIK_RULE_ES",
+   "categoria": "TYPOS",
+   "tipo": "misspelling",
+   "mensaje": "Se ha encontrado un posible error ortográfico.",
+   "texto": "Sockets"
+  },
+  {
+   "linea": 95,
+   "columna": 123,
+   "regla": "MORFOLOGIK_RULE_ES",
+   "categoria": "TYPOS",
+   "tipo": "misspelling",
+   "mensaje": "Se ha encontrado un posible error ortográfico.",
+   "texto": "sockets"
+  },
+  {
+   "linea": 97,
+   "columna": 251,
+   "regla": "COMMA_PARENTHESIS_WHITESPACE",
+   "categoria": "TYPOGRAPHY",
+   "tipo": "whitespace",
+   "mensaje": "Se deja un espacio después de coma y nunca antes del signo ortográfico.",
+   "texto": " ,"
+  },
+  {
+   "linea": 97,
+   "columna": 318,
+   "regla": "MORFOLOGIK_RULE_ES",
+   "categoria": "TYPOS",
+   "tipo": "misspelling",
+   "mensaje": "Se ha encontrado un posible error ortográfico.",
+   "texto": "socket"
+  },
+  {
+   "linea": 99,
+   "columna": 116,
+   "regla": "TU_TILDE",
+   "categoria": "DIACRITICS",
+   "tipo": "misspelling",
+   "mensaje": "El pronombre personal «tú» lleva tilde.",
+   "texto": "Tu"
+  },
+  {
+   "linea": 99,
+   "columna": 350,
+   "regla": "AGREEMENT_DET_NOUN",
+   "categoria": "AGREEMENT_NOUNS",
+   "tipo": "inconsistency",
+   "mensaje": "Error de concordancia.",
+   "texto": "el CPU"
+  },
+  {
+   "linea": 105,
+   "columna": 67,
+   "regla": "MORFOLOGIK_RULE_ES",
+   "categoria": "TYPOS",
+   "tipo": "misspelling",
+   "mensaje": "Se ha encontrado un posible error ortográfico.",
+   "texto": "sockets"
+  },
+  {
+   "linea": 105,
+   "columna": 126,
+   "regla": "MORFOLOGIK_RULE_ES",
+   "categoria": "TYPOS",
+   "tipo": "misspelling",
+   "mensaje": "Se ha encontrado un posible error ortográfico.",
+   "texto": "sockets"
+  },
+  {
+   "linea": 105,
+   "columna": 279,
+   "regla": "MORFOLOGIK_RULE_ES",
+   "categoria": "TYPOS",
+   "tipo": "misspelling",
+   "mensaje": "Se ha encontrado un posible error ortográfico.",
+   "texto": "socket"
+  },
+  {
+   "linea": 107,
+   "columna": 56,
+   "regla": "MORFOLOGIK_RULE_ES",
+   "categoria": "TYPOS",
+   "tipo": "misspelling",
+   "mensaje": "Se ha encontrado un posible error ortográfico.",
+   "texto": "sockets"
+  },
+  {
+   "linea": 107,
+   "columna": 129,
+   "regla": "AGREEMENT_DET_NOUN",
+   "categoria": "AGREEMENT_NOUNS",
+   "tipo": "inconsistency",
+   "mensaje": "Error de concordancia.",
+   "texto": "estas lista"
+  },
+  {
+   "linea": 109,
+   "columna": 7,
+   "regla": "MORFOLOGIK_RULE_ES",
+   "categoria": "TYPOS",
+   "tipo": "misspelling",
+   "mensaje": "Se ha encontrado un posible error ortográfico.",
+   "texto": "socket"
+  },
+  {
+   "linea": 109,
+   "columna": 144,
+   "regla": "MORFOLOGIK_RULE_ES",
+   "categoria": "TYPOS",
+   "tipo": "misspelling",
+   "mensaje": "Se ha encontrado un posible error ortográfico.",
+   "texto": "socket"
+  },
+  {
+   "linea": 109,
+   "columna": 339,
+   "regla": "MORFOLOGIK_RULE_ES",
+   "categoria": "TYPOS",
+   "tipo": "misspelling",
+   "mensaje": "Se ha encontrado un posible error ortográfico.",
+   "texto": "socket"
+  },
+  {
+   "linea": 109,
+   "columna": 346,
+   "regla": "MORFOLOGIK_RULE_ES",
+   "categoria": "TYPOS",
+   "tipo": "misspelling",
+   "mensaje": "Se ha encontrado un posible error ortográfico.",
+   "texto": "socket"
+  },
+  {
+   "linea": 111,
+   "columna": 14,
+   "regla": "MORFOLOGIK_RULE_ES",
+   "categoria": "TYPOS",
+   "tipo": "misspelling",
+   "mensaje": "Se ha encontrado un posible error ortográfico.",
+   "texto": "socket"
+  },
+  {
+   "linea": 111,
+   "columna": 167,
+   "regla": "SE",
+   "categoria": "DIACRITICS",
+   "tipo": "misspelling",
+   "mensaje": "Posible falta de concordancia.",
+   "texto": "Se has"
+  },
+  {
+   "linea": 111,
+   "columna": 190,
+   "regla": "MORFOLOGIK_RULE_ES",
+   "categoria": "TYPOS",
+   "tipo": "misspelling",
+   "mensaje": "Se ha encontrado un posible error ortográfico.",
+   "texto": "socket"
+  },
+  {
+   "linea": 113,
+   "columna": 48,
+   "regla": "MORFOLOGIK_RULE_ES",
+   "categoria": "TYPOS",
+   "tipo": "misspelling",
+   "mensaje": "Se ha encontrado un posible error ortográfico.",
+   "texto": "sockets"
+  },
+  {
+   "linea": 113,
+   "columna": 120,
+   "regla": "MORFOLOGIK_RULE_ES",
+   "categoria": "TYPOS",
+   "tipo": "misspelling",
+   "mensaje": "Se ha encontrado un posible error ortográfico.",
+   "texto": "socket"
+  },
+  {
+   "linea": 113,
+   "columna": 195,
+   "regla": "AUN2",
+   "categoria": "DIACRITICS",
+   "tipo": "misspelling",
+   "mensaje": "Se escribe con tilde si equivale a ‘todavía’. Se escribe sin tilde si significa ‘hasta’ o ‘incluso’.",
+   "texto": "aun"
+  },
+  {
+   "linea": 115,
+   "columna": 66,
+   "regla": "MORFOLOGIK_RULE_ES",
+   "categoria": "TYPOS",
+   "tipo": "misspelling",
+   "mensaje": "Se ha encontrado un posible error ortográfico.",
+   "texto": "sockets"
+  },
+  {
+   "linea": 115,
+   "columna": 160,
+   "regla": "MORFOLOGIK_RULE_ES",
+   "categoria": "TYPOS",
+   "tipo": "misspelling",
+   "mensaje": "Se ha encontrado un posible error ortográfico.",
+   "texto": "sockets"
+  },
+  {
+   "linea": 115,
+   "columna": 245,
+   "regla": "MORFOLOGIK_RULE_ES",
+   "categoria": "TYPOS",
+   "tipo": "misspelling",
+   "mensaje": "Se ha encontrado un posible error ortográfico.",
+   "texto": "sockets"
+  },
+  {
+   "linea": 115,
+   "columna": 365,
+   "regla": "MORFOLOGIK_RULE_ES",
+   "categoria": "TYPOS",
+   "tipo": "misspelling",
+   "mensaje": "Se ha encontrado un posible error ortográfico.",
+   "texto": "sockets"
+  }
+ ]
+}

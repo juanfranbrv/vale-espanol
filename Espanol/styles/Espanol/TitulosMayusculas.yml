@@ -1,0 +1,42 @@
+# En español, un título lleva mayúscula solo en la primera palabra y en los
+# nombres propios. «Cómo Instalar el Paquete» es un calco del inglés.
+# Marca tres palabras seguidas con mayúscula inicial (sin contar «de», «el»…)
+# que no empiezan el título: así no cae «Validación con Apache Jena».
+# No usa `extends: capitalization`: con Lang = es, Vale 3.30.0 se cae en los
+# títulos que llevan código en línea.
+extends: existence
+message: "Título con mayúsculas al estilo inglés: '%s'. En español, solo la primera palabra y los nombres propios."
+link: https://www.rae.es/dpd/may%C3%BAsculas
+level: suggestion
+scope: heading
+nonword: true
+tokens:
+  - '(?<=[a-záéíóúñ] )[A-ZÁÉÍÓÚÑ][a-záéíóúñ]+(?: (?:de|del|la|el|los|las|en|un|una|y|o|a|al|con|para|por))* [A-ZÁÉÍÓÚÑ][a-záéíóúñ]+(?: (?:de|del|la|el|los|las|en|un|una|y|o|a|al|con|para|por))* [A-ZÁÉÍÓÚÑ][a-záéíóúñ]+'
+
+tests:
+  - name: marca
+    lang: es
+    input: |
+      ## Cómo Instalar el Paquete en un Servidor Nuevo
+
+      Texto.
+    contains: Espanol.TitulosMayusculas
+  - name: limpio
+    lang: es
+    input: |
+      ## Cómo instalar el paquete en un servidor nuevo
+
+      Texto.
+    want: ""
+  - name: no marca un nombre propio de dos palabras
+    lang: es
+    input: |
+      ## Instalar Visual Studio en un servidor
+
+      Texto.
+    want: ""
+  - name: no marca fuera de un título
+    lang: es
+    input: |
+      La empresa Acme Cloud Platform publica la guía.
+    want: ""

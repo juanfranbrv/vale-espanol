@@ -1,0 +1,124 @@
+{
+ "fichero": "react--react-Fragment.md",
+ "palabras_prosa": 420,
+ "version": "6.9-SNAPSHOT",
+ "avisos": [
+  {
+   "linea": 26,
+   "columna": 158,
+   "regla": "MORFOLOGIK_RULE_ES",
+   "categoria": "TYPOS",
+   "tipo": "misspelling",
+   "mensaje": "Se ha encontrado un posible error ortográfico.",
+   "texto": "DOM"
+  },
+  {
+   "linea": 28,
+   "columna": 6,
+   "regla": "MORFOLOGIK_RULE_ES",
+   "categoria": "TYPOS",
+   "tipo": "misspelling",
+   "mensaje": "Se ha encontrado un posible error ortográfico.",
+   "texto": "Props"
+  },
+  {
+   "linea": 30,
+   "columna": 103,
+   "regla": "MORFOLOGIK_RULE_ES",
+   "categoria": "TYPOS",
+   "tipo": "misspelling",
+   "mensaje": "Se ha encontrado un posible error ortográfico.",
+   "texto": "keys"
+  },
+  {
+   "linea": 34,
+   "columna": 53,
+   "regla": "MORFOLOGIK_RULE_ES",
+   "categoria": "TYPOS",
+   "tipo": "misspelling",
+   "mensaje": "Se ha encontrado un posible error ortográfico.",
+   "texto": "podrias"
+  },
+  {
+   "linea": 34,
+   "columna": 90,
+   "regla": "MORFOLOGIK_RULE_ES",
+   "categoria": "TYPOS",
+   "tipo": "misspelling",
+   "mensaje": "Se ha encontrado un posible error ortográfico.",
+   "texto": "Tendrias"
+  },
+  {
+   "linea": 36,
+   "columna": 250,
+   "regla": "SOLO",
+   "categoria": "CAMBIOS_NORMA",
+   "tipo": "uncategorized",
+   "mensaje": "La tilde es innecesaria según la norma actual. Con el sentido de «solamente» (adv.), cuando hay riesgo de ambigüedad con el adj. «solo», puede escribirse «sólo» (DRAE).",
+   "texto": "sólo"
+  },
+  {
+   "linea": 57,
+   "columna": 239,
+   "regla": "MORFOLOGIK_RULE_ES",
+   "categoria": "TYPOS",
+   "tipo": "misspelling",
+   "mensaje": "Se ha encontrado un posible error ortográfico.",
+   "texto": "DOM"
+  },
+  {
+   "linea": 57,
+   "columna": 339,
+   "regla": "MORFOLOGIK_RULE_ES",
+   "categoria": "TYPOS",
+   "tipo": "misspelling",
+   "mensaje": "Se ha encontrado un posible error ortográfico.",
+   "texto": "DOM"
+  },
+  {
+   "linea": 114,
+   "columna": 1,
+   "regla": "COMMA_ADVERB",
+   "categoria": "PUNCTUATION",
+   "tipo": "uncategorized",
+   "mensaje": "Si el adverbio «usualmente» se refiere a toda la frase, y no solo al verbo, es recomendable usar una coma.",
+   "texto": "Usualmente"
+  },
+  {
+   "linea": 122,
+   "columna": 84,
+   "regla": "MORFOLOGIK_RULE_ES",
+   "categoria": "TYPOS",
+   "tipo": "misspelling",
+   "mensaje": "Se ha encontrado un posible error ortográfico.",
+   "texto": "props"
+  },
+  {
+   "linea": 163,
+   "columna": 59,
+   "regla": "MORFOLOGIK_RULE_ES",
+   "categoria": "TYPOS",
+   "tipo": "misspelling",
+   "mensaje": "Se ha encontrado un posible error ortográfico.",
+   "texto": "explicitamente"
+  },
+  {
+   "linea": 176,
+   "columna": 24,
+   "regla": "MORFOLOGIK_RULE_ES",
+   "categoria": "TYPOS",
+   "tipo": "misspelling",
+   "mensaje": "Se ha encontrado un posible error ortográfico.",
+   "texto": "DOM"
+  },
+  {
+   "linea": 176,
+   "columna": 54,
+   "regla": "MORFOLOGIK_RULE_ES",
+   "categoria": "TYPOS",
+   "tipo": "misspelling",
+   "mensaje": "Se ha encontrado un posible error ortográfico.",
+   "texto": "ningun"
+  }
+ ]
+}

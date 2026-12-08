@@ -1,0 +1,250 @@
+{
+ "fichero": "mdn--core-scripting-object-basics-index.md",
+ "palabras_prosa": 1740,
+ "version": "6.9-SNAPSHOT",
+ "avisos": [
+  {
+   "linea": 9,
+   "columna": 4,
+   "regla": "ESTE_ESE_AQUEL_NOTILDE",
+   "categoria": "CAMBIOS_NORMA",
+   "tipo": "uncategorized",
+   "mensaje": "La tilde es innecesaria según la norma actual. Se puede usar en caso de ambigüedad cuando es un pronombre.",
+   "texto": "éste"
+  },
+  {
+   "linea": 17,
+   "columna": 239,
+   "regla": "PREP_VERB",
+   "categoria": "GRAMMAR",
+   "tipo": "grammar",
+   "mensaje": "Construcción incorrecta.",
+   "texto": "para mostrate"
+  },
+  {
+   "linea": 19,
+   "columna": 154,
+   "regla": "COMMA_PARENTHESIS_WHITESPACE",
+   "categoria": "TYPOGRAPHY",
+   "tipo": "whitespace",
+   "mensaje": "No se deja un espacio antes del punto.",
+   "texto": " ."
+  },
+  {
+   "linea": 19,
+   "columna": 192,
+   "regla": "WHITESPACE_RULE",
+   "categoria": "TYPOGRAPHY",
+   "tipo": "whitespace",
+   "mensaje": "Posible error tipográfico: múltiples espacios en blanco",
+   "texto": " {{HTMLElement (\"script\")}} "
+  },
+  {
+   "linea": 65,
+   "columna": 4,
+   "regla": "ESPACIO_DESPUES_DE_PUNTO",
+   "categoria": "TYPOGRAPHY",
+   "tipo": "typographical",
+   "mensaje": "Falta un espacio tras el punto.",
+   "texto": "!NOTE"
+  },
+  {
+   "linea": 65,
+   "columna": 9,
+   "regla": "ES_UNPAIRED_BRACKETS",
+   "categoria": "PUNCTUATION",
+   "tipo": "typographical",
+   "mensaje": "Símbolo desparejado: Parece que falta un ‘[’.",
+   "texto": "]"
+  },
+  {
+   "linea": 66,
+   "columna": 106,
+   "regla": "MORFOLOGIK_RULE_ES",
+   "categoria": "TYPOS",
+   "tipo": "misspelling",
+   "mensaje": "Se ha encontrado un posible error ortográfico.",
+   "texto": "oojs"
+  },
+  {
+   "linea": 66,
+   "columna": 437,
+   "regla": "MORFOLOGIK_RULE_ES",
+   "categoria": "TYPOS",
+   "tipo": "misspelling",
+   "mensaje": "Se ha encontrado un posible error ortográfico.",
+   "texto": "devtools"
+  },
+  {
+   "linea": 80,
+   "columna": 178,
+   "regla": "MORFOLOGIK_RULE_ES",
+   "categoria": "TYPOS",
+   "tipo": "misspelling",
+   "mensaje": "Se ha encontrado un posible error ortográfico.",
+   "texto": "instanciados"
+  },
+  {
+   "linea": 86,
+   "columna": 86,
+   "regla": "MORFOLOGIK_RULE_ES",
+   "categoria": "TYPOS",
+   "tipo": "misspelling",
+   "mensaje": "Se ha encontrado un posible error ortográfico.",
+   "texto": "dot"
+  },
+  {
+   "linea": 86,
+   "columna": 90,
+   "regla": "MORFOLOGIK_RULE_ES",
+   "categoria": "TYPOS",
+   "tipo": "misspelling",
+   "mensaje": "Se ha encontrado un posible error ortográfico.",
+   "texto": "notation"
+  },
+  {
+   "linea": 86,
+   "columna": 171,
+   "regla": "MORFOLOGIK_RULE_ES",
+   "categoria": "TYPOS",
+   "tipo": "misspelling",
+   "mensaje": "Se ha encontrado un posible error ortográfico.",
+   "texto": "namespace"
+  },
+  {
+   "linea": 150,
+   "columna": 169,
+   "regla": "ESTA_TILDE",
+   "categoria": "DIACRITICS",
+   "tipo": "misspelling",
+   "mensaje": "Si es del verbo ‘estar’, se escribe con tilde.",
+   "texto": "esta"
+  },
+  {
+   "linea": 150,
+   "columna": 373,
+   "regla": "AGREEMENT_DET_NOUN",
+   "categoria": "AGREEMENT_NOUNS",
+   "tipo": "inconsistency",
+   "mensaje": "Error de concordancia.",
+   "texto": "las arreglos"
+  },
+  {
+   "linea": 191,
+   "columna": 46,
+   "regla": "SUBJUNTIVO_PASADO",
+   "categoria": "DIACRITICS",
+   "tipo": "misspelling",
+   "mensaje": "Si es pasado, se escribe con tilde. Si es imperativo, puede que falte una coma.",
+   "texto": " nombre"
+  },
+  {
+   "linea": 213,
+   "columna": 13,
+   "regla": "MORFOLOGIK_RULE_ES",
+   "categoria": "TYPOS",
+   "tipo": "misspelling",
+   "mensaje": "Se ha encontrado un posible error ortográfico.",
+   "texto": "this"
+  },
+  {
+   "linea": 223,
+   "columna": 1,
+   "regla": "COMMA_ADVERB",
+   "categoria": "PUNCTUATION",
+   "tipo": "uncategorized",
+   "mensaje": "Si el adverbio «probablemente» se refiere a toda la frase, y no solo al verbo, es recomendable usar una coma.",
+   "texto": "Probablemente"
+  },
+  {
+   "linea": 223,
+   "columna": 670,
+   "regla": "MORFOLOGIK_RULE_ES",
+   "categoria": "TYPOS",
+   "tipo": "misspelling",
+   "mensaje": "Se ha encontrado un posible error ortográfico.",
+   "texto": "querráx"
+  },
+  {
+   "linea": 223,
+   "columna": 718,
+   "regla": "ES_UNPAIRED_BRACKETS",
+   "categoria": "PUNCTUATION",
+   "tipo": "typographical",
+   "mensaje": "Símbolo desparejado: Parece que falta un ‘(’.",
+   "texto": ")"
+  },
+  {
+   "linea": 243,
+   "columna": 84,
+   "regla": "COMMA_MARCADOR_DISCURSIVO",
+   "categoria": "PUNCTUATION",
+   "tipo": "uncategorized",
+   "mensaje": "Esta locución se escribe normalmente entre comas.",
+   "texto": " por otro lado"
+  },
+  {
+   "linea": 247,
+   "columna": 71,
+   "regla": "HABER_GERUNDIO",
+   "categoria": "GRAMMAR",
+   "tipo": "grammar",
+   "mensaje": "Falta un participio o la preposición ‘de’.",
+   "texto": "pensando"
+  },
+  {
+   "linea": 247,
+   "columna": 114,
+   "regla": "HABER_GERUNDIO",
+   "categoria": "GRAMMAR",
+   "tipo": "grammar",
+   "mensaje": "Falta un participio o la preposición ‘de’.",
+   "texto": "usando"
+  },
+  {
+   "linea": 255,
+   "columna": 236,
+   "regla": "MORFOLOGIK_RULE_ES",
+   "categoria": "TYPOS",
+   "tipo": "misspelling",
+   "mensaje": "Se ha encontrado un posible error ortográfico.",
+   "texto": "String"
+  },
+  {
+   "linea": 266,
+   "columna": 83,
+   "regla": "MORFOLOGIK_RULE_ES",
+   "categoria": "TYPOS",
+   "tipo": "misspelling",
+   "mensaje": "Se ha encontrado un posible error ortográfico.",
+   "texto": "hayad"
+  },
+  {
+   "linea": 275,
+   "columna": 1,
+   "regla": "ESPACIO_DESPUES_DE_PUNTO",
+   "categoria": "TYPOGRAPHY",
+   "tipo": "typographical",
+   "mensaje": "Falta un espacio tras el punto, no antes.",
+   "texto": "\n> [!NOTE"
+  },
+  {
+   "linea": 276,
+   "columna": 9,
+   "regla": "ES_UNPAIRED_BRACKETS",
+   "categoria": "PUNCTUATION",
+   "tipo": "typographical",
+   "mensaje": "Símbolo desparejado: Parece que falta un ‘[’.",
+   "texto": "]"
+  },
+  {
+   "linea": 283,
+   "columna": 90,
+   "regla": "MORFOLOGIK_RULE_ES",
+   "categoria": "TYPOS",
+   "tipo": "misspelling",
+   "mensaje": "Se ha encontrado un posible error ortográfico.",
+   "texto": "OOP"
+  }
+ ]
+}

@@ -1,0 +1,21 @@
+# «y/o» casi siempre es «o»: en español, «o» ya incluye el caso de los dos.
+extends: substitution
+message: "Usa '%s' en vez de '%s'."
+level: suggestion
+ignorecase: true
+nonword: true
+swap:
+  '\by/o\b': o
+
+tests:
+  - name: marca
+    lang: es
+    input: |
+      Puedes usar la consola y/o la API.
+    contains:
+      - "Usa 'o' en vez de 'y/o'."
+  - name: limpio
+    lang: es
+    input: |
+      Puedes usar la consola o la API.
+    want: ""

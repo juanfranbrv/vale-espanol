@@ -1,0 +1,250 @@
+{
+ "fichero": "python--tutorial-introduction.md",
+ "palabras_prosa": 1635,
+ "version": "6.9-SNAPSHOT",
+ "avisos": [
+  {
+   "linea": 3,
+   "columna": 332,
+   "regla": "DIACRITICS_00",
+   "categoria": "DIACRITICS",
+   "tipo": "misspelling",
+   "mensaje": "Si es adjetivo o nombre, se escribe con tilde.",
+   "texto": "linea"
+  },
+  {
+   "linea": 5,
+   "columna": 431,
+   "regla": "SOLO",
+   "categoria": "CAMBIOS_NORMA",
+   "tipo": "uncategorized",
+   "mensaje": "La tilde es innecesaria según la norma actual. Con el sentido de «solamente» (adv.), cuando hay riesgo de ambigüedad con el adj. «solo», puede escribirse «sólo» (DRAE).",
+   "texto": "sólo"
+  },
+  {
+   "linea": 19,
+   "columna": 141,
+   "regla": "WHITESPACE_RULE",
+   "categoria": "TYPOGRAPHY",
+   "tipo": "whitespace",
+   "mensaje": "Posible error tipográfico: múltiples espacios en blanco",
+   "texto": "  "
+  },
+  {
+   "linea": 21,
+   "columna": 72,
+   "regla": "ES_UNPAIRED_BRACKETS",
+   "categoria": "PUNCTUATION",
+   "tipo": "typographical",
+   "mensaje": "Símbolo desparejado: Parece que falta un ‘[’.",
+   "texto": "]"
+  },
+  {
+   "linea": 31,
+   "columna": 40,
+   "regla": "SOLO",
+   "categoria": "CAMBIOS_NORMA",
+   "tipo": "uncategorized",
+   "mensaje": "La tilde es innecesaria según la norma actual. Con el sentido de «solamente» (adv.), cuando hay riesgo de ambigüedad con el adj. «solo», puede escribirse «sólo» (DRAE).",
+   "texto": "sólo"
+  },
+  {
+   "linea": 37,
+   "columna": 352,
+   "regla": "ES_UNPAIRED_BRACKETS",
+   "categoria": "PUNCTUATION",
+   "tipo": "typographical",
+   "mensaje": "Símbolo desparejado: Parece que falta un ‘[’.",
+   "texto": "]"
+  },
+  {
+   "linea": 43,
+   "columna": 168,
+   "regla": "MORFOLOGIK_RULE_ES",
+   "categoria": "TYPOS",
+   "tipo": "misspelling",
+   "mensaje": "Se ha encontrado un posible error ortográfico.",
+   "texto": "comilla"
+  },
+  {
+   "linea": 61,
+   "columna": 34,
+   "regla": "AGREEMENT_DET_NOUN",
+   "categoria": "AGREEMENT_NOUNS",
+   "tipo": "inconsistency",
+   "mensaje": "Error de concordancia.",
+   "texto": "los índice"
+  },
+  {
+   "linea": 63,
+   "columna": 41,
+   "regla": "MORFOLOGIK_RULE_ES",
+   "categoria": "TYPOS",
+   "tipo": "misspelling",
+   "mensaje": "Se ha encontrado un posible error ortográfico.",
+   "texto": "slicing"
+  },
+  {
+   "linea": 69,
+   "columna": 223,
+   "regla": "D_ELA",
+   "categoria": "MISSPELLING",
+   "tipo": "misspelling",
+   "mensaje": "¿Quería decir «en»?",
+   "texto": "n"
+  },
+  {
+   "linea": 69,
+   "columna": 254,
+   "regla": "MORFOLOGIK_RULE_ES",
+   "categoria": "TYPOS",
+   "tipo": "misspelling",
+   "mensaje": "Se ha encontrado un posible error ortográfico.",
+   "texto": "n"
+  },
+  {
+   "linea": 69,
+   "columna": 262,
+   "regla": "INCORRECT_SPACES",
+   "categoria": "TYPOGRAPHY",
+   "tipo": "typographical",
+   "mensaje": "Sobra un espacio.",
+   "texto": "ejemplo :"
+  },
+  {
+   "linea": 71,
+   "columna": 118,
+   "regla": "DIACRITICS_00",
+   "categoria": "DIACRITICS",
+   "tipo": "misspelling",
+   "mensaje": "Si es adjetivo o nombre, se escribe con tilde.",
+   "texto": "indices"
+  },
+  {
+   "linea": 71,
+   "columna": 156,
+   "regla": "SINGLE_CHARACTER",
+   "categoria": "MISSPELLING",
+   "tipo": "misspelling",
+   "mensaje": "Si es una conjunción, se escribe «y».",
+   "texto": "i"
+  },
+  {
+   "linea": 71,
+   "columna": 166,
+   "regla": "SINGLE_CHARACTER",
+   "categoria": "MISSPELLING",
+   "tipo": "misspelling",
+   "mensaje": "Asegúrese de que el carácter ‘j’ es correcto y no es un error de escritura.",
+   "texto": "j"
+  },
+  {
+   "linea": 71,
+   "columna": 236,
+   "regla": "MORFOLOGIK_RULE_ES",
+   "categoria": "TYPOS",
+   "tipo": "misspelling",
+   "mensaje": "Se ha encontrado un posible error ortográfico.",
+   "texto": "j"
+  },
+  {
+   "linea": 119,
+   "columna": 53,
+   "regla": "INCORRECT_SPACES",
+   "categoria": "TYPOGRAPHY",
+   "tipo": "typographical",
+   "mensaje": "Sobra un espacio.",
+   "texto": "listas :"
+  },
+  {
+   "linea": 131,
+   "columna": 27,
+   "regla": "MORFOLOGIK_RULE_ES",
+   "categoria": "TYPOS",
+   "tipo": "misspelling",
+   "mensaje": "Se ha encontrado un posible error ortográfico.",
+   "texto": "indentado"
+  },
+  {
+   "linea": 131,
+   "columna": 194,
+   "regla": "MORFOLOGIK_RULE_ES",
+   "categoria": "TYPOS",
+   "tipo": "misspelling",
+   "mensaje": "Se ha encontrado un posible error ortográfico.",
+   "texto": "indentada"
+  },
+  {
+   "linea": 133,
+   "columna": 24,
+   "regla": "MORFOLOGIK_RULE_ES",
+   "categoria": "TYPOS",
+   "tipo": "misspelling",
+   "mensaje": "Se ha encontrado un posible error ortográfico.",
+   "texto": "end"
+  },
+  {
+   "linea": 133,
+   "columna": 66,
+   "regla": "DIACRITICS_00",
+   "categoria": "DIACRITICS",
+   "tipo": "misspelling",
+   "mensaje": "Si es adjetivo o nombre, se escribe con tilde.",
+   "texto": "linea"
+  },
+  {
+   "linea": 137,
+   "columna": 101,
+   "regla": "COMMA_MARCADOR_DISCURSIVO",
+   "categoria": "PUNCTUATION",
+   "tipo": "uncategorized",
+   "mensaje": "Los marcadores discursivos se escriben preferiblemente entre comas.",
+   "texto": "tanto"
+  },
+  {
+   "linea": 140,
+   "columna": 43,
+   "regla": "ES_UNPAIRED_BRACKETS",
+   "categoria": "PUNCTUATION",
+   "tipo": "typographical",
+   "mensaje": "Símbolo desparejado: Parece que falta un ‘'’.",
+   "texto": "'"
+  },
+  {
+   "linea": 140,
+   "columna": 62,
+   "regla": "ES_UNPAIRED_BRACKETS",
+   "categoria": "PUNCTUATION",
+   "tipo": "typographical",
+   "mensaje": "Símbolo desparejado: Parece que falta un ‘\"’.",
+   "texto": "\""
+  },
+  {
+   "linea": 140,
+   "columna": 217,
+   "regla": "ES_UNPAIRED_BRACKETS",
+   "categoria": "PUNCTUATION",
+   "tipo": "typographical",
+   "mensaje": "Símbolo desparejado: Parece que falta un ‘'’.",
+   "texto": "'"
+  },
+  {
+   "linea": 140,
+   "columna": 220,
+   "regla": "ES_UNPAIRED_BRACKETS",
+   "categoria": "PUNCTUATION",
+   "tipo": "typographical",
+   "mensaje": "Símbolo desparejado: Parece que falta un ‘(’.",
+   "texto": ")"
+  },
+  {
+   "linea": 142,
+   "columna": 4,
+   "regla": "MORFOLOGIK_RULE_ES",
+   "categoria": "TYPOS",
+   "tipo": "misspelling",
+   "mensaje": "Se ha encontrado un posible error ortográfico.",
+   "texto": "hash"
+  }
+ ]
+}

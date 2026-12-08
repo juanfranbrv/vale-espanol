@@ -1,0 +1,42 @@
+# Calcos del inglés frecuentes en documentación traducida.
+extends: substitution
+message: "Calco del inglés: prueba '%s' en vez de '%s'."
+level: suggestion
+ignorecase: true
+swap:
+  'remov(?:er|ido|ida|idos|idas)|remueven?': quitar o eliminar
+  'librería': biblioteca
+  'librerías': bibliotecas
+  'eventualmente': al final o con el tiempo
+  'asum(?:e|en|ir|iendo|imos|amos) que': suponer que
+  'en orden a': para
+  'en base a': según o a partir de
+  'hacen? sentido': tener sentido
+  'tomar ventaja de': aprovechar
+  'aplicar para': solicitar
+  'correr (?:el|un|los|las|este|esta) (?:comando|script|programa|pruebas|tests?)': ejecutar
+  'resetear': restablecer
+  'setear': establecer o configurar
+  'accesar': acceder
+  'chequear': comprobar
+  'customizar': personalizar
+  'deploy(?:e)?ar': desplegar
+  'mandatori[oa]s?': obligatorio
+  'locación': ubicación
+  'loguearse': iniciar sesión
+  'soport(?:a|an|ar|ado|ada|ados|adas)': admitir o ser compatible con
+
+tests:
+  - name: marca
+    lang: es
+    input: |
+      La librería soporta HTTP/2 y eventualmente cierra la conexión.
+    contains:
+      - "Calco del inglés: prueba 'biblioteca' en vez de 'librería'."
+      - "Calco del inglés: prueba 'admitir o ser compatible con' en vez de 'soporta'."
+      - "Calco del inglés: prueba 'al final o con el tiempo' en vez de 'eventualmente'."
+  - name: limpio
+    lang: es
+    input: |
+      La biblioteca admite HTTP/2 y al final cierra la conexión.
+    want: ""

@@ -1,0 +1,262 @@
+---
+sidebar_position: 12
+title: Cancelaciones
+---
+
+import Tabs from '@theme/Tabs';
+import TabItem from '@theme/TabItem';
+
+# Cancelaciones de CFDI
+
+Esta guía explica cómo funciona la cancelación de facturas en Facturapi, qué significa cada estado y qué debes esperar después de solicitar la cancelación.
+
+## Requisitos y reglas
+
+- Solo puedes cancelar facturas con `status: "valid"`.
+- Si la factura está en `draft`, el método de cancelar la elimina.
+- Si la factura ya está `canceled` o tiene una cancelación en curso (`cancellation_status: "pending"` o `"verifying"`), el método regresará error.
+
+## Motivos de cancelación (SAT) y sustitución
+
+El SAT define **Motivos de cancelación** y Facturapi los expone con el parámetro `motive`. La cancelación usa el **nuevo esquema de cancelación del SAT (vigente desde 2022)**.
+
+- `01`: **Comprobante emitido con errores con relación**. Requiere `substitution` con el UUID (o ID de Facturapi) de la factura que sustituye a la anterior.
+- `02`: **Comprobante emitido con errores sin relación**.
+- `03`: **No se llevó a cabo la operación**.
+- `04`: **Operación nominativa relacionada en una factura global**.
+
+El SAT exige que el motivo sea coherente con el caso de uso; si no, la cancelación puede fallar.
+
+Notas:
+
+- Si eliges el Motivo `01`, debes enviar `substitution` y esa factura debe existir.
+- Si el SAT considera que tu CFDI no es cancelable (por su estatus o relaciones), la solicitud será rechazada aunque el Motivo sea válido.
+
+## Flujo de cancelación y estados
+
+Para cancelar una factura, utiliza `cancelInvoice` con el Motivo de cancelación:
+
+<Tabs groupId="codeExamples">
+<TabItem value="curl" label="cURL" default>
+
+```bash
+curl "https://www.facturapi.io/v2/invoices/58e93bd8e86eb318b019743d?motive=02" \
+  -H "Authorization: Bearer sk_test_API_KEY" \
+  -X DELETE
+```
+
+</TabItem>
+<TabItem value="js" label="Node.js">
+
+```javascript
+import Facturapi from 'facturapi';
+const facturapi = new Facturapi('sk_test_API_KEY');
+
+const invoice = await facturapi.invoices.cancel(
+  '58e93bd8e86eb318b019743d',
+  { motive: '02' }
+);
+```
+
+</TabItem>
+<TabItem value="python" label="Python">
+
+```python
+from facturapi import Facturapi
+
+facturapi = Facturapi('sk_test_API_KEY')
+invoice = facturapi.invoices.cancel('58e93bd8e86eb318b019743d', {
+    'motive': '02'
+})
+```
+
+</TabItem>
+<TabItem value="cs" label="C#">
+
+```csharp
+var facturapi = new FacturapiClient("sk_test_API_KEY");
+var invoice = await facturapi.Invoice.CancelAsync(
+  "58e93bd8e86eb318b019743d",
+  new Dictionary<string, object>
+  {
+    ["motive"] = "02"
+  }
+);
+```
+
+</TabItem>
+<TabItem value="java" label="Java">
+
+```java
+import io.facturapi.Facturapi;
+import java.util.Map;
+
+Facturapi facturapi = new Facturapi("sk_test_API_KEY");
+var invoice = facturapi.invoices().cancel(
+  "58e93bd8e86eb318b019743d",
+  Map.of("motive", "02")
+);
+```
+
+</TabItem>
+</Tabs>
+
+Después de llamar a `cancelInvoice`, puede ocurrir:
+
+- Respuesta exitosa con `status: "canceled"` y `cancellation_status: "accepted"` (cancelación finalizada).
+
+```json
+{
+  "id": "58e93bd8e86eb318b019743d",
+  "status": "canceled",
+  "cancellation_status": "accepted",
+  "uuid": "39c85a3f-275b-4341-b259-e8971d9f8a94"
+}
+```
+
+- Respuesta exitosa con `status: "valid"` y `cancellation_status: "pending"` (requiere aceptación del receptor).
+
+```json
+{
+  "id": "58e93bd8e86eb318b019743d",
+  "status": "valid",
+  "cancellation_status": "pending",
+  "uuid": "39c85a3f-275b-4341-b259-e8971d9f8a94"
+}
+```
+
+- Respuesta exitosa con `status: "valid"` y `cancellation_status: "verifying"` (el SAT recibió la solicitud y la está validando).
+
+```json
+{
+  "id": "58e93bd8e86eb318b019743d",
+  "status": "valid",
+  "cancellation_status": "verifying",
+  "uuid": "39c85a3f-275b-4341-b259-e8971d9f8a94"
+}
+```
+
+- Error con la explicación de por qué no se pudo cancelar.
+
+Significado de `cancellation_status`:
+
+| Estado | Significado | Qué hacer |
+|:--|:--|:--|
+| `none` | No hay solicitud registrada por el SAT. | Puedes solicitar la cancelación si aplica. |
+| `verifying` | El SAT recibió la solicitud y la está validando. | Espera la actualización automática o consulta el invoice. |
+| `pending` | Requiere aceptación del receptor. | Espera aceptación/rechazo o expiración. |
+| `accepted` | La cancelación fue aceptada. | La factura queda en `status: "canceled"`. |
+| `rejected` | La cancelación fue rechazada. | Revisa el motivo y vuelve a intentar si aplica. |
+| `expired` | El receptor no respondió a tiempo. | Puedes intentar cancelar de nuevo si aplica. |
+
+## Actualización automática del estado
+
+Facturapi consulta periódicamente el SAT y actualiza `cancellation_status`. Puedes:
+
+- Consultar la factura con [Obtener Factura](/api/#tag/invoice/operation/getInvoice).
+- Suscribirte al webhook `invoice.cancellation_status_updated` para recibir cambios cuando el estado deje de estar `pending` o `verifying`.
+
+## Acuse de cancelación y verificación
+
+Cuando solicitas la cancelación mediante Facturapi, puedes descargar el acuse emitido por el SAT en XML o PDF desde el endpoint de [Cancellation receipt](/api/#tag/invoice/operation/downloadCancellationReceipt). El acuse demuestra el resultado inmediato de la solicitud, pero no necesariamente que el CFDI ya esté cancelado: confirma el desenlace con `status`, `cancellation_status` o `verification_url`.
+
+Facturapi sólo puede recuperar acuses de solicitudes enviadas mediante su servicio. Para cancelaciones realizadas externamente, valida el estado actual del CFDI con `verification_url`.
+
+<Tabs groupId="receiptExamples">
+<TabItem value="curl" label="cURL" default>
+
+```bash
+# Acuse en XML
+curl "https://www.facturapi.io/v2/invoices/58e93bd8e86eb318b019743d/cancellation_receipt/xml" \
+  -H "Authorization: Bearer sk_test_API_KEY" \
+  -X GET \
+  -o "acuse_cancelacion.xml"
+
+# Acuse en PDF
+curl "https://www.facturapi.io/v2/invoices/58e93bd8e86eb318b019743d/cancellation_receipt/pdf" \
+  -H "Authorization: Bearer sk_test_API_KEY" \
+  -X GET \
+  -o "acuse_cancelacion.pdf"
+```
+
+</TabItem>
+<TabItem value="js" label="Node.js">
+
+```javascript
+import Facturapi from 'facturapi';
+import fs from 'node:fs';
+const facturapi = new Facturapi('sk_test_API_KEY');
+
+const xmlStream = await facturapi.invoices.downloadCancellationReceiptXml('58e93bd8e86eb318b019743d');
+if ('pipe' in xmlStream && typeof xmlStream.pipe === 'function') {
+  xmlStream.pipe(fs.createWriteStream('acuse_cancelacion.xml'));
+}
+
+const pdfStream = await facturapi.invoices.downloadCancellationReceiptPdf('58e93bd8e86eb318b019743d');
+if ('pipe' in pdfStream && typeof pdfStream.pipe === 'function') {
+  pdfStream.pipe(fs.createWriteStream('acuse_cancelacion.pdf'));
+}
+```
+
+</TabItem>
+<TabItem value="python" label="Python">
+
+```python
+from facturapi import Facturapi
+
+facturapi = Facturapi('sk_test_API_KEY')
+xml_stream = facturapi.invoices.download_cancellation_receipt_xml('58e93bd8e86eb318b019743d')
+with open('acuse_cancelacion.xml', 'wb') as file:
+    file.write(xml_stream.read())
+
+pdf_stream = facturapi.invoices.download_cancellation_receipt_pdf('58e93bd8e86eb318b019743d')
+with open('acuse_cancelacion.pdf', 'wb') as file:
+    file.write(pdf_stream.read())
+```
+
+</TabItem>
+<TabItem value="cs" label="C#">
+
+```csharp
+var facturapi = new FacturapiClient("sk_test_API_KEY");
+var xmlStream = await facturapi.Invoice.DownloadCancellationReceiptXmlAsync("58e93bd8e86eb318b019743d");
+var xmlFile = new System.IO.FileStream("C:\\route\\to\\save\\acuse_cancelacion.xml", FileMode.Create);
+xmlStream.CopyTo(xmlFile);
+xmlFile.Close();
+
+var pdfStream = await facturapi.Invoice.DownloadCancellationReceiptPdfAsync("58e93bd8e86eb318b019743d");
+var pdfFile = new System.IO.FileStream("C:\\route\\to\\save\\acuse_cancelacion.pdf", FileMode.Create);
+pdfStream.CopyTo(pdfFile);
+pdfFile.Close();
+```
+
+</TabItem>
+<TabItem value="java" label="Java">
+
+```java
+import java.nio.file.Files;
+import java.nio.file.Path;
+
+import io.facturapi.Facturapi;
+
+Facturapi facturapi = new Facturapi("sk_test_API_KEY");
+byte[] xml = facturapi.invoices().downloadCancellationReceiptXml("58e93bd8e86eb318b019743d");
+Files.write(Path.of("acuse_cancelacion.xml"), xml);
+
+byte[] pdf = facturapi.invoices().downloadCancellationReceiptPdf("58e93bd8e86eb318b019743d");
+Files.write(Path.of("acuse_cancelacion.pdf"), pdf);
+```
+
+</TabItem>
+</Tabs>
+
+## Errores comunes
+
+- `409 Conflict`: la factura no está en `valid` o ya tiene una cancelación en curso.
+- `400 Bad Request`: motivo inválido o falta `substitution` cuando el SAT lo requiere.
+- `404 Not Found`: el folio o UUID no existe en el SAT.
+
+<!-- Fuente: https://github.com/FacturAPI/facturapi-docs/blob/fe12f55dc30a05f5cf5be83dfc19f3b8b50ad9ff/website/docs/guides/invoices/cancelaciones.mdx
+     Proyecto: FacturAPI/facturapi-docs (commit fe12f55dc3).
+     Licencia: Apache 2.0, https://github.com/FacturAPI/facturapi-docs/blob/main/LICENSE
+     Cambios: ninguno, salvo este comentario. -->

@@ -1,0 +1,44 @@
+# Un mismo texto no mezcla el tuteo con el usted. Por defecto, el fichero se queda
+# con el tratamiento que usa primero y la regla marca cada forma del otro.
+# Para fijar uno en todo el proyecto, en .vale.ini:
+#   Espanol.Tratamiento[prefer] = tu      (o «usted»)
+# Solo entran formas que no pueden ser otra cosa: «puede» o «consulte» también
+# son de tercera persona, y por eso no están.
+extends: consistency
+message: "Tratamiento mezclado: '%s' no es el tratamiento del resto del texto."
+level: suggestion
+ignorecase: true
+options:
+  tu: 'asegúrate|haz clic|ten en cuenta|fíjate|puedes|debes|deberías|podrías|tienes que|necesitas|quieres|si lo deseas'
+  usted: 'asegúrese|haga clic|tenga en cuenta|fíjese|diríjase|póngase|ustedes?|si lo desea'
+
+tests:
+  - name: marca el usted en un texto de tú
+    lang: es
+    input: |
+      Puedes instalar el paquete con un comando. Después, asegúrese de que el servidor responde.
+    contains:
+      - "'asegúrese'"
+    absent: "'Puedes'"
+  - name: marca el tú en un texto de usted
+    lang: es
+    input: |
+      Haga clic en Guardar. Si quieres, puedes cambiar el nombre.
+    contains:
+      - "'quieres'"
+      - "'puedes'"
+  - name: no marca un texto de tú
+    lang: es
+    input: |
+      Puedes instalar el paquete con un comando. Después, asegúrate de que el servidor responde.
+    want: ""
+  - name: no marca un texto de usted
+    lang: es
+    input: |
+      Haga clic en Guardar y tenga en cuenta que el cambio tarda un minuto.
+    want: ""
+  - name: no marca la tercera persona
+    lang: es
+    input: |
+      Puedes dejar el enlace para que el usuario consulte la guía si lo necesita. El servidor puede tardar.
+    want: ""

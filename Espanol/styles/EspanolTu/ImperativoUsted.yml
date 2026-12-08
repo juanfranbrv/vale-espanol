@@ -1,0 +1,82 @@
+# Para proyectos que tratan al lector de tú (MDN, es.react.dev).
+# Imperativos de usted al principio de la frase, con mayúscula. En minúscula no se
+# marcan: «para que el usuario consulte» es subjuntivo, no un imperativo de usted.
+# Fuera de la lista: «Cierre», «Importe» y «Note», que también son nombres, y
+# «Tenga», que ya marca FormasUsted en «tenga en cuenta».
+extends: existence
+message: "Tratamiento de tú: '%s' es un imperativo de usted."
+level: suggestion
+ignorecase: false
+tokens:
+  - Abra
+  - Active
+  - Actualice
+  - Agregue
+  - Añada
+  - Cambie
+  - Compruebe
+  - Configure
+  - Consulte
+  - Copie
+  - Cree
+  - Defina
+  - Desactive
+  - Descargue
+  - Edite
+  - Ejecute
+  - Elija
+  - Elimine
+  - Envíe
+  - Escriba
+  - Especifique
+  - Espere
+  - Establezca
+  - Guarde
+  - Haga
+  - Indique
+  - Ingrese
+  - Inicie
+  - Instale
+  - Introduzca
+  - Lea
+  - Modifique
+  - Navegue
+  - Observe
+  - Obtenga
+  - Presione
+  - Proporcione
+  - Pruebe
+  - Pulse
+  - Recuerde
+  - Reemplace
+  - Reinicie
+  - Repita
+  - Revise
+  - Seleccione
+  - Siga
+  - Sustituya
+  - Use
+  - Utilice
+  - Vaya
+  - Vea
+  - Verifique
+  - Visite
+
+tests:
+  - name: marca el imperativo de usted
+    lang: es
+    input: |
+      Abra el archivo y guarde los cambios. Consulte la guía.
+    contains:
+      - "Tratamiento de tú: 'Abra' es un imperativo de usted."
+      - "Tratamiento de tú: 'Consulte' es un imperativo de usted."
+  - name: no marca el tuteo
+    lang: es
+    input: |
+      Abre el archivo y guarda los cambios. Consulta la guía.
+    want: ""
+  - name: no marca el subjuntivo en minúscula
+    lang: es
+    input: |
+      Deja el enlace para que el usuario consulte la guía cuando se ejecute el script.
+    want: ""

@@ -1,0 +1,29 @@
+# Fórmulas que no añaden información. La frase funciona sin ellas.
+extends: existence
+message: "Relleno: la frase funciona sin '%s'."
+level: suggestion
+ignorecase: true
+tokens:
+  - es importante (?:notar|destacar|señalar|mencionar|resaltar|recordar|tener en cuenta) que
+  - cabe (?:destacar|señalar|mencionar|resaltar|recordar) que
+  - vale la pena (?:mencionar|destacar|señalar|notar) que
+  - hay que tener en cuenta que
+  - como se (?:ha )?(?:mencionó|mencionado|dicho|comentado|comentó) anteriormente
+  - por favor
+  - básicamente
+  - obviamente
+  - como es sabido
+
+tests:
+  - name: marca
+    lang: es
+    input: |
+      Cabe destacar que el servidor guarda los datos. Por favor, reinicia el servicio.
+    contains:
+      - "Relleno: la frase funciona sin 'Cabe destacar que'."
+      - "Relleno: la frase funciona sin 'Por favor'."
+  - name: limpio
+    lang: es
+    input: |
+      El servidor guarda los datos. Reinicia el servicio.
+    want: ""

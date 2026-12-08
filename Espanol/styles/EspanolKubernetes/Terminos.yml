@@ -1,0 +1,32 @@
+# Términos del glosario de Kubernetes en español:
+# https://kubernetes.io/es/docs/contribute/localization_es/
+extends: substitution
+message: "Glosario de Kubernetes: '%s' en vez de '%s'."
+link: https://kubernetes.io/es/docs/contribute/localization_es/
+level: suggestion
+ignorecase: true
+matchcase: true
+action:
+  name: replace
+swap:
+  'fichero': archivo
+  'ficheros': archivos
+  'nodo trabajador': nodo de trabajo
+  'nodos trabajadores': nodos de trabajo
+  'nodo worker': nodo de trabajo
+  'nodos worker': nodos de trabajo
+  'programador de tareas': planificador
+
+tests:
+  - name: marca
+    lang: es
+    input: |
+      Copia el fichero de configuración en cada nodo trabajador.
+    contains:
+      - "Glosario de Kubernetes: 'archivo' en vez de 'fichero'."
+      - "Glosario de Kubernetes: 'nodo de trabajo' en vez de 'nodo trabajador'."
+  - name: limpio
+    lang: es
+    input: |
+      Copia el archivo de configuración en cada nodo de trabajo.
+    want: ""
