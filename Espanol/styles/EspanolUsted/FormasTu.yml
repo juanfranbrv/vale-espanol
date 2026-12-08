@@ -1,5 +1,5 @@
-# Para proyectos que tratan al lector de usted o en impersonal (la documentación
-# de Python en español, KDE). Formas que solo pueden ser de tú.
+# Para proyectos que tratan al lector de usted (por ejemplo, las aplicaciones de
+# KDE). Formas que solo pueden ser de tú.
 extends: existence
 message: "Tratamiento de usted: '%s' es una forma de tú."
 level: suggestion

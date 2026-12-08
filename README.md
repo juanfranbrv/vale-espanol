@@ -87,6 +87,8 @@ Una persona revisó 30 avisos sacados al azar de esos 25 ficheros, sin ver el ju
 | Dudoso | 13 |
 | Falso | 1 |
 
+Corrección: 7 de los 16 «correctos» eran avisos de `EspanolUsted` sobre la documentación de Python. El autor había leído mal la norma de ese proyecto, que prefiere el tú o el impersonal, no el usted. Esos 7 avisos estaban bien detectados, pero aplicados al proyecto equivocado. Sin ellos, la muestra queda en 23 avisos: 9 correctos, 13 dudosos y 1 falso.
+
 Lo que cambió después de esa revisión:
 
 - «remover» y «asumir que» salieron de las reglas: el *Diccionario panhispánico de dudas* los admite.
