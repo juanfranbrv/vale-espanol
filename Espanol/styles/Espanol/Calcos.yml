@@ -1,14 +1,13 @@
-# Calcos del inglés frecuentes en documentación traducida.
+# Calcos del inglés frecuentes en documentación traducida. Son sugerencias de
+# estilo, no errores. Fuera a propósito: «remover» y «asumir que» (el DPD los
+# admite) y «librería» (uso técnico asentado; va en el glosario del proyecto
+# que pida «biblioteca», como EspanolOTel).
 extends: substitution
-message: "Calco del inglés: prueba '%s' en vez de '%s'."
+message: "Posible calco del inglés: valora '%s' en vez de '%s'."
 level: suggestion
 ignorecase: true
 swap:
-  'remov(?:er|ido|ida|idos|idas)|remueven?': quitar o eliminar
-  'librería': biblioteca
-  'librerías': bibliotecas
   'eventualmente': al final o con el tiempo
-  'asum(?:e|en|ir|iendo|imos|amos) que': suponer que
   'en orden a': para
   'en base a': según o a partir de
   'hacen? sentido': tener sentido
@@ -30,13 +29,12 @@ tests:
   - name: marca
     lang: es
     input: |
-      La librería soporta HTTP/2 y eventualmente cierra la conexión.
+      El servidor soporta HTTP/2 y eventualmente cierra la conexión.
     contains:
-      - "Calco del inglés: prueba 'biblioteca' en vez de 'librería'."
-      - "Calco del inglés: prueba 'admitir o ser compatible con' en vez de 'soporta'."
-      - "Calco del inglés: prueba 'al final o con el tiempo' en vez de 'eventualmente'."
+      - "valora 'admitir o ser compatible con' en vez de 'soporta'."
+      - "valora 'al final o con el tiempo' en vez de 'eventualmente'."
   - name: limpio
     lang: es
     input: |
-      La biblioteca admite HTTP/2 y al final cierra la conexión.
+      El servidor admite HTTP/2 y al final cierra la conexión.
     want: ""

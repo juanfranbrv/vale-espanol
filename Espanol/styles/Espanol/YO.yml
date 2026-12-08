@@ -1,6 +1,6 @@
 # «y/o» casi siempre es «o»: en español, «o» ya incluye el caso de los dos.
 extends: substitution
-message: "Usa '%s' en vez de '%s'."
+message: "Casi siempre basta '%s' en vez de '%s'. Si hacen falta las tres opciones, dilo: «A, B o las dos»."
 level: suggestion
 ignorecase: true
 nonword: true
@@ -13,7 +13,7 @@ tests:
     input: |
       Puedes usar la consola y/o la API.
     contains:
-      - "Usa 'o' en vez de 'y/o'."
+      - "basta 'o' en vez de 'y/o'"
   - name: limpio
     lang: es
     input: |

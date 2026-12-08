@@ -1,4 +1,5 @@
 # Fórmulas que no añaden información. La frase funciona sin ellas.
+# «por favor» queda fuera: quitarlo cambia el tono, y eso lo decide el proyecto.
 extends: existence
 message: "Relleno: la frase funciona sin '%s'."
 level: suggestion
@@ -9,7 +10,6 @@ tokens:
   - vale la pena (?:mencionar|destacar|señalar|notar) que
   - hay que tener en cuenta que
   - como se (?:ha )?(?:mencionó|mencionado|dicho|comentado|comentó) anteriormente
-  - por favor
   - básicamente
   - obviamente
   - como es sabido
@@ -21,7 +21,6 @@ tests:
       Cabe destacar que el servidor guarda los datos. Por favor, reinicia el servicio.
     contains:
       - "Relleno: la frase funciona sin 'Cabe destacar que'."
-      - "Relleno: la frase funciona sin 'Por favor'."
   - name: limpio
     lang: es
     input: |

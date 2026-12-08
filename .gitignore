@@ -13,3 +13,6 @@ Espanol/styles/config/models/
 PLAN.md
 .claude/
 borradores/
+
+# Marcas de `vale sync`
+.vale-config/

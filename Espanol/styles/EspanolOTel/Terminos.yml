@@ -1,11 +1,13 @@
 # Términos del glosario de OpenTelemetry en español. «Collector» y «Exporter»
-# no se traducen. «librería» por «biblioteca» ya lo marca Espanol.Calcos.
+# no se traducen, y «library» es «biblioteca».
 extends: substitution
 message: "Glosario de OpenTelemetry: '%s' en vez de '%s'."
 link: https://opentelemetry.io/es/docs/concepts/glossary/
 level: suggestion
 ignorecase: true
 swap:
+  'librería': biblioteca
+  'librerías': bibliotecas
   '(?:re)?colector': Collector
   '(?:re)?colectores': Collectors
   'exportador': Exporter
@@ -15,12 +17,13 @@ tests:
   - name: marca
     lang: es
     input: |
-      El servicio envía las trazas al colector con un exportador.
+      La librería envía las trazas al colector con un exportador.
     contains:
+      - "'biblioteca' en vez de 'librería'"
       - "'Collector' en vez de 'colector'"
       - "'Exporter' en vez de 'exportador'"
   - name: limpio
     lang: es
     input: |
-      El servicio envía las trazas al Collector con un Exporter.
+      La biblioteca envía las trazas al Collector con un Exporter.
     want: ""

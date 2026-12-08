@@ -12,20 +12,20 @@ El paquete lleva una base y varios estilos que se activan por separado.
 
 | Estilo | Para quién | Qué marca |
 |---|---|---|
-| `Espanol` | Cualquier proyecto | Tú y usted mezclados en un mismo fichero. Calcos del inglés («librería», «soportar», «remover», «asumir que»). Relleno («cabe mencionar que», «por favor»). «y/o». Verbos ocultos («hacer uso de»). «el mismo» como pronombre. Títulos con mayúsculas al estilo inglés. |
+| `Espanol` | Cualquier proyecto | Tú y usted mezclados en un mismo fichero. Posibles calcos del inglés («soportar», «eventualmente», «en base a»). Relleno («cabe mencionar que»). «y/o». Verbos ocultos («hacer uso de»). «el mismo» como pronombre. Títulos con mayúsculas al estilo inglés. |
 | `EspanolTu` | Proyectos que tratan al lector de tú | Formas de usted: «Consulte», «asegúrese», «haga clic». |
 | `EspanolUsted` | Proyectos que tratan al lector de usted | Formas de tú: «puedes», «asegúrate», «tu». |
 | `EspanolKubernetes` | Documentación de Kubernetes en español | Su glosario: «archivo» y no «fichero», «Pod» con mayúscula. |
 | `EspanolMDN` | MDN en español | Su guía: «Véase también», «detector de eventos», «manejador de eventos». |
-| `EspanolOTel` | OpenTelemetry en español | Su glosario: «Collector» y «Exporter» sin traducir. |
+| `EspanolOTel` | OpenTelemetry en español | Su glosario: «biblioteca» y no «librería», «Collector» y «Exporter» sin traducir. |
 
-Todas las reglas tienen nivel `suggestion`: avisan, no bloquean.
+Todas las reglas tienen nivel `suggestion`: avisan, no bloquean. Hay dos tipos de aviso: la norma de un proyecto (su tratamiento, su glosario) y la sugerencia de estilo (calcos, relleno). Ninguno señala un error de gramática.
 
 Los anglicismos habituales del software (endpoint, token, commit, framework…) no se marcan.
 
 ## Qué no hace
 
-- No revisa ortografía ni gramática. Para eso, usa un corrector como LanguageTool. Las dos herramientas se complementan: en nuestra medida, solo 2 de 203 avisos coincidían.
+- No revisa ortografía ni gramática. Para eso, usa un corrector como LanguageTool. Las dos herramientas se complementan: en nuestra medida, casi ningún aviso coincidía.
 - No marca la pasiva con «se» ni la pasiva con «ser». El analizador de Vale no distingue la pasiva refleja del reflexivo, y las guías de estilo no las prohíben.
 - No decide el tratamiento por ti. Marca la mezcla, y tú eliges si el proyecto va de tú o de usted.
 
@@ -33,21 +33,20 @@ Los anglicismos habituales del software (endpoint, token, commit, framework…) 
 
 Hace falta Vale 3.30.0 o posterior.
 
-Mientras el paquete no esté publicado, copia las carpetas de `Espanol/styles/` en la carpeta de estilos de tu proyecto (la que indica `StylesPath`).
-
-Después, en tu `.vale.ini`:
+En tu `.vale.ini`:
 
 ```ini
 StylesPath = styles
 MinAlertLevel = suggestion
 Lang = es
 Vocab = Espanol
+Packages = https://github.com/juanfranbrv/vale-espanol/releases/latest/download/Espanol.zip
 
 [*.md]
 BasedOnStyles = Espanol
 ```
 
-`Lang = es` hace que Vale use su modelo del español. `vale sync` lo descarga la primera vez (1,3 MB).
+`vale sync` descarga el paquete y, por `Lang = es`, el modelo del español de Vale (1,3 MB).
 
 ```sh
 vale sync
@@ -78,13 +77,30 @@ TokenIgnores = (\{\{[<%].*?[%>]\}\}), (\{\{[^}]*\}\})
 
 ## Cómo se ha medido
 
-Las reglas se escribieron con 40 ficheros de documentación real de 7 proyectos (Kubernetes, MDN, OpenTelemetry, React, Python, FacturAPI y datos.gob.es). Después se midieron sobre otros 25 ficheros de los mismos proyectos, que no se habían mirado al escribirlas.
+Las reglas se escribieron con 40 ficheros de documentación real de 7 proyectos (Kubernetes, MDN, OpenTelemetry, React, Python, FacturAPI y datos.gob.es). Después se midieron sobre otros 25 ficheros de los mismos proyectos (41.500 palabras), que no se habían mirado al escribirlas.
 
-Resultado en esos 25 ficheros (41.500 palabras): 203 avisos. De ellos, 199 correctos, 2 dudosos y 2 falsos.
+Una persona revisó 30 avisos sacados al azar de esos 25 ficheros, sin ver el juicio del autor de las reglas:
 
-Límites de esta medida:
-- Los avisos los juzgó quien escribió las reglas. No es una revisión independiente.
-- Mide si lo que el paquete marca es correcto. No mide lo que deja pasar.
+| Veredicto | Avisos |
+|---|---|
+| Correcto | 16 |
+| Dudoso | 13 |
+| Falso | 1 |
+
+Lo que cambió después de esa revisión:
+
+- «remover» y «asumir que» salieron de las reglas: el *Diccionario panhispánico de dudas* los admite.
+- «librería» salió de la base. Tiene uso técnico asentado y solo se marca en el estilo de un proyecto cuyo glosario pide «biblioteca» (9 de los 13 dudosos eran este caso).
+- «por favor» salió del relleno: quitarlo cambia el tono.
+- Los mensajes dicen ahora «posible calco» y «valora», no «usa».
+- El aviso de tratamiento mezclado recuerda que manda la norma del proyecto, no el tratamiento que aparece primero.
+
+Con las reglas corregidas, el paquete da 193 avisos en esos 25 ficheros. Esa versión no tiene todavía una revisión independiente.
+
+Límites:
+- La muestra es de 30 avisos y la revisó una sola persona.
+- Se mide si lo que el paquete marca es correcto. No se mide lo que deja pasar.
+- El paquete encuentra mucho en documentación traducida por voluntarios y poco en textos escritos en español de origen o traducidos por un modelo.
 
 El corpus, con el origen y la licencia de cada fichero, está en `pruebas/`. El método está en `pruebas/README.md`.
 

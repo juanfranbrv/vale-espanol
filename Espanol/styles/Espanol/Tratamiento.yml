@@ -5,7 +5,7 @@
 # Solo entran formas que no pueden ser otra cosa: «puede» o «consulte» también
 # son de tercera persona, y por eso no están.
 extends: consistency
-message: "Tratamiento mezclado: '%s' no es el tratamiento del resto del texto."
+message: "Tratamiento mezclado: '%s' no es el tratamiento que el texto usa primero. Unifica según la norma del proyecto."
 level: suggestion
 ignorecase: true
 options:
